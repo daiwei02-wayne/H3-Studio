@@ -12,6 +12,7 @@
   <p>
     <a href="https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.3/H3-Studio-1.0.3-macOS-arm64.dmg"><strong>下载 macOS 安装包</strong></a>
     · <a href="https://github.com/daiwei02-wayne/H3-Studio/releases/latest">版本与校验文件</a>
+    · <a href="#本地生成样片">查看 8 条样片</a>
     · <a href="./CHANGELOG.md">更新记录</a>
     · <a href="https://github.com/daiwei02-wayne/H3-Studio/issues">反馈问题</a>
   </p>
@@ -21,7 +22,64 @@
 ![H3 Studio 文生视频工作台，左侧输入提示词，右侧选择分辨率、时长和种子](./docs/images/generate.png)
 
 > [!NOTE]
-> H3 Studio 免费使用，赞助完全自愿。本仓库只发布安装包、使用说明和版本记录，暂不公开应用源码。请下载 **.dmg** 文件。GitHub 自动生成的 Source code 压缩包只包含本页文档和图片。
+> H3 Studio 免费使用，赞助完全自愿。本仓库只发布安装包、视频样片、使用说明和版本记录，暂不公开应用源码。请下载 **.dmg** 文件。GitHub 自动生成的 Source code 压缩包只包含本页文档和图片。
+
+## 本地生成样片
+
+点击封面或片名下载原始 MP4，也可以[查看全部 8 条样片](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos)。视频均在 Mac 上用 AI 生成，保留原始分辨率、24 fps 画面和音轨。
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/daiwei02-wayne/H3-Studio/releases/download/demo-videos/01-starship.mp4"><img src="./docs/images/demos/01-starship.jpg" alt="星舰穿梭视频封面"></a><br>
+      <a href="https://github.com/daiwei02-wayne/H3-Studio/releases/download/demo-videos/01-starship.mp4"><strong>星舰穿梭</strong></a> · 15.08 秒<br>
+      <sub>1344 × 768</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/daiwei02-wayne/H3-Studio/releases/download/demo-videos/02-mecha.mp4"><img src="./docs/images/demos/02-mecha.jpg" alt="机甲集结视频封面"></a><br>
+      <a href="https://github.com/daiwei02-wayne/H3-Studio/releases/download/demo-videos/02-mecha.mp4"><strong>机甲集结</strong></a> · 15.08 秒<br>
+      <sub>1344 × 768</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/daiwei02-wayne/H3-Studio/releases/download/demo-videos/03-fitness.mp4"><img src="./docs/images/demos/03-fitness.jpg" alt="健身房训练视频封面"></a><br>
+      <a href="https://github.com/daiwei02-wayne/H3-Studio/releases/download/demo-videos/03-fitness.mp4"><strong>健身房训练</strong></a> · 20.00 秒<br>
+      <sub>768 × 1344</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/daiwei02-wayne/H3-Studio/releases/download/demo-videos/04-dance-pan.mp4"><img src="./docs/images/demos/04-dance-pan.jpg" alt="舞室甩镜视频封面"></a><br>
+      <a href="https://github.com/daiwei02-wayne/H3-Studio/releases/download/demo-videos/04-dance-pan.mp4"><strong>舞室甩镜</strong></a> · 5.17 秒<br>
+      <sub>1344 × 768</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/daiwei02-wayne/H3-Studio/releases/download/demo-videos/05-dance-orbit.mp4"><img src="./docs/images/demos/05-dance-orbit.jpg" alt="舞室环绕视频封面"></a><br>
+      <a href="https://github.com/daiwei02-wayne/H3-Studio/releases/download/demo-videos/05-dance-orbit.mp4"><strong>舞室环绕</strong></a> · 5.17 秒<br>
+      <sub>1344 × 768</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/daiwei02-wayne/H3-Studio/releases/download/demo-videos/06-dance-closeup.mp4"><img src="./docs/images/demos/06-dance-closeup.jpg" alt="舞室特写视频封面"></a><br>
+      <a href="https://github.com/daiwei02-wayne/H3-Studio/releases/download/demo-videos/06-dance-closeup.mp4"><strong>舞室特写</strong></a> · 5.17 秒<br>
+      <sub>1344 × 768</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/daiwei02-wayne/H3-Studio/releases/download/demo-videos/07-egret.mp4"><img src="./docs/images/demos/07-egret.jpg" alt="晨雾白鹭视频封面"></a><br>
+      <a href="https://github.com/daiwei02-wayne/H3-Studio/releases/download/demo-videos/07-egret.mp4"><strong>晨雾白鹭</strong></a> · 5.17 秒<br>
+      <sub>1344 × 768</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/daiwei02-wayne/H3-Studio/releases/download/demo-videos/08-red-fox.mp4"><img src="./docs/images/demos/08-red-fox.jpg" alt="雪地赤狐视频封面"></a><br>
+      <a href="https://github.com/daiwei02-wayne/H3-Studio/releases/download/demo-videos/08-red-fox.mp4"><strong>雪地赤狐</strong></a> · 5.17 秒<br>
+      <sub>768 × 448</sub>
+    </td>
+  </tr>
+</table>
+
+《健身房训练》展示了 5 段分镜自动合并后的竖屏成片。想比较运镜效果，可以依次看《舞室甩镜》《舞室环绕》和《舞室特写》。
 
 ## 下载前先看配置
 
