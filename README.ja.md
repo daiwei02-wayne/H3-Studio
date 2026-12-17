@@ -4,7 +4,7 @@
 
 **Mac で動画を生成。プロンプトを入力するか、台本をショットに分割し、プレビュー、結合、ダウンロードができます。セットアップ後はオフラインで動作し、トークン料金はかかりません。**
 
-**[Mac 版をダウンロード · v1.0.5](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.5/H3-Studio-1.0.5-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.5/H3-Studio-1.0.5-macOS-arm64.dmg.sha256) · [リリース情報](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.5) · [サンプル動画 8 本](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新履歴](./CHANGELOG.md) · [フィードバック](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Mac 版をダウンロード · v1.0.6](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.6/H3-Studio-1.0.6-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.6/H3-Studio-1.0.6-macOS-arm64.dmg.sha256) · [リリース情報](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.6) · [サンプル動画 8 本](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新履歴](./CHANGELOG.md) · [フィードバック](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
@@ -14,7 +14,7 @@ M5 Max、ユニファイドメモリ 128 GB の Mac で動作確認。標準版�
 
 ![H3 Studio · テキストから動画](./docs/images/generate.en.png)
 
-**言語** — ウィンドウの言語メニューから言語を切替えます。デスクトップはデフォルトでシステム言語に従い、LAN 上のブラウザはデフォルトでブラウザの言語に従います。各デバイスは選択を個別に記憶し、既存のプロンプト、ニックネーム、作品タイトルは変更されません。
+**言語** — 初回設定時に言語を選択できます。設定後はワークスペース右上の地球アイコンから切り替えられます。画面の幅が狭い場合はアイコンのみ表示されます。デスクトップ版の既定の言語は macOS と同じです。LAN 接続時の設定はブラウザごとに保存されます。切り替えてもプロンプト、ニックネーム、動画のタイトルは変わりません。
 
 ## サンプル動画 8 本
 
@@ -29,7 +29,7 @@ M5 Max、ユニファイドメモリ 128 GB の Mac で動作確認。標準版�
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.0.5-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.0.6-macOS-arm64.dmg.sha256
 ```
 
 ## 実行コンポーネントの準備

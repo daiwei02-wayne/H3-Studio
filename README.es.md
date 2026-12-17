@@ -4,7 +4,7 @@
 
 **Crea vídeos en tu Mac. Escribe un prompt o divide un guion en planos, revísalos, únelos y descárgalos. Tras la instalación puedes generar sin conexión y sin pagar por tokens.**
 
-**[Descargar para Mac · v1.0.5](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.5/H3-Studio-1.0.5-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.5/H3-Studio-1.0.5-macOS-arm64.dmg.sha256) · [Versión](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.5) · [8 vídeos de muestra](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Cambios](./CHANGELOG.md) · [Comentarios](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Descargar para Mac · v1.0.6](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.6/H3-Studio-1.0.6-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.6/H3-Studio-1.0.6-macOS-arm64.dmg.sha256) · [Versión](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.6) · [8 vídeos de muestra](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Cambios](./CHANGELOG.md) · [Comentarios](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
@@ -14,7 +14,7 @@ Probado en un Mac M5 Max con 128 GB de memoria unificada. Reserva 120 GB para la
 
 ![H3 Studio · Texto a vídeo](./docs/images/generate.en.png)
 
-**Idioma** — Cambia el idioma en el menú de idioma de la ventana. El escritorio sigue al sistema por defecto, el navegador de red local sigue al idioma del navegador por defecto. Cada dispositivo recuerda la selección de forma independiente, los prompts, apodos y títulos de obras originales permanecen sin cambios.
+**Idioma** — Elige el idioma durante la instalación o pulsa el globo en la esquina superior derecha del espacio de trabajo. En pantallas estrechas solo aparece el icono. La app usa el idioma de macOS por defecto. Cada navegador de la red local recuerda su elección. Al cambiar de idioma se conservan las instrucciones, los apodos y los títulos de los vídeos.
 
 ## 8 vídeos de muestra
 
@@ -29,7 +29,7 @@ Probado en un Mac M5 Max con 128 GB de memoria unificada. Reserva 120 GB para la
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.0.5-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.0.6-macOS-arm64.dmg.sha256
 ```
 
 ## Preparando componentes de ejecución

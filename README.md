@@ -4,7 +4,7 @@
 
 **Create videos locally on your Mac. Write a prompt or split a script into shots, then preview, merge and download the clips. Once set up, generation runs offline with no token fees.**
 
-**[Download for Mac · v1.0.5](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.5/H3-Studio-1.0.5-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.5/H3-Studio-1.0.5-macOS-arm64.dmg.sha256) · [Release notes](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.5) · [8 sample videos](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Changelog](./CHANGELOG.md) · [Feedback](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Download for Mac · v1.0.6](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.6/H3-Studio-1.0.6-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.6/H3-Studio-1.0.6-macOS-arm64.dmg.sha256) · [Release notes](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.6) · [8 sample videos](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Changelog](./CHANGELOG.md) · [Feedback](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
@@ -14,7 +14,7 @@ Tested on an M5 Max with 128 GB of unified memory. Allow 120 GB for Standard or 
 
 ![H3 Studio · Text to video](./docs/images/generate.en.png)
 
-**Language** — Use the language menu at setup or the globe in the workspace. The desktop app follows the system. Each LAN browser uses its own language and remembers its choice. Switching preserves your prompts, nicknames and titles.
+**Language** — Choose a language during setup or click the globe in the upper right of the workspace. On phones, only the globe appears. The app follows macOS by default. Each LAN browser remembers its own choice. Switching keeps your prompts, nicknames and video titles intact.
 
 ## 8 sample videos
 
@@ -29,7 +29,7 @@ Tested on an M5 Max with 128 GB of unified memory. Allow 120 GB for Standard or 
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.0.5-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.0.6-macOS-arm64.dmg.sha256
 ```
 
 Save both downloads in the same folder. Expect an OK result before opening the DMG. The app is ad hoc signed and has not been notarized by Apple. Review [Apple’s instructions](https://support.apple.com/en-us/102445) if macOS cannot verify the developer. Stop if the file is damaged or reported as malicious.

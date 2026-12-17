@@ -1,5 +1,12 @@
 # H3 Studio · Release history / 更新记录
 
+## [v1.0.6 · Language menu / 语言菜单](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.6)
+
+- The language menu now sits in the upper right, just before LAN sharing. On narrow screens, tap the globe.
+- Fixed overlapping text and icons on macOS. The label updates when switching between the system default and the same language selected manually.
+- 工作台的语言菜单移到右上角，位于「局域网共享」左侧。窄屏上点击地球图标即可切换语言。
+- 修复 macOS 上地球图标遮挡语言名称的问题。在「跟随系统」和相同的指定语言之间切换时，按钮文字也会同步更新。
+
 ## [v1.0.5 · Languages / 多语言界面](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.5)
 
 - Eight offline interface languages cover setup, creation, the shared queue, the library and searchable help. Choose a language using the globe. By default the desktop follows macOS and each LAN browser follows its own preferences.

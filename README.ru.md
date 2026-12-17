@@ -4,7 +4,7 @@
 
 **Создавайте видео на Mac. Введите промпт или разбейте сценарий на сцены, просмотрите, объедините и скачайте ролики. После установки генерация работает офлайн без платы за токены.**
 
-**[Скачать для Mac · v1.0.5](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.5/H3-Studio-1.0.5-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.5/H3-Studio-1.0.5-macOS-arm64.dmg.sha256) · [О выпуске](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.5) · [8 примеров видео](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Изменения](./CHANGELOG.md) · [Обратная связь](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Скачать для Mac · v1.0.6](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.6/H3-Studio-1.0.6-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.6/H3-Studio-1.0.6-macOS-arm64.dmg.sha256) · [О выпуске](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.6) · [8 примеров видео](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Изменения](./CHANGELOG.md) · [Обратная связь](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
@@ -14,7 +14,7 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
 ![H3 Studio · Текст в видео](./docs/images/generate.en.png)
 
-**Язык** — Переключайте язык в меню языка окна. По умолчанию на рабочем столе язык следует за системным, в браузере локальной сети — за языком браузера. Каждое устройство независимо запоминает выбор, исходные подсказки, имена и названия произведений остаются без изменений.
+**Язык** — Выберите язык при установке или нажмите на значок глобуса в правом верхнем углу рабочей области. На узких экранах виден только значок. По умолчанию приложение использует язык macOS. Каждый браузер в локальной сети запоминает свой выбор. При смене языка сохраняются запросы, псевдонимы и названия видео.
 
 ## 8 примеров видео
 
@@ -29,7 +29,7 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.0.5-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.0.6-macOS-arm64.dmg.sha256
 ```
 
 ## Подготовка компонентов

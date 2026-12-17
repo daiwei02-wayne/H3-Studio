@@ -4,7 +4,7 @@
 
 **Crie vídeos no Mac. Escreva um prompt ou divida o roteiro em cenas, confira o resultado, junte os clipes e baixe o vídeo. Após a instalação, a geração funciona offline e sem cobrança por tokens.**
 
-**[Baixar para Mac · v1.0.5](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.5/H3-Studio-1.0.5-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.5/H3-Studio-1.0.5-macOS-arm64.dmg.sha256) · [Notas da versão](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.5) · [8 vídeos de exemplo](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Alterações](./CHANGELOG.md) · [Comentários](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Baixar para Mac · v1.0.6](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.6/H3-Studio-1.0.6-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.6/H3-Studio-1.0.6-macOS-arm64.dmg.sha256) · [Notas da versão](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.6) · [8 vídeos de exemplo](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Alterações](./CHANGELOG.md) · [Comentários](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
@@ -14,7 +14,7 @@ Testado no M5 Max com 128 GB de memória unificada. Reserve 120 GB para a instal
 
 ![H3 Studio · Texto para vídeo](./docs/images/generate.en.png)
 
-**Idioma** — Altere o idioma no menu de idiomas da janela. O desktop segue o sistema por padrão, o navegador de rede local segue o idioma do navegador. Cada dispositivo lembra a escolha independentemente, prompts, apelidos e títulos de obras anteriores permanecem inalterados.
+**Idioma** — Escolha o idioma na instalação ou clique no globo no canto superior direito da área de trabalho. Em telas estreitas, apenas o ícone aparece. Por padrão, o app segue o idioma do macOS. Cada navegador da rede local lembra sua escolha. A troca preserva os prompts, apelidos e títulos dos vídeos.
 
 ## 8 vídeos de exemplo
 
@@ -29,7 +29,7 @@ Testado no M5 Max com 128 GB de memória unificada. Reserve 120 GB para a instal
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.0.5-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.0.6-macOS-arm64.dmg.sha256
 ```
 
 ## Preparando componentes de execução
