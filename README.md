@@ -4,7 +4,9 @@
 
 **Create videos locally on your Mac. Write a prompt or split a script into shots, then preview, merge and download the clips. Once set up, generation runs offline with no token fees.**
 
-**[Download for Mac · v1.0.6](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.6/H3-Studio-1.0.6-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.6/H3-Studio-1.0.6-macOS-arm64.dmg.sha256) · [Release notes](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.6) · [8 sample videos](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Changelog](./CHANGELOG.md) · [Feedback](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Download for Mac · v1.0.7](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.7/H3-Studio-1.0.7-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.7/H3-Studio-1.0.7-macOS-arm64.dmg.sha256) · [Release notes](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.7) · [8 sample videos](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Changelog](./CHANGELOG.md) · [Feedback](https://github.com/daiwei02-wayne/H3-Studio/issues)
+
+> For public releases through v1.0.6, let the queue finish, quit with ⌘Q and replace the app manually. From v1.0.7, open About H3 Studio → Check for updates on the Mac and choose Update now when available. Downloads try Gitee first, then GitHub. Models, settings and videos stay in place when the app restarts.
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
@@ -29,7 +31,7 @@ Tested on an M5 Max with 128 GB of unified memory. Allow 120 GB for Standard or 
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.0.6-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.0.7-macOS-arm64.dmg.sha256
 ```
 
 Save both downloads in the same folder. Expect an OK result before opening the DMG. The app is ad hoc signed and has not been notarized by Apple. Review [Apple’s instructions](https://support.apple.com/en-us/102445) if macOS cannot verify the developer. Stop if the file is damaged or reported as malicious.
@@ -92,7 +94,7 @@ When a model is unavailable, check external drives, file paths, and storage spac
 
 ## Migrate, Upgrade, and Uninstall
 
-Wait for the queue to finish and exit the app. Upgrading only replaces the application binary. To move models, first copy the complete resource directory, select the new location, verify and test, then handle old files. Switching the project directory does not move existing projects, job records are distinguished by directory and sharing mode.
+To move models, first copy the complete resource directory, select the new location, verify and test, then handle old files. Switching the project directory does not move existing projects, job records are distinguished by directory and sharing mode.
 
 Back up projects, models, and the user resource library (Application Support/H3 Studio). Uninstalling the app retains the above data. "Remove local component configuration" only clears runtime components and conversion cache. Before full cleanup, verify directory contents in Finder and ensure backups are made.
 

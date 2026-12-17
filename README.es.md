@@ -4,7 +4,9 @@
 
 **Crea vídeos en tu Mac. Escribe un prompt o divide un guion en planos, revísalos, únelos y descárgalos. Tras la instalación puedes generar sin conexión y sin pagar por tokens.**
 
-**[Descargar para Mac · v1.0.6](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.6/H3-Studio-1.0.6-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.6/H3-Studio-1.0.6-macOS-arm64.dmg.sha256) · [Versión](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.6) · [8 vídeos de muestra](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Cambios](./CHANGELOG.md) · [Comentarios](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Descargar para Mac · v1.0.7](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.7/H3-Studio-1.0.7-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.7/H3-Studio-1.0.7-macOS-arm64.dmg.sha256) · [Versión](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.7) · [8 vídeos de muestra](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Cambios](./CHANGELOG.md) · [Comentarios](https://github.com/daiwei02-wayne/H3-Studio/issues)
+
+> Si usas una versión pública hasta la v1.0.6, espera a que termine la cola, sal con ⌘Q y sustituye la aplicación manualmente. Desde la v1.0.7, en el Mac abre Acerca de H3 Studio → Buscar actualizaciones y pulsa Actualizar ahora si hay una nueva versión. La descarga usa primero Gitee y, si falla, GitHub. Al reiniciar se conservan los modelos, los ajustes y los vídeos.
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
@@ -29,7 +31,7 @@ Probado en un Mac M5 Max con 128 GB de memoria unificada. Reserva 120 GB para la
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.0.6-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.0.7-macOS-arm64.dmg.sha256
 ```
 
 ## Preparando componentes de ejecución
@@ -90,7 +92,7 @@ Si el modelo no está disponible, verifica el disco externo, la ruta del archivo
 
 ## Migrar, actualizar y desinstalar
 
-Espera a que se complete la cola y cierra la aplicación. La actualización solo reemplaza la aplicación. Para mover modelos, copia primero el directorio de recursos completo, selecciona la nueva ubicación, verifica y prueba antes de gestionar los archivos antiguos. Cambiar el directorio de obras no mueve las obras anteriores, los registros de tareas se distinguen por directorio y modo de compartición.
+Para mover modelos, copia primero el directorio de recursos completo, selecciona la nueva ubicación, verifica y prueba antes de gestionar los archivos antiguos. Cambiar el directorio de obras no mueve las obras anteriores, los registros de tareas se distinguen por directorio y modo de compartición.
 
 Al realizar una copia de seguridad, conserva las obras, los modelos y la biblioteca de recursos del usuario en Application Support/H3 Studio. Al desinstalar la aplicación, conserva estos datos. «Eliminar la configuración de los componentes del equipo» solo borra los componentes de ejecución y el caché de conversión. Antes de una limpieza completa, confirma el contenido del directorio en Finder y realiza una copia de seguridad.
 

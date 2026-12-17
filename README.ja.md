@@ -4,7 +4,9 @@
 
 **Mac で動画を生成。プロンプトを入力するか、台本をショットに分割し、プレビュー、結合、ダウンロードができます。セットアップ後はオフラインで動作し、トークン料金はかかりません。**
 
-**[Mac 版をダウンロード · v1.0.6](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.6/H3-Studio-1.0.6-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.6/H3-Studio-1.0.6-macOS-arm64.dmg.sha256) · [リリース情報](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.6) · [サンプル動画 8 本](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新履歴](./CHANGELOG.md) · [フィードバック](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Mac 版をダウンロード · v1.0.7](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.7/H3-Studio-1.0.7-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.7/H3-Studio-1.0.7-macOS-arm64.dmg.sha256) · [リリース情報](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.7) · [サンプル動画 8 本](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新履歴](./CHANGELOG.md) · [フィードバック](https://github.com/daiwei02-wayne/H3-Studio/issues)
+
+> 公開版 v1.0.6 以前から更新する場合は、キューの完了後に ⌘Q で終了し、アプリを手動で置き換えてください。v1.0.7 からは Mac の「H3 Studio について → 更新を確認」で新版があれば「今すぐ更新」を選びます。Gitee からダウンロードできない場合は GitHub に切り替わります。再起動後もモデル、設定、作品は保持されます。
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
@@ -29,7 +31,7 @@ M5 Max、ユニファイドメモリ 128 GB の Mac で動作確認。標準版�
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.0.6-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.0.7-macOS-arm64.dmg.sha256
 ```
 
 ## 実行コンポーネントの準備
@@ -90,7 +92,7 @@ shasum -a 256 -c H3-Studio-1.0.6-macOS-arm64.dmg.sha256
 
 ## 移行、アップグレード、アンインストール
 
-キューが完了するまで待機し、アプリケーションを終了してください。アップグレードはアプリケーション本体のみを置き換えます。モデルの移動は、まず完全なリソースディレクトリをコピーし、新しい場所を再選択して検証・テストを行った後、旧ファイルを処理してください。作品ディレクトリの切替は旧作品を移動しません。タスク記録はディレクトリと共有モードに基づいて区別されます。
+モデルの移動は、まず完全なリソースディレクトリをコピーし、新しい場所を再選択して検証・テストを行った後、旧ファイルを処理してください。作品ディレクトリの切替は旧作品を移動しません。タスク記録はディレクトリと共有モードに基づいて区別されます。
 
 バックアップ時には、作品、モデル、およびユーザーリポジトリ Application Support/H3 Studio を保持します。アプリケーションのアンインストール時は上記データを保持します。「ローカルマシンコンポーネント設定の削除」は、実行コンポーネントおよび変換キャッシュのみをクリアします。完全なクリーンアップ前に、Finder でディレクトリの内容を確認し、バックアップを行ってください。
 

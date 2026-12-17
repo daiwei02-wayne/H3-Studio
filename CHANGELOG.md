@@ -1,5 +1,13 @@
 # H3 Studio · Release history / 更新记录
 
+## [v1.0.7 · In-app updates / 应用内更新](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.7)
+
+- Install v1.0.7 manually once if you use an earlier public release. For future updates, choose **About H3 Studio → Check for updates** on the Mac.
+- The app tries Gitee first and falls back to GitHub. It verifies the signature and SHA-256, waits for an idle queue, and backs up the app, preferences and job database before restarting. Models and videos remain in their folders.
+- 从旧版升级请先手动安装一次 v1.0.7。之后在 Mac 上打开 **关于 H3 Studio → 检查更新**，有新版时点 **一键升级**。局域网访客无法发起升级。
+- 优先从 Gitee 下载，失败时切换到 GitHub。校验签名和 SHA-256 后，应用会确认队列、上传和模型安装均已空闲，备份旧版、配置和任务数据库，再重启。模型和作品保留在原目录。
+- 若新版启动失败，应用会尝试恢复旧版。切换设置页语言时也减少了重复的磁盘扫描。
+
 ## [v1.0.6 · Language menu / 语言菜单](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.6)
 
 - The language menu now sits in the upper right, just before LAN sharing. On narrow screens, tap the globe.

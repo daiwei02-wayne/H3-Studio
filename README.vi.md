@@ -4,7 +4,9 @@
 
 **Tạo video ngay trên máy Mac. Nhập prompt hoặc chia kịch bản thành từng cảnh, sau đó xem trước, ghép và tải video. Sau khi cài đặt, bạn có thể tạo video ngoại tuyến mà không mất phí token.**
 
-**[Tải cho Mac · v1.0.6](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.6/H3-Studio-1.0.6-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.6/H3-Studio-1.0.6-macOS-arm64.dmg.sha256) · [Bản phát hành](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.6) · [8 video mẫu](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Nhật ký thay đổi](./CHANGELOG.md) · [Phản hồi](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Tải cho Mac · v1.0.7](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.7/H3-Studio-1.0.7-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.7/H3-Studio-1.0.7-macOS-arm64.dmg.sha256) · [Bản phát hành](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.7) · [8 video mẫu](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Nhật ký thay đổi](./CHANGELOG.md) · [Phản hồi](https://github.com/daiwei02-wayne/H3-Studio/issues)
+
+> Với bản phát hành công khai v1.0.6 trở về trước, hãy đợi hàng đợi hoàn tất, thoát bằng ⌘Q rồi thay ứng dụng thủ công. Từ v1.0.7, trên Mac hãy mở Giới thiệu về H3 Studio → Kiểm tra cập nhật và chọn Cập nhật ngay khi có bản mới. Ứng dụng tải từ Gitee trước, nếu lỗi sẽ chuyển sang GitHub. Mô hình, cài đặt và video được giữ nguyên sau khi khởi động lại.
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
@@ -29,7 +31,7 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.0.6-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.0.7-macOS-arm64.dmg.sha256
 ```
 
 ## Chuẩn bị các thành phần chạy
@@ -90,7 +92,7 @@ Khi mô hình không khả dụng, kiểm tra ổ đĩa ngoài, đường dẫn 
 
 ## Di chuyển, nâng cấp và gỡ cài đặt
 
-Hãy đợi hàng đợi hoàn tất và thoát ứng dụng. Nâng cấp chỉ thay thế ứng dụng. Di chuyển mô hình: sao chép toàn bộ thư mục tài nguyên, chọn lại vị trí mới, xác minh và kiểm tra thành công trước khi xử lý các tệp cũ. Chuyển đổi thư mục tác phẩm không di chuyển tác phẩm cũ, lịch sử nhiệm vụ được phân biệt theo thư mục và chế độ chia sẻ.
+Di chuyển mô hình: sao chép toàn bộ thư mục tài nguyên, chọn lại vị trí mới, xác minh và kiểm tra thành công trước khi xử lý các tệp cũ. Chuyển đổi thư mục tác phẩm không di chuyển tác phẩm cũ, lịch sử nhiệm vụ được phân biệt theo thư mục và chế độ chia sẻ.
 
 Khi sao lưu, hãy giữ lại tác phẩm, mô hình và thư viện tài nguyên người dùng Application Support/H3 Studio. Gỡ cài đặt ứng dụng sẽ giữ lại dữ liệu trên. "Xóa cấu hình thành phần máy" chỉ xóa các thành phần chạy và bộ nhớ đệm chuyển đổi. Trước khi dọn dẹp hoàn toàn, vui lòng xác minh nội dung thư mục trong Finder và thực hiện sao lưu.
 
