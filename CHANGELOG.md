@@ -1,4 +1,11 @@
-# H3 Studio 更新记录
+# H3 Studio · Release history / 更新记录
+
+## [v1.0.5 · Languages / 多语言界面](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.5)
+
+- Eight offline interface languages cover setup, creation, the shared queue, the library and searchable help. Choose a language using the globe. By default the desktop follows macOS and each LAN browser follows its own preferences.
+- The language setting stays on each client. Switching keeps prompts, uploaded files, nicknames and video titles intact.
+- 首次安装、工作台、队列状态与帮助搜索支持八种语言，默认跟随系统或浏览器。局域网设备可独立切换，保留当前输入与作品信息。
+- 升级前请等待队列结束，按 ⌘Q 退出后替换应用。保留运行组件、模型和作品目录。
 
 ## [v1.0.4 · 镜像下载与离线安装](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.4)
 
