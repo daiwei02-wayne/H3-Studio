@@ -1,5 +1,12 @@
 # H3 Studio 更新记录
 
+## [v1.0.4 · 镜像下载与离线安装](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.4)
+
+- 首次安装可选「国内镜像优先」或「仅 GitHub 原站」。默认模式在连接失败、下载持续过慢或校验失败时自动换源，保留可用的断点。
+- 在已安装的 Mac 上选择 **H3 Studio → 导出离线组件…**，将导出的文件夹复制到新 Mac，首次启动时点「离线安装…」。四个组件全部校验通过后才安装。
+- 模型优先复用本地文件。TaoMate 优先使用魔搭 ModelScope，其他权重可通过 HF Mirror 和原站获取。模型目录需单独准备，支持纯离线导入。
+- 从 v1.0.3 升级时，等队列结束，按 ⌘Q 退出并替换应用即可。保留已有运行组件、模型和作品目录。
+
 ## [v1.0.3 · 首个公开版本](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.3)
 
 面向 Apple Silicon 的 macOS 本地视频工作台。首次公开发布，使用临时签名，尚未经过 Apple 公证。

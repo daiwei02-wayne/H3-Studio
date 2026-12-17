@@ -10,7 +10,7 @@
     <a href="https://github.com/daiwei02-wayne/H3-Studio/releases"><img src="https://img.shields.io/github/downloads/daiwei02-wayne/H3-Studio/total?style=flat-square&label=downloads&color=248565" alt="累计下载"></a>
   </p>
   <p>
-    <a href="https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.3/H3-Studio-1.0.3-macOS-arm64.dmg"><strong>下载 macOS 安装包</strong></a>
+    <a href="https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.4/H3-Studio-1.0.4-macOS-arm64.dmg"><strong>下载 macOS 安装包</strong></a>
     · <a href="https://github.com/daiwei02-wayne/H3-Studio/releases/latest">版本与校验文件</a>
     · <a href="#本地生成样片">查看 8 条样片</a>
     · <a href="./CHANGELOG.md">更新记录</a>
@@ -87,7 +87,7 @@
 | --- | --- |
 | 平台 | Apple Silicon Mac，macOS 27 或更高版本。暂不支持 Intel Mac、Windows 或 Linux 主机 |
 | 实测设备 | M5 Max、128 GB 统一内存、macOS 27.2.1。其他配置尚未充分验证 |
-| 首次启动 | 需联网从 GitHub 下载约 387 MB 运行组件，自动校验，支持断点续传 |
+| 首次启动 | 约 387 MB 运行组件，可在线安装或从另一台 Mac 离线导入，支持续传和校验 |
 | 标准安装 | 文生视频、分镜与合并。模型约 66.6 GB，建议预留 120 GB |
 | 完整安装 | 另含人物参考和换脸功能。模型约 103.6 GB，建议预留 180 GB，并另留作品空间 |
 
@@ -95,9 +95,9 @@
 
 ## 第一次生成视频
 
-1. 下载 [H3 Studio v1.0.3](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.3) 的 DMG，打开后把 **H3 Studio** 拖进「应用程序」。镜像内附《快速开始》和《H3 Studio 使用手册》。
-2. 启动应用，点击「下载并安装」。Python、FFmpeg、ffprobe 和 Draw Things CLI 由应用从各项目的发布页获取，无需手动配置开发环境。
-3. 打开「模型管理」，第一次建议选「标准」和「优先本地 · 在线补齐」，选好目录后点击「开始安装」。已有完整模型可选「纯离线」，指向原模型目录。这个选项适用于模型安装步骤。
+1. 下载 [H3 Studio v1.0.4](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.4) 的 DMG，打开后把 **H3 Studio** 拖进「应用程序」。镜像内附《快速开始》和《H3 Studio 使用手册》。
+2. 首次启动默认「国内镜像优先」，点「下载并安装」。Python 优先访问南京大学镜像，其他组件使用 GH-Proxy 公共加速服务，失败时自动切换。需要直接访问上游时可选「仅 GitHub 原站」。
+3. 打开「模型管理」，选择「标准」和「优先本地 · 国内镜像优先」。选好目录后点击「开始安装」。应用会校验已有文件，只补齐缺失部分。TaoMate 优先使用魔搭，其他权重优先使用 HF Mirror。
 4. 安装完成后，点击「生成测试视频」，或进入「文生视频」选择 **768 × 448、3 秒**，输入下面的提示词并提交。
 5. 在「任务列表」查看进度。完成后到「作品库」播放、下载、复制路径，或直接在访达中定位文件。
 
@@ -106,11 +106,11 @@
 <details>
 <summary><strong>如何校验安装包？macOS 提示无法验证开发者怎么办？</strong></summary>
 
-从同一版本下载 DMG 和对应的 [.sha256 校验文件](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.3/H3-Studio-1.0.3-macOS-arm64.dmg.sha256)，放到「下载」目录，在终端执行以下命令。
+从同一版本下载 DMG 和对应的 [.sha256 校验文件](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.4/H3-Studio-1.0.4-macOS-arm64.dmg.sha256)，放到「下载」目录，在终端执行以下命令。
 
 ```bash
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.0.3-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.0.4-macOS-arm64.dmg.sha256
 ```
 
 文件名后显示 `OK` 表示校验一致。若校验失败，请停止安装并重新从本仓库下载。
@@ -118,6 +118,14 @@ shasum -a 256 -c H3-Studio-1.0.3-macOS-arm64.dmg.sha256
 本版使用临时签名，尚未经过 Apple 公证。首次打开可能遇到系统提示。确认下载来源和校验结果后，再按 [Apple 官方说明](https://support.apple.com/zh-cn/102445) 操作。如果系统提示存在恶意软件或文件已损坏，请停止安装。
 
 </details>
+
+## 如何在另一台 Mac 上离线安装
+
+1. 在已经装好运行组件的 Mac 上打开 v1.0.4，选择屏幕顶部的 **H3 Studio → 导出离线组件…**。选一个空目录，导出文件夹约 387 MB，里面只有 Python、FFmpeg、ffprobe 和 Draw Things CLI 的原始文件。
+2. 把安装包、导出的整个文件夹和模型目录分别复制到新 Mac。首次启动时点「离线安装…」，选择刚才导出的文件夹。四个文件都通过 SHA-256 校验才会安装。
+3. 打开「模型管理」，选「纯离线 · 导入已有目录」，指向完整的模型目录，勾选已准备好的功能后开始安装。换脸还需要一并复制配套的 FaceFusion 组件及 wheels。请保留原始目录，模型在原位置读取。
+
+在线安装会使用第三方镜像或公共加速服务，部分请求可能转到境外节点。下载中断可继续安装。校验失败的文件不会启用。网络受限时建议在另一台 Mac 准备好组件和模型后离线导入。
 
 ## 把长文案拆成多个镜头
 
