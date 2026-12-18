@@ -4,7 +4,7 @@
 
 **在 Mac 上製作影片。輸入提示詞或將腳本拆解成分鏡，再預覽、合併與下載。安裝完成後即可離線生成，無需支付 Token 費用。**
 
-**[下載 macOS 安裝檔 · v1.0.7](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.7/H3-Studio-1.0.7-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.7/H3-Studio-1.0.7-macOS-arm64.dmg.sha256) · [版本說明](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.7) · [8 部範例影片](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新記錄](./CHANGELOG.md) · [問題回報](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[下載 macOS 安裝檔 · v1.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg.sha256) · [版本說明](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.1.0) · [8 部範例影片](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新記錄](./CHANGELOG.md) · [問題回報](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
 > 從公開版 v1.0.6 或更早版本升級時，請等佇列完成，按 ⌘Q 結束並手動替換應用程式。從 v1.0.7 起，在桌面版選擇「關於 H3 Studio → 檢查更新」，有新版時點選「立即升級」。優先從 Gitee 下載，失敗時切換至 GitHub。重新啟動後保留模型、設定和作品。
 
@@ -31,7 +31,7 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.0.7-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.1.0-macOS-arm64.dmg.sha256
 ```
 
 ## 準備執行元件
@@ -54,15 +54,15 @@ shasum -a 256 -c H3-Studio-1.0.7-macOS-arm64.dmg.sha256
 
 自動時長是估算。固定時長按 24 fps 換算到模型允許的幀數，5 秒可能得到 5.17 秒。單段最長約 15.08 秒。匯入指令僅識別生成參數，不執行指令。
 
-## 分鏡與自動合併
+## 分鏡創作
 
-將人物與環境寫在正文前面，每個鏡頭單獨一段。在「拆解提示詞」裡貼上文案後點擊拆解，逐段檢查動作與時長，最多 24 段。
+在「分鏡創作」貼上文案，檢查標題、順序和時長，最多 24 段。多段全部成功後自動合併，保留編號原片。
 
 0–4秒｜晨霧   白鷺靜立水邊，晨霧散開。<br>4–8秒｜起飛   白鷺張開雙翼，水面泛起漣漪。
 
-需要整片時勾選自動合併。任務依次執行，各段按計畫裁切和拼接，獨立片段保留。某段失敗或被取消時合併會跳過。各段獨立生成，角色與光線可能變化。
+在作品庫切換完整影片和分鏡，單獨下載或匯出分鏡 ZIP。重新生成後，預覽待確認版本，按「確認替換並合併」。舊版本保留。失敗可單獨重試。舊任務可手動合併。
 
-![H3 Studio · 拆解提示詞](./docs/images/storyboard.png)
+![H3 Studio · 分鏡創作](./docs/images/storyboard.png)
 
 ## 人物參考與影片換臉
 

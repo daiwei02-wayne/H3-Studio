@@ -1,5 +1,12 @@
 # H3 Studio · Release history / 更新记录
 
+## [v1.1.0 · Storyboard / 分镜创作](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.1.0)
+
+- Queue and Library group shots by project. A multi-shot project merges automatically when all shots succeed. Download the full video, an individual shot or a ZIP of the numbered originals.
+- Preview regenerated shots before approving a replacement. Previous takes and full videos remain available. Retry unfinished shots and merge older batches manually.
+- 「分镜创作」默认按顺序生成并自动合并，保留编号原片。任务列表与作品库按作品分组，支持章节跳转、单段下载和分镜 ZIP。
+- 重生成后先预览，手动确认替换才会再次合并。保留原分镜和旧版成片。支持重试未完成的分镜，以及手动合并旧批次。
+
 ## [v1.0.7 · In-app updates / 应用内更新](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.7)
 
 - Install v1.0.7 manually once if you use an earlier public release. For future updates, choose **About H3 Studio → Check for updates** on the Mac.

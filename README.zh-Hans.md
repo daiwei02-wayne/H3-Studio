@@ -4,7 +4,7 @@
 
 **在 Mac 上本地生成视频。写提示词、拆分镜头、按顺序生成，再到作品库预览和导出。运行组件和模型装好后可离线生成，无需支付 Token 费用。**
 
-**[下载 macOS 安装包 · v1.0.7](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.7/H3-Studio-1.0.7-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.7/H3-Studio-1.0.7-macOS-arm64.dmg.sha256) · [发行说明](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.7) · [8 条视频样片](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新记录](./CHANGELOG.md) · [反馈问题](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[下载 macOS 安装包 · v1.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg.sha256) · [发行说明](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.1.0) · [8 条视频样片](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新记录](./CHANGELOG.md) · [反馈问题](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
 > 从公开版 v1.0.6 或更早版本升级，请先等队列完成，按 ⌘Q 退出，手动替换应用。自 v1.0.7 起，在桌面端选择「关于 H3 Studio → 检查更新」，有新版时点「一键升级」。优先从 Gitee 下载，失败时切换至 GitHub。重启后保留模型、配置和作品。
 
@@ -43,7 +43,7 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
 ## 第一次生成视频
 
-1. 下载 [H3 Studio v1.0.7](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.7) 的 DMG，打开后把 **H3 Studio** 拖进「应用程序」。镜像内附《快速开始》和《H3 Studio 使用手册》。
+1. 下载 [H3 Studio v1.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.1.0) 的 DMG，打开后把 **H3 Studio** 拖进「应用程序」。镜像内附《快速开始》和《H3 Studio 使用手册》。
 2. 首次启动默认「国内镜像优先」，点「下载并安装」。Python 优先访问南京大学镜像，其他组件使用 GH-Proxy 公共加速服务，失败时自动切换。需要直接访问上游时可选「仅 GitHub 原站」。
 3. 打开「模型管理」，选择「标准」和「优先本地 · 国内镜像优先」。选好目录后点击「开始安装」。应用会校验已有文件，只补齐缺失部分。TaoMate 优先使用魔搭，其他权重优先使用 HF Mirror。
 4. 安装完成后，点击「生成测试视频」，或进入「文生视频」选择 **768 × 448、3 秒**，输入下面的提示词并提交。
@@ -54,11 +54,11 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 <details>
 <summary><strong>如何校验安装包？macOS 提示无法验证开发者怎么办？</strong></summary>
 
-从同一版本下载 DMG 和对应的 [.sha256 校验文件](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.7/H3-Studio-1.0.7-macOS-arm64.dmg.sha256)，放到「下载」目录，在终端执行以下命令。
+从同一版本下载 DMG 和对应的 [.sha256 校验文件](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg.sha256)，放到「下载」目录，在终端执行以下命令。
 
 ```bash
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.0.7-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.1.0-macOS-arm64.dmg.sha256
 ```
 
 文件名后显示 `OK` 表示校验一致。若校验失败，请停止安装并重新从本仓库下载。
@@ -69,15 +69,15 @@ shasum -a 256 -c H3-Studio-1.0.7-macOS-arm64.dmg.sha256
 
 ## 如何在另一台 Mac 上离线安装
 
-1. 在已经装好运行组件的 Mac 上打开 v1.0.7，选择屏幕顶部的 **H3 Studio → 导出离线组件…**。选一个空目录，导出文件夹约 387 MB，里面只有 Python、FFmpeg、ffprobe 和 Draw Things CLI 的原始文件。
+1. 在已经装好运行组件的 Mac 上打开 v1.1.0，选择屏幕顶部的 **H3 Studio → 导出离线组件…**。选一个空目录，导出文件夹约 387 MB，里面只有 Python、FFmpeg、ffprobe 和 Draw Things CLI 的原始文件。
 2. 把安装包、导出的整个文件夹和模型目录分别复制到新 Mac。首次启动时点「离线安装…」，选择刚才导出的文件夹。四个文件都通过 SHA-256 校验才会安装。
 3. 打开「模型管理」，选「纯离线 · 导入已有目录」，指向完整的模型目录，勾选已准备好的功能后开始安装。换脸还需要一并复制配套的 FaceFusion 组件及 wheels。请保留原始目录，模型在原位置读取。
 
 在线安装会使用第三方镜像或公共加速服务，部分请求可能转到境外节点。下载中断可继续安装。校验失败的文件不会启用。网络受限时建议在另一台 Mac 准备好组件和模型后离线导入。
 
-## 把长文案拆成多个镜头
+## 分镜创作
 
-在「拆解提示词」粘贴带时间轴的脚本。开头可写共用场景和角色，后面按时间段描述动作。也能按段落、行或句子拆分。
+在「分镜创作」粘贴带时间轴的脚本。开头可以写共用场景和角色，后面按时间段描述动作。也可以按段落、行或句子拆分。
 
 ```text
 清晨的湖边，一只白鹭，写实自然纪录片。
@@ -92,12 +92,17 @@ shasum -a 256 -c H3-Studio-1.0.7-macOS-arm64.dmg.sha256
 侧面跟拍，白鹭贴着水面飞行。
 ```
 
-点击「拆解提示词」后，先检查每段的提示词、时长和顺序，再整批提交。每段单独保存，也可勾选「全部完成后自动合并」。各段独立生成，人物、动作和声音在切镜处可能变化。
+点击「拆解提示词」，检查作品名、各段提示词、时长和顺序，最多 24 段。多段全部生成成功后，系统按目标时长裁切并自动合并，另存完整视频。每段原片都保留，角色、光线和声音在切镜处可能变化。
+
+- **任务列表**按作品显示进度。展开可查看每个编号的状态、预览已完成的片段。失败或取消后可以只重试未完成的分镜。
+- **作品库**每部作品显示一张卡。点击「完整视频」可按章节跳转，切换到分镜后可以逐段预览、下载单个 MP4 或导出当前各段的 ZIP。
+- **调整单个镜头**时，选择分镜，点击「重新生成分镜」，修改提示词或随机种子。预览待确认版本，满意后点击「确认替换并合并」。原分镜和旧成片都可以从版本菜单中找回。
+- **旧任务**保留编号和文件。能确认归属的历史批次自动分组。未合并的旧批次可以手动点「合并成片」。若旧片帧数不足，该段按实际可用帧数拼接。
 
 <details>
 <summary>查看分镜编辑界面</summary>
 
-![时间轴拆解为独立任务，可调整顺序、时长及共用设定](./docs/images/storyboard.png)
+![分镜创作，五个编号分镜和自动合并时长预览](./docs/images/storyboard.png)
 
 </details>
 

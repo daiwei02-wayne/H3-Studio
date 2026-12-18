@@ -4,7 +4,7 @@
 
 **Crie vídeos no Mac. Escreva um prompt ou divida o roteiro em cenas, confira o resultado, junte os clipes e baixe o vídeo. Após a instalação, a geração funciona offline e sem cobrança por tokens.**
 
-**[Baixar para Mac · v1.0.7](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.7/H3-Studio-1.0.7-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.7/H3-Studio-1.0.7-macOS-arm64.dmg.sha256) · [Notas da versão](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.7) · [8 vídeos de exemplo](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Alterações](./CHANGELOG.md) · [Comentários](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Baixar para Mac · v1.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg.sha256) · [Notas da versão](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.1.0) · [8 vídeos de exemplo](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Alterações](./CHANGELOG.md) · [Comentários](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
 > Se você usa a versão pública v1.0.6 ou anterior, aguarde o fim da fila, saia com ⌘Q e substitua o app manualmente. A partir da v1.0.7, no Mac, abra Sobre o H3 Studio → Verificar atualizações e selecione Atualizar agora quando houver uma nova versão. O download usa primeiro o Gitee e, em caso de falha, o GitHub. O app reinicia e mantém seus modelos, ajustes e vídeos.
 
@@ -31,7 +31,7 @@ Testado no M5 Max com 128 GB de memória unificada. Reserve 120 GB para a instal
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.0.7-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.1.0-macOS-arm64.dmg.sha256
 ```
 
 ## Preparando componentes de execução
@@ -54,15 +54,15 @@ O prompt pode ser escrito na ordem: sujeito, cenário, ação, câmera, som. Por
 
 A duração automática é uma estimativa. A duração fixa é convertida para o número de quadros permitido pelo modelo a 24 fps, 5 segundos podem resultar em 5,17 segundos. A duração máxima de um único segmento é de aproximadamente 15,08 segundos. Os comandos de importação reconhecem apenas os parâmetros de geração, não executam comandos.
 
-## Quadros e mesclagem automática
+## Storyboard
 
-Escreva os personagens e o ambiente antes do texto principal, com cada plano em um parágrafo separado. Cole o texto em "Dividir Prompt" e clique em Dividir, verifique as ações e a duração de cada parágrafo, no máximo 24 parágrafos.
+Cole o roteiro em Storyboard e confira o título, a ordem e a duração de até 24 cenas. Duas ou mais cenas são unidas automaticamente quando todas terminam com sucesso. Os originais numerados são mantidos.
 
 0–4s | Névoa matinal   Garça-branca parada à beira d'água, a névoa se dissipa.<br>4–8s | Decolar   A garça abre as asas, ondulações surgem na água.
 
-Selecione "Mesclar automaticamente" se desejar o vídeo completo. As tarefas são executadas sequencialmente, cortando e unindo os planos conforme o planejado, mantendo os clipes independentes. Se um plano falhar ou for cancelado, a mesclagem será ignorada. Cada plano é gerado independentemente, podendo haver variações nos personagens e na iluminação.
+Na biblioteca, alterne entre vídeo e cenas. Baixe um MP4 ou o ZIP das cenas. Depois de gerar de novo, confira a versão e escolha “Substituir e unir”. As antigas ficam disponíveis. Repita cenas com falha ou una lotes antigos manualmente.
 
-![H3 Studio · Dividir prompt](./docs/images/storyboard.en.png)
+![H3 Studio · Storyboard](./docs/images/storyboard.en.png)
 
 ## Referência de personagem e troca de rosto
 

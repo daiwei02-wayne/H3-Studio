@@ -4,7 +4,7 @@
 
 **Create videos locally on your Mac. Write a prompt or split a script into shots, then preview, merge and download the clips. Once set up, generation runs offline with no token fees.**
 
-**[Download for Mac · v1.0.7](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.7/H3-Studio-1.0.7-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.7/H3-Studio-1.0.7-macOS-arm64.dmg.sha256) · [Release notes](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.7) · [8 sample videos](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Changelog](./CHANGELOG.md) · [Feedback](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Download for Mac · v1.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg.sha256) · [Release notes](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.1.0) · [8 sample videos](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Changelog](./CHANGELOG.md) · [Feedback](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
 > For public releases through v1.0.6, let the queue finish, quit with ⌘Q and replace the app manually. From v1.0.7, open About H3 Studio → Check for updates on the Mac and choose Update now when available. Downloads try Gitee first, then GitHub. Models, settings and videos stay in place when the app restarts.
 
@@ -31,7 +31,7 @@ Tested on an M5 Max with 128 GB of unified memory. Allow 120 GB for Standard or 
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.0.7-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.1.0-macOS-arm64.dmg.sha256
 ```
 
 Save both downloads in the same folder. Expect an OK result before opening the DMG. The app is ad hoc signed and has not been notarized by Apple. Review [Apple’s instructions](https://support.apple.com/en-us/102445) if macOS cannot verify the developer. Stop if the file is damaged or reported as malicious.
@@ -56,15 +56,15 @@ Describe your subject, the scene, movement, camera and sound. For example, an eg
 
 Auto estimates the duration. At 24 fps, a 5-second selection can produce 5.17 s after rounding to a supported frame count. The maximum is about 15.08 s per shot. Command import only reads parameters. It never runs commands.
 
-## Shots and Auto Merge
+## Storyboard
 
-Place character and environment descriptions before the main text, with each shot on a separate line. Paste the script into the Split Prompt section and click Split, then review actions and durations paragraph by paragraph (up to 24 segments).
+Paste your script in Storyboard and check the title, order and length of up to 24 shots. Two or more shots merge automatically once all succeed. Numbered originals are kept.
 
 0–4s | Morning Mist: A white egret stands still by the water as the morning fog clears.<br>4–8s | Takeoff: The egret spreads its wings, creating ripples on the water surface.
 
-Check Auto Merge for the entire video. Jobs execute sequentially, cutting and stitching segments as planned, while keeping independent clips. If a segment fails or is cancelled, the merge skips it. Segments are generated independently, so characters and lighting may vary.
+Switch between the full video and shots in the library. Download an MP4 or a ZIP of the shots. After regenerating, preview the take and choose “Use this version and merge”. Older versions stay available. Retry failed shots or merge older batches manually.
 
-![H3 Studio · Split prompt](./docs/images/storyboard.en.png)
+![H3 Studio · Storyboard](./docs/images/storyboard.en.png)
 
 ## Character Reference and Video Face Swap
 

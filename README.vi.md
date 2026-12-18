@@ -4,7 +4,7 @@
 
 **Tạo video ngay trên máy Mac. Nhập prompt hoặc chia kịch bản thành từng cảnh, sau đó xem trước, ghép và tải video. Sau khi cài đặt, bạn có thể tạo video ngoại tuyến mà không mất phí token.**
 
-**[Tải cho Mac · v1.0.7](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.7/H3-Studio-1.0.7-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.7/H3-Studio-1.0.7-macOS-arm64.dmg.sha256) · [Bản phát hành](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.7) · [8 video mẫu](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Nhật ký thay đổi](./CHANGELOG.md) · [Phản hồi](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Tải cho Mac · v1.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg.sha256) · [Bản phát hành](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.1.0) · [8 video mẫu](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Nhật ký thay đổi](./CHANGELOG.md) · [Phản hồi](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
 > Với bản phát hành công khai v1.0.6 trở về trước, hãy đợi hàng đợi hoàn tất, thoát bằng ⌘Q rồi thay ứng dụng thủ công. Từ v1.0.7, trên Mac hãy mở Giới thiệu về H3 Studio → Kiểm tra cập nhật và chọn Cập nhật ngay khi có bản mới. Ứng dụng tải từ Gitee trước, nếu lỗi sẽ chuyển sang GitHub. Mô hình, cài đặt và video được giữ nguyên sau khi khởi động lại.
 
@@ -31,7 +31,7 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.0.7-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.1.0-macOS-arm64.dmg.sha256
 ```
 
 ## Chuẩn bị các thành phần chạy
@@ -54,15 +54,15 @@ Có thể viết gợi ý theo thứ tự chủ thể, bối cảnh, hành độ
 
 Thời lượng tự động là ước tính. Thời lượng cố định được quy đổi sang số khung hình cho phép của mô hình theo 24 fps, 5 giây có thể nhận được 5,17 giây. Một đoạn dài nhất khoảng 15,08 giây. Lệnh nhập chỉ nhận biết tham số tạo, không thực thi lệnh.
 
-## Cảnh quay và hợp nhất tự động
+## Kịch bản cảnh
 
-Viết nhân vật và môi trường ở đầu văn bản, mỗi cảnh quay là một đoạn riêng. Dán văn bản vào mục "Phân tích prompt" và nhấn "Phân tích", kiểm tra từng đoạn hành động và thời lượng, tối đa 24 đoạn.
+Dán kịch bản vào Kịch bản cảnh, kiểm tra tiêu đề, thứ tự và thời lượng tối đa 24 cảnh. Nếu có nhiều cảnh, hệ thống tự ghép sau khi tất cả thành công và giữ bản gốc đánh số.
 
 0–4s｜Sương sớm   Cò trắng đứng yên bên nước, sương tan.<br>4–8s｜Bay lên   Cò trắng dang rộng đôi cánh, mặt nước gợn sóng.
 
-Cần tích chọn "Hợp nhất tự động" nếu muốn tạo toàn bộ video. Nhiệm vụ sẽ được thực hiện tuần tự, các đoạn được cắt và ghép theo kế hoạch, giữ lại các đoạn độc lập. Nếu một đoạn thất bại hoặc bị hủy, quá trình hợp nhất sẽ bỏ qua đoạn đó. Các đoạn được tạo độc lập, nhân vật và ánh sáng có thể thay đổi.
+Chuyển giữa video đầy đủ và các cảnh trong thư viện. Tải MP4 hoặc ZIP các cảnh. Sau khi tạo lại, xem trước rồi chọn “Thay thế và ghép”. Các bản cũ vẫn còn. Có thể thử lại cảnh lỗi hoặc ghép thủ công dự án cũ.
 
-![H3 Studio · Tách prompt](./docs/images/storyboard.en.png)
+![H3 Studio · Kịch bản cảnh](./docs/images/storyboard.en.png)
 
 ## Tham chiếu nhân vật và Face swap
 

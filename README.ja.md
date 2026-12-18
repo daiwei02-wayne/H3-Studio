@@ -4,7 +4,7 @@
 
 **Mac で動画を生成。プロンプトを入力するか、台本をショットに分割し、プレビュー、結合、ダウンロードができます。セットアップ後はオフラインで動作し、トークン料金はかかりません。**
 
-**[Mac 版をダウンロード · v1.0.7](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.7/H3-Studio-1.0.7-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.0.7/H3-Studio-1.0.7-macOS-arm64.dmg.sha256) · [リリース情報](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.0.7) · [サンプル動画 8 本](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新履歴](./CHANGELOG.md) · [フィードバック](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Mac 版をダウンロード · v1.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg.sha256) · [リリース情報](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.1.0) · [サンプル動画 8 本](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新履歴](./CHANGELOG.md) · [フィードバック](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
 > 公開版 v1.0.6 以前から更新する場合は、キューの完了後に ⌘Q で終了し、アプリを手動で置き換えてください。v1.0.7 からは Mac の「H3 Studio について → 更新を確認」で新版があれば「今すぐ更新」を選びます。Gitee からダウンロードできない場合は GitHub に切り替わります。再起動後もモデル、設定、作品は保持されます。
 
@@ -31,7 +31,7 @@ M5 Max、ユニファイドメモリ 128 GB の Mac で動作確認。標準版�
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.0.7-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.1.0-macOS-arm64.dmg.sha256
 ```
 
 ## 実行コンポーネントの準備
@@ -54,15 +54,15 @@ shasum -a 256 -c H3-Studio-1.0.7-macOS-arm64.dmg.sha256
 
 自動時間は概算です。固定時間は 24 fps に換算してモデルが許可するフレーム数に合わせられ、5 秒が 5.17 秒になる場合があります。単一セグメントの最大長は約 15.08 秒です。インポートコマンドは生成パラメータのみを認識し、コマンドは実行しません。
 
-## ショット分割と自動マージ
+## 絵コンテ
 
-人物と環境を本文の前に記述し、各ショットを独立した段落とします。「プロンプト分解」にテキストを貼り付けて「分解」をクリックし、動作と時間を確認してください。最大24段落まで。
+「絵コンテ」に台本を貼り、最大 24 カットのタイトル、順序、長さを確認します。複数カットは全て成功すると自動結合され、番号付きの元動画も残ります。
 
 0–4秒｜朝霧 白鷺が水辺に静かに佇み、朝霧が晴れる。<br>4–8秒｜飛び立つ 白鷺が翼を広げ、水面に波紋が広がる。
 
-全編の結合が必要な場合は「自動結合」をチェックしてください。タスクは順次実行され、各セクションは計画通りに切り取られ結合され、独立したクリップは保持されます。一部のセクションが失敗またはキャンセルされた場合、結合はスキップされます。各セクションは独立して生成されるため、キャラクターや照明が変化する可能性があります。
+ライブラリで完成動画とカットを切り替え、個別または ZIP で保存します。再生成後はプレビューし「差し替えて結合」を選びます。旧版は残ります。失敗したカットの再試行や旧作品の手動結合もできます。
 
-![H3 Studio · プロンプトを分割](./docs/images/storyboard.en.png)
+![H3 Studio · 絵コンテ](./docs/images/storyboard.en.png)
 
 ## 人物参照と動画顔入れ
 
