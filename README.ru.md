@@ -4,7 +4,9 @@
 
 **Создавайте видео на Mac. Введите промпт или разбейте сценарий на сцены, просмотрите, объедините и скачайте ролики. После установки генерация работает офлайн без платы за токены.**
 
-**[Скачать для Mac · v1.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg.sha256) · [О выпуске](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.1.0) · [8 примеров видео](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Изменения](./CHANGELOG.md) · [Обратная связь](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Скачать для Mac · v1.2.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.2.0/H3-Studio-1.2.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.2.0/H3-Studio-1.2.0-macOS-arm64.dmg.sha256) · [О выпуске](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.2.0) · [8 примеров видео](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Изменения](./CHANGELOG.md) · [Обратная связь](https://github.com/daiwei02-wayne/H3-Studio/issues)
+
+> **v1.2.0** · В разделе моделей стилей можно установить любую из 8 LoRA. Для видео по тексту и раскадровки по умолчанию выбран исходный стиль. При выборе стиля автоматически применяются ключевые слова и рекомендуемая сила, которую можно изменить. Стиль общий для всех кадров и сохраняется при повторной генерации.
 
 > При обновлении с публичной версии v1.0.6 или более ранней дождитесь завершения очереди, выйдите через ⌘Q и замените приложение вручную. Начиная с v1.0.7 откройте на Mac «О H3 Studio → Проверить обновления». Если доступна новая версия, нажмите «Обновить сейчас». Загрузка идёт с Gitee, при сбое — с GitHub. После перезапуска модели, настройки и видео сохраняются.
 
@@ -31,7 +33,7 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.1.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.2.0-macOS-arm64.dmg.sha256
 ```
 
 ## Подготовка компонентов

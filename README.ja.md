@@ -4,7 +4,9 @@
 
 **Mac で動画を生成。プロンプトを入力するか、台本をショットに分割し、プレビュー、結合、ダウンロードができます。セットアップ後はオフラインで動作し、トークン料金はかかりません。**
 
-**[Mac 版をダウンロード · v1.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg.sha256) · [リリース情報](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.1.0) · [サンプル動画 8 本](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新履歴](./CHANGELOG.md) · [フィードバック](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Mac 版をダウンロード · v1.2.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.2.0/H3-Studio-1.2.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.2.0/H3-Studio-1.2.0-macOS-arm64.dmg.sha256) · [リリース情報](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.2.0) · [サンプル動画 8 本](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新履歴](./CHANGELOG.md) · [フィードバック](https://github.com/daiwei02-wayne/H3-Studio/issues)
+
+> **v1.2.0** · モデル管理のスタイルモデルから必要な LoRA を選んでインストールします（全 8 種類）。テキスト動画と絵コンテの初期設定はオリジナルです。選択すると推奨強度とトリガー語が自動適用され、強度は調整できます。スタイルは全カット共通で再生成時も保持されます。
 
 > 公開版 v1.0.6 以前から更新する場合は、キューの完了後に ⌘Q で終了し、アプリを手動で置き換えてください。v1.0.7 からは Mac の「H3 Studio について → 更新を確認」で新版があれば「今すぐ更新」を選びます。Gitee からダウンロードできない場合は GitHub に切り替わります。再起動後もモデル、設定、作品は保持されます。
 
@@ -31,7 +33,7 @@ M5 Max、ユニファイドメモリ 128 GB の Mac で動作確認。標準版�
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.1.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.2.0-macOS-arm64.dmg.sha256
 ```
 
 ## 実行コンポーネントの準備

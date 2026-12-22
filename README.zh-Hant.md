@@ -4,7 +4,9 @@
 
 **在 Mac 上製作影片。輸入提示詞或將腳本拆解成分鏡，再預覽、合併與下載。安裝完成後即可離線生成，無需支付 Token 費用。**
 
-**[下載 macOS 安裝檔 · v1.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg.sha256) · [版本說明](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.1.0) · [8 部範例影片](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新記錄](./CHANGELOG.md) · [問題回報](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[下載 macOS 安裝檔 · v1.2.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.2.0/H3-Studio-1.2.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.2.0/H3-Studio-1.2.0-macOS-arm64.dmg.sha256) · [版本說明](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.2.0) · [8 部範例影片](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新記錄](./CHANGELOG.md) · [問題回報](https://github.com/daiwei02-wayne/H3-Studio/issues)
+
+> **v1.2.0** · 在「模型管理 → 風格模型」按需安裝 8 款 LoRA。文生影片和分鏡創作預設使用原版。選擇風格後自動設定推薦強度和觸發詞，可調整強度。整組分鏡共用風格，重新生成時保留。
 
 > 從公開版 v1.0.6 或更早版本升級時，請等佇列完成，按 ⌘Q 結束並手動替換應用程式。從 v1.0.7 起，在桌面版選擇「關於 H3 Studio → 檢查更新」，有新版時點選「立即升級」。優先從 Gitee 下載，失敗時切換至 GitHub。重新啟動後保留模型、設定和作品。
 
@@ -31,7 +33,7 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.1.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.2.0-macOS-arm64.dmg.sha256
 ```
 
 ## 準備執行元件

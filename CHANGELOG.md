@@ -1,5 +1,15 @@
 # H3 Studio · Release history / 更新记录
 
+## [v1.2.0 · Video styles / 视频风格](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.2.0)
+
+- Text to video and Storyboard default to Original with the same three-step TaoMate setup. Choose a style to apply its recommended strength and trigger words where needed. Adjust the slider or click the recommended value to reset it.
+- On the host Mac, open Models → Style models to install any of eight LoRAs on demand. Choose from cinematic, realism, cinematic fantasy, 2D anime, 3D animation, ink wash, human motion and motion repair. Downloads support resume, checksums and offline import. LAN clients can use installed styles.
+- All shots in a storyboard share one style and strength. Regenerating a shot keeps these settings. Original prompts, existing jobs and videos stay available.
+
+- 文生视频和分镜创作默认使用「原版」，继续使用 TaoMate 三步加速。选择风格后会套用推荐强度，按需补充触发词。可拖动滑块调整强度，点击推荐值即可恢复。
+- 主机在「模型管理 → 风格模型」按需安装电影感、真人写实、奇幻电影、二维动漫、3D 动画、东方水墨、人物运动或动作修复。支持续传、校验及离线导入。局域网用户可直接使用主机已安装的风格。
+- 整组分镜共用一种风格和强度，重生成时沿用原设置。原始提示词保留，已有任务和作品可继续使用。
+
 ## [v1.1.0 · Storyboard / 分镜创作](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.1.0)
 
 - Queue and Library group shots by project. A multi-shot project merges automatically when all shots succeed. Download the full video, an individual shot or a ZIP of the numbered originals.

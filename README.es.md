@@ -4,7 +4,9 @@
 
 **Crea vídeos en tu Mac. Escribe un prompt o divide un guion en planos, revísalos, únelos y descárgalos. Tras la instalación puedes generar sin conexión y sin pagar por tokens.**
 
-**[Descargar para Mac · v1.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg.sha256) · [Versión](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.1.0) · [8 vídeos de muestra](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Cambios](./CHANGELOG.md) · [Comentarios](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Descargar para Mac · v1.2.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.2.0/H3-Studio-1.2.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.2.0/H3-Studio-1.2.0-macOS-arm64.dmg.sha256) · [Versión](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.2.0) · [8 vídeos de muestra](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Cambios](./CHANGELOG.md) · [Comentarios](https://github.com/daiwei02-wayne/H3-Studio/issues)
+
+> **v1.2.0** · Instala las LoRA que necesites entre las 8 de Modelos → Modelos de estilo. Texto a vídeo y Guion gráfico usan Original por defecto. Al elegir un estilo se aplican las palabras de activación y la intensidad recomendada, que puedes ajustar. Todas las tomas comparten el estilo y lo conservan al regenerarse.
 
 > Si usas una versión pública hasta la v1.0.6, espera a que termine la cola, sal con ⌘Q y sustituye la aplicación manualmente. Desde la v1.0.7, en el Mac abre Acerca de H3 Studio → Buscar actualizaciones y pulsa Actualizar ahora si hay una nueva versión. La descarga usa primero Gitee y, si falla, GitHub. Al reiniciar se conservan los modelos, los ajustes y los vídeos.
 
@@ -31,7 +33,7 @@ Probado en un Mac M5 Max con 128 GB de memoria unificada. Reserva 120 GB para la
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.1.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.2.0-macOS-arm64.dmg.sha256
 ```
 
 ## Preparando componentes de ejecución

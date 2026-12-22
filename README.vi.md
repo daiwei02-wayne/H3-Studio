@@ -4,7 +4,9 @@
 
 **Tạo video ngay trên máy Mac. Nhập prompt hoặc chia kịch bản thành từng cảnh, sau đó xem trước, ghép và tải video. Sau khi cài đặt, bạn có thể tạo video ngoại tuyến mà không mất phí token.**
 
-**[Tải cho Mac · v1.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.1.0/H3-Studio-1.1.0-macOS-arm64.dmg.sha256) · [Bản phát hành](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.1.0) · [8 video mẫu](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Nhật ký thay đổi](./CHANGELOG.md) · [Phản hồi](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Tải cho Mac · v1.2.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.2.0/H3-Studio-1.2.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.2.0/H3-Studio-1.2.0-macOS-arm64.dmg.sha256) · [Bản phát hành](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.2.0) · [8 video mẫu](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Nhật ký thay đổi](./CHANGELOG.md) · [Phản hồi](https://github.com/daiwei02-wayne/H3-Studio/issues)
+
+> **v1.2.0** · Cài từng LoRA trong 8 tùy chọn ở mục Mô hình phong cách. Tạo video từ văn bản và phân cảnh mặc định dùng kiểu Gốc. Khi chọn kiểu, ứng dụng tự thêm từ kích hoạt và đặt cường độ đề xuất. Bạn có thể điều chỉnh cường độ. Các cảnh dùng chung kiểu và giữ nguyên khi tạo lại.
 
 > Với bản phát hành công khai v1.0.6 trở về trước, hãy đợi hàng đợi hoàn tất, thoát bằng ⌘Q rồi thay ứng dụng thủ công. Từ v1.0.7, trên Mac hãy mở Giới thiệu về H3 Studio → Kiểm tra cập nhật và chọn Cập nhật ngay khi có bản mới. Ứng dụng tải từ Gitee trước, nếu lỗi sẽ chuyển sang GitHub. Mô hình, cài đặt và video được giữ nguyên sau khi khởi động lại.
 
@@ -31,7 +33,7 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.1.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.2.0-macOS-arm64.dmg.sha256
 ```
 
 ## Chuẩn bị các thành phần chạy
