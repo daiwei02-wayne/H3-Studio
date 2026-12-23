@@ -2,13 +2,13 @@
 
 **English** · [简体中文](./README.zh-Hans.md) · [繁體中文](./README.zh-Hant.md) · [日本語](./README.ja.md) · [Español](./README.es.md) · [Português (Brasil)](./README.pt-BR.md) · [Русский](./README.ru.md) · [Tiếng Việt](./README.vi.md)
 
-**Create videos locally on your Mac. Write a prompt or split a script into shots, then preview, merge and download the clips. Once set up, generation runs offline with no token fees.**
+**Create videos locally on your Mac.** Write a prompt or split a script into shots. Preview the full cut, download numbered clips or regenerate just one shot. Once the runtime and models are installed, generation works offline with no token fees.
 
-**[Download for Mac · v1.2.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.2.0/H3-Studio-1.2.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.2.0/H3-Studio-1.2.0-macOS-arm64.dmg.sha256) · [Release notes](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.2.0) · [8 sample videos](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Changelog](./CHANGELOG.md) · [Feedback](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Download for Mac · v1.3.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.3.0/H3-Studio-1.3.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.3.0/H3-Studio-1.3.0-macOS-arm64.dmg.sha256) · [Release notes](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.3.0) · [8 sample videos](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Changelog](./CHANGELOG.md) · [Feedback](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v1.2.0** · Install any of the 8 optional LoRAs under Models → Style models. Text to video and Storyboard default to Original. Selecting a style applies its suggested strength and trigger words. Adjust strength as needed. All shots share the style and keep it on regeneration.
+> **v1.3.0** · Pause a shot or a whole storyboard, move urgent jobs to the front and choose what each browser can see on your network. [Queue controls](#queue-and-library) · [LAN sharing](#lan-sharing)
 
-> For public releases through v1.0.6, let the queue finish, quit with ⌘Q and replace the app manually. From v1.0.7, open About H3 Studio → Check for updates on the Mac and choose Update now when available. Downloads try Gitee first, then GitHub. Models, settings and videos stay in place when the app restarts.
+> Wait for the queue to empty. From v1.0.7, open About → Check for updates and click Update now. Downloads try Gitee first, then GitHub. On earlier versions, quit with ⌘Q and replace the app. Models, settings, jobs and videos stay in place.
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
@@ -33,7 +33,7 @@ Tested on an M5 Max with 128 GB of unified memory. Allow 120 GB for Standard or 
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.2.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.3.0-macOS-arm64.dmg.sha256
 ```
 
 Save both downloads in the same folder. Expect an OK result before opening the DMG. The app is ad hoc signed and has not been notarized by Apple. Review [Apple’s instructions](https://support.apple.com/en-us/102445) if macOS cannot verify the developer. Stop if the file is damaged or reported as malicious.
@@ -50,9 +50,11 @@ Open Models and choose Standard, Full or Custom. Standard downloads about 66.6 G
 
 H3 Studio checks local files before using mirrors and tries ModelScope first for TaoMate. To work offline, choose “Offline · Import a folder” and select a complete model folder. Face swap also requires the matching FaceFusion archive and Python wheels. Keep the original files in place.
 
+Install any of the 8 optional LoRAs under Models → Style models. Text to video and Storyboard default to Original. Selecting a style applies its suggested strength and trigger words. Adjust strength as needed. All shots share the style and keep it on regeneration.
+
 ## Generate your first video
 
-In Models, click “Generate test video”. Or open Text to video, choose “Fox in snow”, select 768 × 448 and 3 s, then click “Generate video”. Track the job in Queue and click Preview when it finishes.
+In Text to video, pick “Fox in snow” and submit. New videos use 1344 × 768, or 768 × 1344 for a 9:16 prompt. Manual selection takes priority. To check the installation, generate a test video in Models.
 
 Describe your subject, the scene, movement, camera and sound. For example, an egret skims a lake at dawn. The camera follows smoothly as birds sing and water ripples in the distance.
 
@@ -70,33 +72,37 @@ Switch between the full video and shots in the library. Download an MP4 or a ZIP
 
 ## Character Reference and Video Face Swap
 
-Use authorized materials that comply with component licenses. For Photo to Video, add 1 to 9 clear photos of the same person, input actions and scenes, and select 20 or 50 steps. Face Correction requires a separate Face Swap component, the original photo before correction is retained.
+Use authorized material within the component licenses. Add 1–9 photos of the same person. The default is 50 steps for detail. Choose 20 for a preview. Face correction requires the face swap component and saves a separate copy.
 
-For Video Face Swap, upload a video or select one from the Library. For multi-person scenes, specify the reference time and target position first. Photos should ideally cover both front and side views. Small faces, occlusions, or rapid turns may affect results.
+Upload a video or select one from the library. Face swaps use a 512 × 512 region with enhancement off by default. For multiple people, choose a reference frame and face position. Small faces, obstructions and quick turns can affect results.
 
 ## Queue and Library
 
-The workspace processes one job at a time. Filter by status or view only your own jobs. After cancellation, wait for the status to update before resubmitting. Hosts can delete completed jobs, after secondary confirmation, records and associated output directories are permanently deleted.
+The Mac runs one job at a time. To run a quick test ahead of a long storyboard, select **Pause group** and let the current shot finish. Choose **⋯ → Run next** on the test job. When the test is done, resume the group. You can also drag a job number or group title to change the order. Shot numbering and the final cut stay in script order.
 
-The Library supports previewing, downloading, searching, renaming, favoriting, archiving, and restoring. Archiving retains files. Hosts can locate, copy video files or paths in Finder, or open the system sharing panel.
+An immediate pause means the current clip starts over on resume. Finished shots stay available. Pauses and queue order survive restarts. **Resume all** leaves individually paused jobs and groups on hold. **Cancel all** includes paused jobs and cannot be undone. Finished videos are kept.
+
+Use Library to search, preview and download available videos. On the Mac, you can also rename, favorite, archive, restore or reveal files in Finder. Archiving keeps the files. Deleting a job removes its record and the associated output after confirmation.
 
 ## LAN sharing
 
-Click LAN Sharing in the top-right corner of the host and select Enable Sharing. Click Copy Address, then open it in a mobile or computer browser on the same LAN. Visitors can submit video jobs, view sharing progress, and download shared videos. No software installation is required.
+1. On the Mac, open **Settings → Sharing**. To keep submissions separate, enable **User isolation** before turning on **LAN sharing**.
+2. Click **Copy Address** and open the address on a phone or computer on the same subnet. After changing networks, use the refresh icon beside the address and copy the new link.
+3. Guests can submit jobs, check progress and download videos they can see. Only the desktop app can manage the queue, settings and library. Turning off sharing disconnects guests while queued jobs continue.
 
-All jobs share a single queue and execute sequentially. Disabling sharing immediately disconnects visitors, but submitted jobs continue running. Prompts and final videos in local-only mode remain private. Sharing settings persist until the next launch.
+> **Both switches default to off.** Sharing without isolation gives every visitor access to everyone’s past jobs, prompts and videos, including work created while sharing was off. With isolation on, each browser sees only its submissions. A cookie identifies the browser. Clearing cookies or switching browsers creates a new identity. The desktop app retains access to all jobs.
 
-Members on the same subnet do not need to log in. Enable only on trusted networks, do not map to the public internet. After changing networks, select Re-detect Address. If other devices cannot connect, check the host's network permissions, ensure devices are on the same subnet, and review the router's guest isolation settings.
+Use a trusted local network. Visitors do not need an account. Keep the port off the public internet. If a device cannot connect, check local network permissions and the router’s guest isolation settings.
 
 ## Troubleshooting and Fixes
 
 If model download is interrupted, return to Models to resume, the app will automatically switch sources. If verification fails, check space, network, and the selected directory. Component installation supports offline import from a directory containing python.tar.gz, ffmpeg, ffprobe, and draw-things-cli.
 
-When a model is unavailable, check external drives, file paths, and storage space. Click App and Repair to re-establish the runtime environment. If local tools are corrupted, replace them with the same version of the application. System settings allow exporting a diagnostic JSON excluding prompts, accounts, and file paths.
+When a model is unavailable, check external drives, file paths, and storage space. Click Apply & repair to re-establish the runtime environment. If local tools are corrupted, replace them with the same version of the application. System settings allow exporting a diagnostic JSON excluding prompts, accounts, and file paths.
 
 ## Migrate, Upgrade, and Uninstall
 
-To move models, first copy the complete resource directory, select the new location, verify and test, then handle old files. Switching the project directory does not move existing projects, job records are distinguished by directory and sharing mode.
+In **Settings → Storage**, click **Open** to locate models or videos. Use **Change** next to the output folder, save and restart to switch folders. Each folder has its own history. Existing files stay where they are. Clearing the preview cache keeps the videos. To move models, copy the entire folder, select its new location and verify the files.
 
 Back up projects, models, and the user resource library (Application Support/H3 Studio). Uninstalling the app retains the above data. "Remove local component configuration" only clears runtime components and conversion cache. Before full cleanup, verify directory contents in Finder and ensure backups are made.
 
@@ -104,8 +110,8 @@ Back up projects, models, and the user resource library (Application Support/H3 
 
 The MiniMax H3 Community Agreement excludes regions such as the United States, European Union, United Kingdom, and South Korea. Read the full agreement and Acceptable Use Policy before use or providing services to others. TaoMate conversion instructions and NOTICE are included with the package.
 
-FaceFusion and various weights have different licenses. HyperSwap uses ResearchRAIL. Some InsightFace weights are limited to non-commercial research. Free use still requires compliance with specific usage restrictions. This build is ad hoc signed and has not been notarized by Apple.
+FaceFusion and various weights have different licenses. HyperSwap uses ResearchRAIL, some InsightFace weights are limited to non-commercial research. Free use still requires compliance with specific usage restrictions. This build is ad hoc signed and has not been notarized by Apple.
 
 [MiniMax H3 License](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE) · [Feedback](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-To report an issue, include your Mac chip, memory, macOS version, app version and steps to reproduce it. Remove personal file paths and network addresses from screenshots. You can also find developer contact details and optional sponsorship in About H3 Studio.
+To report an issue, include your Mac chip, memory, macOS version, app version and steps to reproduce it. Remove personal file paths and network addresses from screenshots. You can also find developer contact details and optional sponsorship in About.

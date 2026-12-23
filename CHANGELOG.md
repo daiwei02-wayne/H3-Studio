@@ -1,5 +1,15 @@
 # H3 Studio · Release history / 更新记录
 
+## [v1.3.0 · Queue controls and LAN sharing / 队列调度与局域网共享](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.3.0)
+
+- Drag to reorder jobs on the Mac or choose a priority from ⋯. Pause, resume or cancel one job, a storyboard group or the whole queue. An immediate pause restarts only the current clip on resume. Finished shots stay available.
+- Settings now groups sharing, runtime checks and storage. LAN sharing and user isolation both default to off. **Sharing without isolation exposes all past jobs, prompts and videos to guests.** Enable user isolation first to limit each browser to its own submissions. Management stays in the desktop app.
+- New videos default to 1344 × 768, or 768 × 1344 for a 9:16 prompt. Photo to Video starts at 50 steps and face swaps use a 512 × 512 face region. Storyboard merges retain more detail. This release also fixes the environment checks for face swaps and face correction.
+
+- 在 Mac 的「任务列表」拖动排序，或从「⋯」选择优先执行。单个任务、分镜组和整个队列都能暂停、恢复或取消。立即暂停后，恢复时只重做当前片段，已完成的分镜保留。
+- 「系统设置」集中显示共享地址、运行环境和存储用量。局域网共享和用户隔离默认关闭。仅开启共享时，访客可查看全部历史任务、提示词和作品。需要限制可见范围，请先开启「用户隔离」。管理操作仅限桌面端。
+- 新建视频默认 1344 × 768，写明 9:16 时用 768 × 1344。人物生视频默认 50 步，换脸默认处理 512 × 512 的面部区域。改进分镜合并画质，修复换脸和面部修正的环境检查。
+
 ## [v1.2.0 · Video styles / 视频风格](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.2.0)
 
 - Text to video and Storyboard default to Original with the same three-step TaoMate setup. Choose a style to apply its recommended strength and trigger words where needed. Adjust the slider or click the recommended value to reset it.

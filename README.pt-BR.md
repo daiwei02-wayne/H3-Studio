@@ -4,11 +4,11 @@
 
 **Crie vídeos no Mac. Escreva um prompt ou divida o roteiro em cenas, confira o resultado, junte os clipes e baixe o vídeo. Após a instalação, a geração funciona offline e sem cobrança por tokens.**
 
-**[Baixar para Mac · v1.2.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.2.0/H3-Studio-1.2.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.2.0/H3-Studio-1.2.0-macOS-arm64.dmg.sha256) · [Notas da versão](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.2.0) · [8 vídeos de exemplo](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Alterações](./CHANGELOG.md) · [Comentários](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Baixar para Mac · v1.3.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.3.0/H3-Studio-1.3.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.3.0/H3-Studio-1.3.0-macOS-arm64.dmg.sha256) · [Notas da versão](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.3.0) · [8 vídeos de exemplo](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Alterações](./CHANGELOG.md) · [Comentários](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v1.2.0** · Instale as LoRAs desejadas entre as 8 em Modelos → Modelos de estilo. Texto para vídeo e Storyboard usam Original por padrão. Ao escolher um estilo, as palavras de ativação e a intensidade sugerida são aplicadas. A intensidade é ajustável. Todas as cenas mantêm o estilo ao serem geradas novamente.
+> **v1.3.0** · Pause uma cena ou o storyboard inteiro, priorize tarefas urgentes e escolha o que cada navegador da rede pode ver.
 
-> Se você usa a versão pública v1.0.6 ou anterior, aguarde o fim da fila, saia com ⌘Q e substitua o app manualmente. A partir da v1.0.7, no Mac, abra Sobre o H3 Studio → Verificar atualizações e selecione Atualizar agora quando houver uma nova versão. O download usa primeiro o Gitee e, em caso de falha, o GitHub. O app reinicia e mantém seus modelos, ajustes e vídeos.
+> Aguarde a fila esvaziar. A partir da v1.0.7, abra Sobre → Verificar atualizações e clique em Atualizar agora. O app tenta primeiro o Gitee e depois o GitHub. Em versões anteriores, saia com ⌘Q e substitua o app. Modelos, configurações, tarefas e vídeos são mantidos.
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
@@ -33,7 +33,7 @@ Testado no M5 Max com 128 GB de memória unificada. Reserve 120 GB para a instal
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.2.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.3.0-macOS-arm64.dmg.sha256
 ```
 
 ## Preparando componentes de execução
@@ -48,9 +48,11 @@ No "Gerenciamento de modelos", selecione o padrão, completo ou personalizado. O
 
 Por padrão, os recursos locais são validados primeiro e o espelho é usado para completar. O TaoMate prioriza o download do Mogu. Sem conexão, selecione "Apenas offline · Importar diretório existente" e aponte para o diretório completo do modelo. A troca de rosto também requer a preservação do source.zip e wheels associados. Mantenha os arquivos originais.
 
+Instale as LoRAs desejadas entre as 8 em Modelos → Modelos de estilo. Texto para vídeo e Storyboard usam Original por padrão. Ao escolher um estilo, as palavras de ativação e a intensidade sugerida são aplicadas. A intensidade é ajustável. Todas as cenas mantêm o estilo ao serem geradas novamente.
+
 ## Gerar o primeiro vídeo
 
-No gerenciamento de modelos, clique em "Gerar vídeo de teste" ou acesse "Texto para vídeo" e selecione o exemplo "Raposa vermelha na neve". Recomenda-se usar 768 × 448, 3 segundos e clicar em enviar para gerar. Verifique o progresso na lista de tarefas e clique em visualizar ao concluir.
+Em Texto para vídeo, escolha “Raposa-vermelha na neve” e gere o vídeo. O padrão é 1344 × 768, ou 768 × 1344 se você indicar 9:16. A escolha manual tem prioridade. Para conferir a instalação, gere um vídeo de teste em Modelos.
 
 O prompt pode ser escrito na ordem: sujeito, cenário, ação, câmera, som. Por exemplo: lago ao amanhecer, uma garça-branca voando rente à água. Câmera estável acompanhando, com leves cantos de pássaros e som de água ao fundo.
 
@@ -68,21 +70,21 @@ Na biblioteca, alterne entre vídeo e cenas. Baixe um MP4 ou o ZIP das cenas. De
 
 ## Referência de personagem e troca de rosto
 
-Use materiais com autorização e em conformidade com as licenças dos componentes. Para "Foto para vídeo", adicione de 1 a 9 fotos nítidas da mesma pessoa, insira ações e cenários, e selecione 20 ou 50 etapas. Para ativar a correção facial, instale o componente de troca de rosto, a foto original antes da correção será mantida.
+Use material autorizado conforme as licenças. Adicione de 1 a 9 fotos da mesma pessoa. O padrão é 50 passos para mais detalhes. Use 20 para prévia. A correção exige o componente de troca de rosto e salva uma cópia separada.
 
-Para "Troca de rosto", faça upload de um vídeo ou selecione um da Biblioteca. Em cenas com várias pessoas, especifique primeiro o tempo de referência e a posição alvo. Recomenda-se que as fotos cubram tanto a vista frontal quanto a lateral. Rostos pequenos, obstruídos ou giros rápidos podem afetar o resultado.
+Envie um vídeo ou escolha um da biblioteca. A região do rosto usa 512 × 512 e a restauração vem desativada. Se houver várias pessoas, escolha o quadro e a posição do rosto. Rostos pequenos, obstruções e giros rápidos podem afetar o resultado.
 
 ## Fila e Biblioteca
 
-A estação de trabalho executa uma tarefa por vez. Filtre por status ou veja apenas suas próprias tarefas. Após cancelar, aguarde a atualização do status e reenvie. O administrador pode excluir tarefas concluídas, após confirmação, o registro e o diretório de saída associados serão excluídos permanentemente.
+Apenas uma tarefa é executada por vez. No app, arraste para reordenar ou use ⋯ para ajustar a prioridade ou cancelar. Pause uma tarefa, um grupo ou toda a fila. Ao pausar imediatamente, o clipe atual é refeito na retomada. As pausas persistem após reiniciar. Retomar tudo mantém as pausas individuais.
 
 A Biblioteca permite visualização, download, pesquisa, renomeação, favoritos, arquivamento e restauração. O arquivamento mantém os arquivos. O administrador pode localizar, copiar arquivos ou caminhos de vídeo no Finder ou abrir o painel de compartilhamento do sistema.
 
 ## Compartilhar na LAN
 
-Clique em "Compartilhamento LAN" no canto superior direito do host e selecione "Ativar compartilhamento". Clique em "Copiar endereço" e abra-o no navegador de um celular ou computador na mesma rede local. Visitantes podem enviar tarefas de vídeo, acompanhar o progresso do compartilhamento e baixar o vídeo final. Sem necessidade de instalar software.
+No app, abra Configurações → Compartilhamento. Configure Isolar usuários antes de ativar Compartilhar na LAN. Clique em Copiar endereço. Navegadores da mesma sub-rede podem enviar tarefas, ver e baixar vídeos permitidos. Só o app para Mac oferece controles de administração.
 
-Todas as tarefas compartilham uma única fila e são executadas em ordem. Desativar o compartilhamento desconecta imediatamente os visitantes, mas as tarefas já enviadas continuam em execução. Apenas o modo local mantém os prompts e os vídeos finais privados. As configurações de compartilhamento persistem até a próxima inicialização.
+> **O compartilhamento em rede local e o isolamento de usuários vêm desativados. Ao compartilhar sem isolamento, os visitantes podem ver todas as tarefas, prompts e obras anteriores. Para que cada visitante veja apenas o próprio conteúdo, ative o isolamento primeiro. Um cookie identifica o navegador. Trocar de navegador ou apagar os cookies cria uma nova identidade.**
 
 Membros da mesma sub-rede não precisam fazer login. Ative apenas em redes confiáveis, não mapeie para a internet pública. Após trocar de rede, selecione "Reverificar endereço". Se outros dispositivos não conseguirem conectar, verifique as permissões de rede do host, se os dispositivos estão na mesma sub-rede e as configurações de isolamento de convidados do roteador.
 
@@ -94,7 +96,7 @@ Se o modelo não estiver disponível, verifique discos externos, caminhos de arq
 
 ## Migrar, atualizar e desinstalar
 
-Para mover modelos, copie primeiro o diretório de recursos completo, selecione a nova localização, valide e teste antes de processar os arquivos antigos. Alterar o diretório de obras não move as obras antigas, os registros de tarefas são diferenciados por diretório e modo de compartilhamento.
+Em Configurações, clique em Alterar ao lado de Diretório de projetos, salve e reinicie. Cada pasta tem seu próprio histórico. Alternar o compartilhamento mantém os registros. Os arquivos originais ficam onde estão. Para mover modelos, copie a pasta inteira, selecione o novo local e verifique os arquivos.
 
 Ao fazer backup, mantenha as obras, modelos e a biblioteca de recursos do usuário em Application Support/H3 Studio. Ao desinstalar o aplicativo, conserve os dados acima. "Remover configurações de componentes locais" limpa apenas os componentes de execução e o cache de conversão. Antes da limpeza completa, confirme o conteúdo do diretório no Finder e faça um backup.
 
@@ -102,6 +104,6 @@ Ao fazer backup, mantenha as obras, modelos e a biblioteca de recursos do usuár
 
 O contrato da comunidade MiniMax H3 exclui regiões como Estados Unidos, União Europeia, Reino Unido e Coreia do Sul. Leia o contrato completo e a política de uso aceitável antes de usar ou fornecer serviços a terceiros. As instruções de conversão TaoMate e o NOTICE são fornecidos com o pacote.
 
-FaceFusion e os diversos pesos têm licenças diferentes. HyperSwap utiliza ResearchRAIL, alguns pesos do InsightFace são limitados a pesquisa não comercial. O uso gratuito ainda deve respeitar as restrições de uso específico. A versão beta pública usa assinatura temporária e ainda não foi notariada pela Apple.
+FaceFusion e os diversos pesos têm licenças diferentes. HyperSwap utiliza ResearchRAIL, alguns pesos do InsightFace são limitados a pesquisa não comercial. O uso gratuito ainda deve respeitar as restrições de uso específico. Esta versão usa assinatura temporária e ainda não foi notariada pela Apple.
 
 [MiniMax H3 License](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE) · [Comentários](https://github.com/daiwei02-wayne/H3-Studio/issues)

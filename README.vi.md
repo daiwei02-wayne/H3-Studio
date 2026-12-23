@@ -4,11 +4,11 @@
 
 **Tạo video ngay trên máy Mac. Nhập prompt hoặc chia kịch bản thành từng cảnh, sau đó xem trước, ghép và tải video. Sau khi cài đặt, bạn có thể tạo video ngoại tuyến mà không mất phí token.**
 
-**[Tải cho Mac · v1.2.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.2.0/H3-Studio-1.2.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.2.0/H3-Studio-1.2.0-macOS-arm64.dmg.sha256) · [Bản phát hành](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.2.0) · [8 video mẫu](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Nhật ký thay đổi](./CHANGELOG.md) · [Phản hồi](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Tải cho Mac · v1.3.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.3.0/H3-Studio-1.3.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.3.0/H3-Studio-1.3.0-macOS-arm64.dmg.sha256) · [Bản phát hành](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.3.0) · [8 video mẫu](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Nhật ký thay đổi](./CHANGELOG.md) · [Phản hồi](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v1.2.0** · Cài từng LoRA trong 8 tùy chọn ở mục Mô hình phong cách. Tạo video từ văn bản và phân cảnh mặc định dùng kiểu Gốc. Khi chọn kiểu, ứng dụng tự thêm từ kích hoạt và đặt cường độ đề xuất. Bạn có thể điều chỉnh cường độ. Các cảnh dùng chung kiểu và giữ nguyên khi tạo lại.
+> **v1.3.0** · Tạm dừng một cảnh hoặc cả nhóm, ưu tiên tác vụ gấp và chọn nội dung mỗi trình duyệt trong mạng có thể xem.
 
-> Với bản phát hành công khai v1.0.6 trở về trước, hãy đợi hàng đợi hoàn tất, thoát bằng ⌘Q rồi thay ứng dụng thủ công. Từ v1.0.7, trên Mac hãy mở Giới thiệu về H3 Studio → Kiểm tra cập nhật và chọn Cập nhật ngay khi có bản mới. Ứng dụng tải từ Gitee trước, nếu lỗi sẽ chuyển sang GitHub. Mô hình, cài đặt và video được giữ nguyên sau khi khởi động lại.
+> Chờ hàng đợi trống. Từ v1.0.7, mở Giới thiệu → Kiểm tra cập nhật rồi chọn Cập nhật ngay. Ứng dụng thử tải từ Gitee trước, sau đó đến GitHub. Với bản cũ hơn, thoát bằng ⌘Q rồi thay ứng dụng. Mô hình, cài đặt, tác vụ và video được giữ lại.
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
@@ -33,7 +33,7 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.2.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.3.0-macOS-arm64.dmg.sha256
 ```
 
 ## Chuẩn bị các thành phần chạy
@@ -48,9 +48,11 @@ Trong «Quản lý mô hình» chọn tiêu chuẩn, đầy đủ hoặc tùy ch
 
 Mặc định sẽ xác minh tài nguyên cục bộ trước, sau đó dùng hình ảnh mirror để bổ sung. TaoMate ưu tiên tải từ Mojia. Khi ngắt mạng, chọn «Thuần ngoại tuyến · Nhập thư mục có sẵn», trỏ đến thư mục mô hình đầy đủ. Đổi khuôn mặt cũng cần giữ lại source.zip và wheels đi kèm. Vui lòng giữ nguyên các tệp gốc.
 
+Cài từng LoRA trong 8 tùy chọn ở mục Mô hình phong cách. Tạo video từ văn bản và phân cảnh mặc định dùng kiểu Gốc. Khi chọn kiểu, ứng dụng tự thêm từ kích hoạt và đặt cường độ đề xuất. Bạn có thể điều chỉnh cường độ. Các cảnh dùng chung kiểu và giữ nguyên khi tạo lại.
+
 ## Tạo video đầu tiên
 
-Trong quản lý mô hình nhấn «Tạo video thử nghiệm», hoặc vào văn bản sang video, chọn ví dụ «Cáo đỏ tuyết». Khuyến nghị dùng 768 × 448, 3 giây, nhấn gửi để tạo. Xem tiến độ trong danh sách nhiệm vụ, sau khi kết thúc nhấn xem trước.
+Trong phần tạo video từ văn bản, chọn “Cáo đỏ trên tuyết” rồi gửi tác vụ. Mặc định là 1344 × 768, hoặc 768 × 1344 nếu ghi 9:16. Ưu tiên kích thước bạn tự chọn. Để kiểm tra cài đặt, hãy tạo video thử trong phần quản lý mô hình.
 
 Có thể viết gợi ý theo thứ tự chủ thể, bối cảnh, hành động, cảnh quay, âm thanh. Ví dụ: mặt hồ buổi sáng, một con cò trắng bay sát mặt nước. Máy quay bám theo ổn định, xa xa có tiếng chim và nước chảy nhẹ.
 
@@ -68,21 +70,21 @@ Chuyển giữa video đầy đủ và các cảnh trong thư viện. Tải MP4 
 
 ## Tham chiếu nhân vật và Face swap
 
-Sử dụng tài liệu đã được cấp phép và tuân thủ giấy phép thành phần. Tính năng "Photo to video" có thể thêm từ 1 đến 9 ảnh rõ nét của cùng một người, nhập hành động và cảnh, chọn 20 hoặc 50 bước. Bật "Face correction" cần cài thêm thành phần Face swap, ảnh gốc trước khi sửa được giữ lại.
+Dùng tư liệu được phép theo giấy phép thành phần. Thêm 1–9 ảnh của cùng một người. Mặc định là 50 bước để giữ chi tiết. Chọn 20 bước để xem thử. Hiệu chỉnh khuôn mặt cần thành phần thay mặt và lưu bản sao riêng.
 
-Face swap có thể tải lên video hoặc chọn video từ thư viện. Với cảnh nhiều người, có thể chỉ định thời gian tham chiếu và vị trí mục tiêu trước. Ảnh nên bao gồm cả mặt trước và mặt bên. Mặt nhỏ, bị che khuất hoặc quay nhanh có thể ảnh hưởng đến kết quả.
+Tải video lên hoặc chọn từ thư viện. Vùng xử lý khuôn mặt mặc định là 512 × 512 và tính năng phục hồi mặc định tắt. Nếu có nhiều người, chọn khung hình tham chiếu và vị trí khuôn mặt. Khuôn mặt nhỏ, bị che hoặc quay nhanh có thể ảnh hưởng đến kết quả.
 
 ## Hàng đợi và Thư viện
 
-Mỗi lần thực hiện trên bàn làm việc chỉ xử lý một nhiệm vụ. Có thể lọc theo trạng thái hoặc chỉ xem nhiệm vụ của riêng mình. Sau khi hủy, chờ trạng thái cập nhật rồi gửi lại. Chủ máy có thể xóa nhiệm vụ đã kết thúc, sau khi xác nhận lần hai sẽ xóa vĩnh viễn ghi chép và thư mục đầu ra liên quan.
+Mỗi lần chỉ chạy một tác vụ. Trong ứng dụng, kéo để sắp xếp hoặc dùng ⋯ để đổi mức ưu tiên hay hủy. Có thể tạm dừng một tác vụ, cả nhóm hoặc hàng đợi. Nếu dừng ngay, đoạn hiện tại sẽ được tạo lại khi tiếp tục. Trạng thái tạm dừng được giữ sau khi khởi động lại. Tiếp tục tất cả vẫn giữ các mục đã tạm dừng riêng.
 
 Thư viện hỗ trợ xem trước, tải xuống, tìm kiếm, đổi tên, yêu thích, lưu trữ và khôi phục. Lưu trữ giữ nguyên file. Chủ máy có thể định vị, sao chép file video hoặc đường dẫn trong Finder, hoặc mở bảng chia sẻ hệ thống.
 
 ## Chia sẻ qua LAN
 
-Nhấn "Chia sẻ LAN" ở góc trên bên phải của máy chủ và chọn "Bật chia sẻ". Nhấn "Sao chép địa chỉ", mở trên trình duyệt điện thoại hoặc máy tính khác trong cùng mạng LAN. Khách truy cập có thể gửi nhiệm vụ video, xem tiến độ chia sẻ và tải video đã hoàn thành. Không cần cài phần mềm.
+Trong ứng dụng, mở Cài đặt → Chia sẻ. Đặt Cách ly người dùng trước khi bật Chia sẻ qua LAN rồi nhấn Sao chép địa chỉ. Trình duyệt trong cùng mạng con có thể gửi tác vụ, xem và tải video được phép. Chỉ ứng dụng trên Mac có quyền quản lý.
 
-Tất cả nhiệm vụ dùng chung một hàng đợi, thực hiện tuần tự. Tắt chia sẻ sẽ ngắt kết nối khách truy cập ngay lập tức, các nhiệm vụ đã gửi vẫn tiếp tục chạy. Chỉ chế độ máy cục bộ mới giữ prompt và video thành phẩm riêng tư. Cài đặt chia sẻ sẽ được lưu đến lần khởi động tiếp theo.
+> **Mặc định, chia sẻ qua mạng LAN và cách ly người dùng đều tắt. Khi chỉ bật chia sẻ, khách có thể xem tất cả tác vụ, câu lệnh và video trước đây. Để mỗi người chỉ thấy nội dung của mình, hãy bật cách ly trước. Trình duyệt được nhận diện qua cookie. Đổi trình duyệt hoặc xóa cookie sẽ tạo danh tính mới.**
 
 Thành viên cùng phân đoạn mạng không cần đăng nhập. Chỉ bật trên mạng đáng tin cậy, không ánh xạ ra internet công cộng. Sau khi đổi mạng, chọn "Kiểm tra lại địa chỉ". Nếu thiết bị khác không kết nối được, hãy kiểm tra quyền mạng của máy chủ, thiết bị có cùng phân đoạn mạng con không và cài đặt cách ly khách truy cập của router.
 
@@ -94,7 +96,7 @@ Khi mô hình không khả dụng, kiểm tra ổ đĩa ngoài, đường dẫn 
 
 ## Di chuyển, nâng cấp và gỡ cài đặt
 
-Di chuyển mô hình: sao chép toàn bộ thư mục tài nguyên, chọn lại vị trí mới, xác minh và kiểm tra thành công trước khi xử lý các tệp cũ. Chuyển đổi thư mục tác phẩm không di chuyển tác phẩm cũ, lịch sử nhiệm vụ được phân biệt theo thư mục và chế độ chia sẻ.
+Trong Cài đặt, nhấn Thay đổi cạnh Thư mục tác phẩm, lưu và khởi động lại. Lịch sử gắn với từng thư mục và giữ nguyên khi bật tắt chia sẻ. Tệp cũ vẫn ở vị trí ban đầu. Để chuyển mô hình, sao chép toàn bộ thư mục, chọn vị trí mới và xác minh.
 
 Khi sao lưu, hãy giữ lại tác phẩm, mô hình và thư viện tài nguyên người dùng Application Support/H3 Studio. Gỡ cài đặt ứng dụng sẽ giữ lại dữ liệu trên. "Xóa cấu hình thành phần máy" chỉ xóa các thành phần chạy và bộ nhớ đệm chuyển đổi. Trước khi dọn dẹp hoàn toàn, vui lòng xác minh nội dung thư mục trong Finder và thực hiện sao lưu.
 
@@ -102,6 +104,6 @@ Khi sao lưu, hãy giữ lại tác phẩm, mô hình và thư viện tài nguy�
 
 Hiệp nghị cộng đồng MiniMax H3 loại trừ các khu vực như Hoa Kỳ, Liên minh Châu Âu, Vương quốc Anh và Hàn Quốc. Vui lòng đọc kỹ hiệp nghị đầy đủ và chính sách sử dụng chấp nhận được trước khi sử dụng hoặc cung cấp dịch vụ cho người khác. Hướng dẫn chuyển đổi TaoMate và NOTICE được cung cấp kèm gói.
 
-FaceFusion và các trọng số khác nhau có giấy phép khác nhau. HyperSwap sử dụng ResearchRAIL, một số trọng số InsightFace chỉ giới hạn cho nghiên cứu phi thương mại. Sử dụng miễn phí vẫn phải tuân thủ các hạn chế về mục đích cụ thể. Bản thử nghiệm công khai sử dụng chữ ký tạm thời, chưa được Apple chứng thực.
+FaceFusion và các trọng số khác nhau có giấy phép khác nhau. HyperSwap sử dụng ResearchRAIL, một số trọng số InsightFace chỉ giới hạn cho nghiên cứu phi thương mại. Sử dụng miễn phí vẫn phải tuân thủ các hạn chế về mục đích cụ thể. Bản này sử dụng chữ ký tạm thời, chưa được Apple chứng thực.
 
 [MiniMax H3 License](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE) · [Phản hồi](https://github.com/daiwei02-wayne/H3-Studio/issues)
