@@ -4,9 +4,9 @@
 
 **Tạo video ngay trên máy Mac. Nhập prompt hoặc chia kịch bản thành từng cảnh, sau đó xem trước, ghép và tải video. Sau khi cài đặt, bạn có thể tạo video ngoại tuyến mà không mất phí token.**
 
-**[Tải cho Mac · v1.3.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.3.0/H3-Studio-1.3.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.3.0/H3-Studio-1.3.0-macOS-arm64.dmg.sha256) · [Bản phát hành](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.3.0) · [8 video mẫu](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Nhật ký thay đổi](./CHANGELOG.md) · [Phản hồi](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Tải cho Mac · v1.4.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg.sha256) · [Bản phát hành](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.0) · [8 video mẫu](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Nhật ký thay đổi](./CHANGELOG.md) · [Phản hồi](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v1.3.0** · Tạm dừng một cảnh hoặc cả nhóm, ưu tiên tác vụ gấp và chọn nội dung mỗi trình duyệt trong mạng có thể xem.
+> **v1.4.0** · Chia kịch bản dài tới 100.000 ký tự thành chương. Tải cả phim hoặc từng chương. Phòng thử nghiệm có thêm 11 phong cách tùy chọn.
 
 > Chờ hàng đợi trống. Từ v1.0.7, mở Giới thiệu → Kiểm tra cập nhật rồi chọn Cập nhật ngay. Ứng dụng thử tải từ Gitee trước, sau đó đến GitHub. Với bản cũ hơn, thoát bằng ⌘Q rồi thay ứng dụng. Mô hình, cài đặt, tác vụ và video được giữ lại.
 
@@ -33,7 +33,7 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.3.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.4.0-macOS-arm64.dmg.sha256
 ```
 
 ## Chuẩn bị các thành phần chạy
@@ -48,7 +48,13 @@ Trong «Quản lý mô hình» chọn tiêu chuẩn, đầy đủ hoặc tùy ch
 
 Mặc định sẽ xác minh tài nguyên cục bộ trước, sau đó dùng hình ảnh mirror để bổ sung. TaoMate ưu tiên tải từ Mojia. Khi ngắt mạng, chọn «Thuần ngoại tuyến · Nhập thư mục có sẵn», trỏ đến thư mục mô hình đầy đủ. Đổi khuôn mặt cũng cần giữ lại source.zip và wheels đi kèm. Vui lòng giữ nguyên các tệp gốc.
 
+## Phong cách và phòng thử nghiệm mô hình
+
 Cài từng LoRA trong 8 tùy chọn ở mục Mô hình phong cách. Tạo video từ văn bản và phân cảnh mặc định dùng kiểu Gốc. Khi chọn kiểu, ứng dụng tự thêm từ kích hoạt và đặt cường độ đề xuất. Bạn có thể điều chỉnh cường độ. Các cảnh dùng chung kiểu và giữ nguyên khi tạo lại.
+
+Phòng thử nghiệm mặc định tắt. Chỉ ứng dụng máy tính mới có thể bật trong Cài đặt và cài tùy chọn 11 mô hình thử nghiệm trong mục phong cách. Khi bật, khách mạng LAN cũng có thể chọn các mô hình đã cài. Khi tắt, không thể chọn cho tác vụ mới nhưng tệp, tác vụ và video vẫn được giữ lại.
+
+Trong phần Mô hình, mở Nguồn và thư mục để đổi nơi cài đặt. Mô hình phong cách có nguồn tải riêng. Khi nhập ngoại tuyến, đặt trọng số gốc trong thư mục mô hình, dùng loras/batch-01/ cho phong cách thường hoặc loras/lab/ cho phong cách thử nghiệm.
 
 ## Tạo video đầu tiên
 
@@ -60,13 +66,26 @@ Thời lượng tự động là ước tính. Thời lượng cố định đư
 
 ## Kịch bản cảnh
 
-Dán kịch bản vào Kịch bản cảnh, kiểm tra tiêu đề, thứ tự và thời lượng tối đa 24 cảnh. Nếu có nhiều cảnh, hệ thống tự ghép sau khi tất cả thành công và giữ bản gốc đánh số.
+Kịch bản hỗ trợ tối đa 100.000 ký tự. Mỗi chương có thể bắt đầu từ giây 0. Cảnh dài hơn 15,08 giây sẽ được tách tự động. Bạn có thể thêm, đổi tên, sắp xếp, tách hoặc gộp chương. Khi mọi cảnh hoàn tất, phần mềm tự ghép phim và giữ các bản gốc đánh số. Có thể chuyển đến hoặc tải từng chương trong thư viện.
 
 0–4s｜Sương sớm   Cò trắng đứng yên bên nước, sương tan.<br>4–8s｜Bay lên   Cò trắng dang rộng đôi cánh, mặt nước gợn sóng.
 
 Chuyển giữa video đầy đủ và các cảnh trong thư viện. Tải MP4 hoặc ZIP các cảnh. Sau khi tạo lại, xem trước rồi chọn “Thay thế và ghép”. Các bản cũ vẫn còn. Có thể thử lại cảnh lỗi hoặc ghép thủ công dự án cũ.
 
 ![H3 Studio · Kịch bản cảnh](./docs/images/storyboard.en.png)
+
+## Chia chương cho kịch bản dài
+
+Viết tiêu đề chương trên một dòng riêng, tiếp theo là thời gian và hành động. Có thể chỉnh ranh giới chương sau khi tách. Cảnh 40 giây được tách thành ba đoạn. Hãy chỉnh động tác từng đoạn vì điểm cắt có thể nhìn thấy.
+
+```text
+Chapter 1 – Khởi hành
+0–40s | Tàu men theo con sông vào thung lũng.
+Chapter 2 – Đến nơi
+0–5s | Một hành khách vẫy tay trên sân ga.
+```
+
+Không còn giới hạn 24 cảnh hay tổng thời lượng cố định. Mỗi lần gửi tối đa 32 MiB, lời nhắc chung được tính cho từng cảnh. Nếu vượt mức, hãy gửi riêng từng chương. Mỗi đợt tạo một video riêng.
 
 ## Tham chiếu nhân vật và Face swap
 

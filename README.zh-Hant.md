@@ -4,9 +4,9 @@
 
 **在 Mac 上製作影片。輸入提示詞或將腳本拆解成分鏡，再預覽、合併與下載。安裝完成後即可離線生成，無需支付 Token 費用。**
 
-**[下載 macOS 安裝檔 · v1.3.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.3.0/H3-Studio-1.3.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.3.0/H3-Studio-1.3.0-macOS-arm64.dmg.sha256) · [版本說明](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.3.0) · [8 部範例影片](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新記錄](./CHANGELOG.md) · [問題回報](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[下載 macOS 安裝檔 · v1.4.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg.sha256) · [版本說明](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.0) · [8 部範例影片](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新記錄](./CHANGELOG.md) · [問題回報](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v1.3.0** · 可暫停單一分鏡或整組作品，優先處理急件。多人共用 Mac 時，由主機決定每個瀏覽器能看到的任務和作品。
+> **v1.4.0** · 分鏡創作支援 10 萬字劇本，可管理章節、合併整片或單獨下載一章。模型實驗室新增 11 款可選風格。
 
 > 等佇列清空。v1.0.7 起，在「關於 → 檢查更新」選「立即升級」，優先從 Gitee 下載，失敗後改用 GitHub。更早版本請按 ⌘Q 結束並替換應用程式。升級保留模型、設定、任務和作品。
 
@@ -33,7 +33,7 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.3.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.4.0-macOS-arm64.dmg.sha256
 ```
 
 ## 準備執行元件
@@ -48,7 +48,13 @@ shasum -a 256 -c H3-Studio-1.3.0-macOS-arm64.dmg.sha256
 
 預設先校驗本機資源，再用鏡像補齊。TaoMate 優先從魔搭下載。斷網時選「純離線 · 匯入已有目錄」，指向完整模型目錄。換臉還需保留配套的 source.zip 和 wheels。請保留原始檔案。
 
+## 風格與模型實驗室
+
 在「模型管理 → 風格模型」按需安裝 8 款 LoRA。文生影片和分鏡創作預設使用原版。選擇風格後自動設定推薦強度和觸發詞，可調整強度。整組分鏡共用風格，重新生成時保留。
+
+模型實驗室預設關閉。僅桌面版可在「系統設定」開啟，再到「模型管理 → 風格模型」按需安裝 11 款實驗模型。開啟後，區域網路訪客也能選用已安裝的實驗風格。關閉後無法新選用，已安裝的檔案、任務和作品均保留。
+
+在「模型管理」展開「來源與目錄」可變更安裝位置。風格模型可另選下載來源。離線匯入時，將原始權重放在模型目錄下，一般風格用 loras/batch-01/，實驗風格用 loras/lab/。
 
 ## 生成第一條影片
 
@@ -60,13 +66,26 @@ shasum -a 256 -c H3-Studio-1.3.0-macOS-arm64.dmg.sha256
 
 ## 分鏡創作
 
-在「分鏡創作」貼上文案，檢查標題、順序和時長，最多 24 段。多段全部成功後自動合併，保留編號原片。
+「分鏡創作」支援 10 萬字劇本。每章可從 0 秒開始，超過 15.08 秒的鏡頭會自動拆分。可新增、改名、排序、拆分或合併章節。完成後自動合併整片並保留編號原片。多章作品可在作品庫跳轉及下載各章。
 
 0–4秒｜晨霧   白鷺靜立水邊，晨霧散開。<br>4–8秒｜起飛   白鷺張開雙翼，水面泛起漣漪。
 
 在作品庫切換完整影片和分鏡，單獨下載或匯出分鏡 ZIP。重新生成後，預覽待確認版本，按「確認替換並合併」。舊版本保留。失敗可單獨重試。舊任務可手動合併。
 
 ![H3 Studio · 分鏡創作](./docs/images/storyboard.png)
+
+## 長劇本分章範例
+
+每個章名獨立一行，下一行寫時間與畫面。拆解後可調整分章位置。40 秒的鏡頭會拆為 3 段，建議逐段描述動作，畫面銜接可能有變化。
+
+```text
+第一章｜出發
+0–40秒｜列車沿河駛入山谷。
+第二章｜抵達
+0–5秒｜旅人在月台揮手。
+```
+
+已取消 24 鏡限制，總時長也沒有固定上限。每次提交上限為 32 MiB，共用提示詞會按鏡頭重複計算。超出時可按章分批提交，每批獨立成片。
 
 ## 人物參考與影片換臉
 

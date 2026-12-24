@@ -1,5 +1,15 @@
 # H3 Studio · Release history / 更新记录
 
+## [v1.4.0 · Long scripts and Model Lab / 长剧本分镜与模型实验室](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.0)
+
+- Storyboard accepts scripts up to 100,000 characters. Organize chapters, restart timing in each chapter and split long shots automatically. The 24-shot cap is gone. Save the full cut, individual chapters or numbered clips.
+- Enable Model Lab in desktop Settings to install any of 11 experimental styles. It starts off. While enabled, LAN guests can select installed styles. Turning it off keeps your files, jobs and videos.
+- Single jobs and storyboard groups now share one layout. Models groups download sources and folder settings together. The in-app help, eight language guides and both PDFs have been updated.
+
+- 分镜创作支持 10 万字剧本，取消 24 镜上限。每章可独立计时，长镜头自动拆分。完成后自动合并整片，支持按章下载，保留编号原片。
+- 模型实验室默认关闭。仅本机可在「系统设置」开启并按需安装 11 款实验风格。开启后局域网访客也可选用已安装的风格。关闭后文件、任务和作品保留。
+- 单条任务与分镜组统一展示。模型管理将安装设置收进「来源与目录」。同步更新八种语言的首页与使用教程、应用内帮助及两份 PDF。
+
 ## [v1.3.0 · Queue controls and LAN sharing / 队列调度与局域网共享](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.3.0)
 
 - Drag to reorder jobs on the Mac or choose a priority from ⋯. Pause, resume or cancel one job, a storyboard group or the whole queue. An immediate pause restarts only the current clip on resume. Finished shots stay available.

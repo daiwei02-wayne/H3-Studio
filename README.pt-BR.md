@@ -4,9 +4,9 @@
 
 **Crie vídeos no Mac. Escreva um prompt ou divida o roteiro em cenas, confira o resultado, junte os clipes e baixe o vídeo. Após a instalação, a geração funciona offline e sem cobrança por tokens.**
 
-**[Baixar para Mac · v1.3.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.3.0/H3-Studio-1.3.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.3.0/H3-Studio-1.3.0-macOS-arm64.dmg.sha256) · [Notas da versão](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.3.0) · [8 vídeos de exemplo](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Alterações](./CHANGELOG.md) · [Comentários](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Baixar para Mac · v1.4.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg.sha256) · [Notas da versão](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.0) · [8 vídeos de exemplo](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Alterações](./CHANGELOG.md) · [Comentários](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v1.3.0** · Pause uma cena ou o storyboard inteiro, priorize tarefas urgentes e escolha o que cada navegador da rede pode ver.
+> **v1.4.0** · Organize roteiros de até 100 mil caracteres em capítulos e baixe o vídeo inteiro ou um capítulo. O laboratório oferece 11 estilos opcionais.
 
 > Aguarde a fila esvaziar. A partir da v1.0.7, abra Sobre → Verificar atualizações e clique em Atualizar agora. O app tenta primeiro o Gitee e depois o GitHub. Em versões anteriores, saia com ⌘Q e substitua o app. Modelos, configurações, tarefas e vídeos são mantidos.
 
@@ -33,7 +33,7 @@ Testado no M5 Max com 128 GB de memória unificada. Reserve 120 GB para a instal
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.3.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.4.0-macOS-arm64.dmg.sha256
 ```
 
 ## Preparando componentes de execução
@@ -48,7 +48,13 @@ No "Gerenciamento de modelos", selecione o padrão, completo ou personalizado. O
 
 Por padrão, os recursos locais são validados primeiro e o espelho é usado para completar. O TaoMate prioriza o download do Mogu. Sem conexão, selecione "Apenas offline · Importar diretório existente" e aponte para o diretório completo do modelo. A troca de rosto também requer a preservação do source.zip e wheels associados. Mantenha os arquivos originais.
 
+## Estilos e laboratório de modelos
+
 Instale as LoRAs desejadas entre as 8 em Modelos → Modelos de estilo. Texto para vídeo e Storyboard usam Original por padrão. Ao escolher um estilo, as palavras de ativação e a intensidade sugerida são aplicadas. A intensidade é ajustável. Todas as cenas mantêm o estilo ao serem geradas novamente.
+
+O laboratório vem desativado. Somente o aplicativo de desktop permite ativá-lo nas configurações e instalar os 11 modelos experimentais sob demanda em Modelos → Estilos. Enquanto estiver ativo, os visitantes da rede local também podem usar os modelos instalados. Ao desativar, novos usos ficam bloqueados e os arquivos, tarefas e vídeos são mantidos.
+
+Em Modelos, abra Origem e pastas para mudar o local de instalação. Os estilos têm sua própria fonte de download. Para importar offline, salve os pesos originais na pasta de modelos, em loras/batch-01/ para estilos comuns ou loras/lab/ para experimentais.
 
 ## Gerar o primeiro vídeo
 
@@ -60,13 +66,26 @@ A duração automática é uma estimativa. A duração fixa é convertida para o
 
 ## Storyboard
 
-Cole o roteiro em Storyboard e confira o título, a ordem e a duração de até 24 cenas. Duas ou mais cenas são unidas automaticamente quando todas terminam com sucesso. Os originais numerados são mantidos.
+O roteiro aceita até 100.000 caracteres. Cada capítulo pode começar em zero. Cenas acima de 15,08 s são divididas automaticamente. Adicione, renomeie, reordene, divida ou una capítulos. Ao concluir as cenas, o vídeo completo é montado e os originais numerados são mantidos. Na biblioteca, você pode acessar e baixar cada capítulo.
 
 0–4s | Névoa matinal   Garça-branca parada à beira d'água, a névoa se dissipa.<br>4–8s | Decolar   A garça abre as asas, ondulações surgem na água.
 
 Na biblioteca, alterne entre vídeo e cenas. Baixe um MP4 ou o ZIP das cenas. Depois de gerar de novo, confira a versão e escolha “Substituir e unir”. As antigas ficam disponíveis. Repita cenas com falha ou una lotes antigos manualmente.
 
 ![H3 Studio · Storyboard](./docs/images/storyboard.en.png)
+
+## Capítulos para roteiros longos
+
+Coloque o título em uma linha e o tempo e a ação na seguinte. É possível ajustar as divisões depois. Uma cena de 40 segundos vira três clipes. Ajuste a ação em cada um, pois os cortes podem ficar visíveis.
+
+```text
+Chapter 1 – Partida
+0–40s | Um trem segue o rio até o vale.
+Chapter 2 – Chegada
+0–5s | Uma viajante acena na plataforma.
+```
+
+Não há mais limite de 24 cenas nem duração total fixa. Cada envio aceita 32 MiB, contando o texto compartilhado uma vez por cena. Se necessário, envie por capítulos. Cada lote gera um vídeo separado.
 
 ## Referência de personagem e troca de rosto
 

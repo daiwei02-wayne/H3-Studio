@@ -4,9 +4,9 @@
 
 **Create videos locally on your Mac.** Write a prompt or split a script into shots. Preview the full cut, download numbered clips or regenerate just one shot. Once the runtime and models are installed, generation works offline with no token fees.
 
-**[Download for Mac · v1.3.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.3.0/H3-Studio-1.3.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.3.0/H3-Studio-1.3.0-macOS-arm64.dmg.sha256) · [Release notes](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.3.0) · [8 sample videos](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Changelog](./CHANGELOG.md) · [Feedback](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Download for Mac · v1.4.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg.sha256) · [Release notes](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.0) · [8 sample videos](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Changelog](./CHANGELOG.md) · [Feedback](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v1.3.0** · Pause a shot or a whole storyboard, move urgent jobs to the front and choose what each browser can see on your network. [Queue controls](#queue-and-library) · [LAN sharing](#lan-sharing)
+> **v1.4.0** · Write up to 100,000 characters, organize shots into chapters and download the full cut or a single chapter. Model Lab adds 11 optional styles. [Storyboard](#storyboard) · [Model Lab](#styles-and-model-lab)
 
 > Wait for the queue to empty. From v1.0.7, open About → Check for updates and click Update now. Downloads try Gitee first, then GitHub. On earlier versions, quit with ⌘Q and replace the app. Models, settings, jobs and videos stay in place.
 
@@ -33,7 +33,7 @@ Tested on an M5 Max with 128 GB of unified memory. Allow 120 GB for Standard or 
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.3.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.4.0-macOS-arm64.dmg.sha256
 ```
 
 Save both downloads in the same folder. Expect an OK result before opening the DMG. The app is ad hoc signed and has not been notarized by Apple. Review [Apple’s instructions](https://support.apple.com/en-us/102445) if macOS cannot verify the developer. Stop if the file is damaged or reported as malicious.
@@ -50,7 +50,13 @@ Open Models and choose Standard, Full or Custom. Standard downloads about 66.6 G
 
 H3 Studio checks local files before using mirrors and tries ModelScope first for TaoMate. To work offline, choose “Offline · Import a folder” and select a complete model folder. Face swap also requires the matching FaceFusion archive and Python wheels. Keep the original files in place.
 
+## Styles and Model Lab
+
 Install any of the 8 optional LoRAs under Models → Style models. Text to video and Storyboard default to Original. Selecting a style applies its suggested strength and trigger words. Adjust strength as needed. All shots share the style and keep it on regeneration.
+
+Model Lab is off by default. Only the desktop app can enable it in Settings and install any of the 11 experimental models under Models → Style models. While enabled, LAN guests can select installed styles too. Turning it off blocks new uses and keeps files, jobs and videos. Review each model’s description and license before use. Some models are intended for adults.
+
+Expand Source & folders in Models to change the install location. Style models have a separate download source. For offline imports, put original weights under loras/batch-01/ for regular styles or loras/lab/ for experimental styles in the models folder.
 
 ## Generate your first video
 
@@ -62,13 +68,26 @@ Auto estimates the duration. At 24 fps, a 5-second selection can produce 5.17 s 
 
 ## Storyboard
 
-Paste your script in Storyboard and check the title, order and length of up to 24 shots. Two or more shots merge automatically once all succeed. Numbered originals are kept.
+Storyboard accepts scripts up to 100,000 characters. Each chapter can start at zero. Shots over 15.08 seconds split automatically. Add, rename, reorder, split or merge chapters. Once all shots finish, the full video is assembled and the numbered originals are kept. In the library you can jump to or download each chapter.
 
 0–4s | Morning Mist: A white egret stands still by the water as the morning fog clears.<br>4–8s | Takeoff: The egret spreads its wings, creating ripples on the water surface.
 
 Switch between the full video and shots in the library. Download an MP4 or a ZIP of the shots. After regenerating, preview the take and choose “Use this version and merge”. Older versions stay available. Retry failed shots or merge older batches manually.
 
 ![H3 Studio · Storyboard](./docs/images/storyboard.en.png)
+
+## Chapters for long scripts
+
+Put each chapter heading on its own line, followed by timing and action. After splitting, use Start chapter here to adjust a boundary. A 40-second shot becomes three clips. Refine the action in each clip as cuts may be visible.
+
+```text
+Chapter 1 – Departure
+0–40s | A train follows a river into a valley.
+Chapter 2 – Arrival
+0–5s | A traveler waves from the platform.
+```
+
+There is no longer a 24-shot cap or a fixed total duration. Each submission can hold 32 MiB of data, counting shared prompts once per shot. If needed, submit chapters separately. Each batch produces its own video.
 
 ## Character Reference and Video Face Swap
 
@@ -78,7 +97,7 @@ Upload a video or select one from the library. Face swaps use a 512 × 512 regio
 
 ## Queue and Library
 
-The Mac runs one job at a time. To run a quick test ahead of a long storyboard, select **Pause group** and let the current shot finish. Choose **⋯ → Run next** on the test job. When the test is done, resume the group. You can also drag a job number or group title to change the order. Shot numbering and the final cut stay in script order.
+Single jobs and storyboard groups now share the same layout. The Mac runs one job at a time. To run a quick test ahead of a long storyboard, select **Pause group** and let the current shot finish. Choose **⋯ → Run next** on the test job. When the test is done, resume the group. You can also drag a job number or group title to change the order. Shot numbering and the final cut stay in script order.
 
 An immediate pause means the current clip starts over on resume. Finished shots stay available. Pauses and queue order survive restarts. **Resume all** leaves individually paused jobs and groups on hold. **Cancel all** includes paused jobs and cannot be undone. Finished videos are kept.
 

@@ -4,9 +4,9 @@
 
 **Crea vídeos en tu Mac. Escribe un prompt o divide un guion en planos, revísalos, únelos y descárgalos. Tras la instalación puedes generar sin conexión y sin pagar por tokens.**
 
-**[Descargar para Mac · v1.3.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.3.0/H3-Studio-1.3.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.3.0/H3-Studio-1.3.0-macOS-arm64.dmg.sha256) · [Versión](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.3.0) · [8 vídeos de muestra](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Cambios](./CHANGELOG.md) · [Comentarios](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Descargar para Mac · v1.4.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg.sha256) · [Versión](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.0) · [8 vídeos de muestra](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Cambios](./CHANGELOG.md) · [Comentarios](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v1.3.0** · Pausa una toma o todo el guion, da prioridad a las tareas urgentes y decide qué puede ver cada navegador de la red.
+> **v1.4.0** · Organiza guiones de hasta 100 000 caracteres en capítulos y descarga el vídeo completo o un capítulo. El laboratorio ofrece 11 estilos opcionales.
 
 > Espera a que se vacíe la cola. Desde v1.0.7, ve a Acerca de → Buscar actualizaciones y pulsa Actualizar ahora. Se intenta primero con Gitee y luego con GitHub. En versiones anteriores, cierra con ⌘Q y sustituye la app. Se conservan los modelos, ajustes, tareas y vídeos.
 
@@ -33,7 +33,7 @@ Probado en un Mac M5 Max con 128 GB de memoria unificada. Reserva 120 GB para la
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.3.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.4.0-macOS-arm64.dmg.sha256
 ```
 
 ## Preparando componentes de ejecución
@@ -48,7 +48,13 @@ En «Gestión de modelos» selecciona estándar, completo o personalizado. El mo
 
 Por defecto, primero se validan los recursos locales y luego se completa con el espejo. TaoMate prioriza la descarga desde ModelScope. Sin conexión, selecciona «Solo sin conexión · Importar directorio existente» y apunta al directorio completo de modelos. El intercambio facial también requiere conservar source.zip y wheels. Conserva los archivos originales.
 
+## Estilos y laboratorio de modelos
+
 Instala las LoRA que necesites entre las 8 de Modelos → Modelos de estilo. Texto a vídeo y Guion gráfico usan Original por defecto. Al elegir un estilo se aplican las palabras de activación y la intensidad recomendada, que puedes ajustar. Todas las tomas comparten el estilo y lo conservan al regenerarse.
+
+El laboratorio está desactivado por defecto. Solo desde la aplicación de escritorio puedes activarlo en Ajustes e instalar cualquiera de los 11 modelos experimentales en Modelos → Estilos. Mientras esté activo, los invitados de la red local también podrán elegir los instalados. Al desactivarlo se bloquean los usos nuevos y se conservan archivos, tareas y vídeos.
+
+En Modelos, despliega Origen y carpetas para cambiar la ubicación. Los estilos tienen su propia fuente de descarga. Sin conexión, guarda los pesos originales en la carpeta de modelos, en loras/batch-01/ para estilos normales o loras/lab/ para experimentales.
 
 ## Generar el primer video
 
@@ -60,13 +66,26 @@ La duración automática es una estimación. La duración fija se convierte a un
 
 ## Guion gráfico
 
-Pega el guion en Guion gráfico y revisa el título, el orden y la duración de hasta 24 planos. Si hay varios, se unen automáticamente al completarse todos. Se guardan los originales numerados.
+El guion admite hasta 100 000 caracteres. Cada capítulo puede empezar en cero. Las tomas de más de 15,08 s se dividen automáticamente. Añade, renombra, reordena, divide o une capítulos. Al completarse todas las tomas se genera el video completo y se guardan los originales numerados. Puedes saltar a cada capítulo o descargarlo en la biblioteca.
 
 0–4s｜Niebla matinal   La garza blanca está quieta junto al agua, la niebla se disipa.<br>4–8s｜Despegue   La garza abre las alas, el agua forma ondas.
 
 En la biblioteca alterna entre el vídeo y los planos. Descarga un MP4 o un ZIP de planos. Tras regenerar, revisa la versión y elige «Sustituir y unir». Se guardan las anteriores. Puedes reintentar planos fallidos y unir lotes antiguos manualmente.
 
 ![H3 Studio · Guion gráfico](./docs/images/storyboard.en.png)
+
+## Capítulos para guiones largos
+
+Escribe cada título en una línea y, en la siguiente, el tiempo y la acción. Puedes ajustar los límites después de la división. Una toma de 40 segundos se divide en tres clips. Ajusta la acción de cada uno, ya que los cortes pueden notarse.
+
+```text
+Chapter 1 – Salida
+0–40s | Un tren sigue el río hacia el valle.
+Chapter 2 – Llegada
+0–5s | Una viajera saluda desde el andén.
+```
+
+Ya no hay un límite de 24 tomas ni una duración total fija. Cada envío admite 32 MiB y cuenta las instrucciones comunes una vez por toma. Si lo superas, envía los capítulos por separado. Cada lote produce su propio vídeo.
 
 ## Referencia de personajes y cambio de rostro
 
