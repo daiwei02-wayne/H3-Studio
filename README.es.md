@@ -4,11 +4,11 @@
 
 **Crea vídeos en tu Mac. Escribe un prompt o divide un guion en planos, revísalos, únelos y descárgalos. Tras la instalación puedes generar sin conexión y sin pagar por tokens.**
 
-**[Descargar para Mac · v1.4.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg.sha256) · [Versión](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.0) · [8 vídeos de muestra](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Cambios](./CHANGELOG.md) · [Comentarios](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Descargar para Mac · v1.4.1](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg.sha256) · [Versión](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.1) · [8 vídeos de muestra](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Cambios](./CHANGELOG.md) · [Comentarios](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v1.4.0** · Organiza guiones de hasta 100 000 caracteres en capítulos y descarga el vídeo completo o un capítulo. El laboratorio ofrece 11 estilos opcionales.
+> **v1.4.1** · Elige Acerca de → Buscar actualizaciones → Actualizar ahora. Se usa Gitee y, si falla, GitHub. Desde v1.4.1 puedes conservar las tareas en pausa. Si estás generando, elige Pausar y actualizar. Tras la actualización se repite el clip interrumpido y se conservan el orden y las pausas. Espera a que finalicen las cargas y la instalación o verificación de modelos.
 
-> Espera a que se vacíe la cola. Desde v1.0.7, ve a Acerca de → Buscar actualizaciones y pulsa Actualizar ahora. Se intenta primero con Gitee y luego con GitHub. En versiones anteriores, cierra con ⌘Q y sustituye la app. Se conservan los modelos, ajustes, tareas y vídeos.
+> Si una versión anterior impide actualizar por las tareas en pausa, espera a que terminen las operaciones activas, cierra con ⌘Q y sustituye la app con el nuevo DMG. No hace falta cancelar tareas ni borrar datos.
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
@@ -33,7 +33,7 @@ Probado en un Mac M5 Max con 128 GB de memoria unificada. Reserva 120 GB para la
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.4.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.4.1-macOS-arm64.dmg.sha256
 ```
 
 ## Preparando componentes de ejecución

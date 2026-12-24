@@ -4,11 +4,11 @@
 
 **Create videos locally on your Mac.** Write a prompt or split a script into shots. Preview the full cut, download numbered clips or regenerate just one shot. Once the runtime and models are installed, generation works offline with no token fees.
 
-**[Download for Mac · v1.4.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg.sha256) · [Release notes](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.0) · [8 sample videos](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Changelog](./CHANGELOG.md) · [Feedback](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Download for Mac · v1.4.1](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg.sha256) · [Release notes](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.1) · [8 sample videos](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Changelog](./CHANGELOG.md) · [Feedback](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v1.4.0** · Write up to 100,000 characters, organize shots into chapters and download the full cut or a single chapter. Model Lab adds 11 optional styles. [Storyboard](#storyboard) · [Model Lab](#styles-and-model-lab)
+> **v1.4.1** · Keep paused jobs in the queue when updating. Choose Pause and update to restart an interrupted clip after upgrading. Queue order and existing pauses are preserved.
 
-> Wait for the queue to empty. From v1.0.7, open About → Check for updates and click Update now. Downloads try Gitee first, then GitHub. On earlier versions, quit with ⌘Q and replace the app. Models, settings, jobs and videos stay in place.
+> **Upgrading from an older version**　Open About → Check for updates. If paused jobs block the update, wait for active jobs, uploads and installs to finish. Quit with ⌘Q and replace the app with the copy in the DMG above. Keep your models, settings, jobs and videos.
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
@@ -33,7 +33,7 @@ Tested on an M5 Max with 128 GB of unified memory. Allow 120 GB for Standard or 
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.4.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.4.1-macOS-arm64.dmg.sha256
 ```
 
 Save both downloads in the same folder. Expect an OK result before opening the DMG. The app is ad hoc signed and has not been notarized by Apple. Review [Apple’s instructions](https://support.apple.com/en-us/102445) if macOS cannot verify the developer. Stop if the file is damaged or reported as malicious.
@@ -120,6 +120,8 @@ If model download is interrupted, return to Models to resume, the app will autom
 When a model is unavailable, check external drives, file paths, and storage space. Click Apply & repair to re-establish the runtime environment. If local tools are corrupted, replace them with the same version of the application. System settings allow exporting a diagnostic JSON excluding prompts, accounts, and file paths.
 
 ## Migrate, Upgrade, and Uninstall
+
+Choose About → Check for updates → Update now. Downloads try Gitee first, then GitHub. Starting with v1.4.1, paused jobs can stay in the queue. Choose Pause and update during generation to restart the interrupted clip after updating. Queue order and existing pauses are preserved. Wait for uploads or model installation and verification to finish.
 
 In **Settings → Storage**, click **Open** to locate models or videos. Use **Change** next to the output folder, save and restart to switch folders. Each folder has its own history. Existing files stay where they are. Clearing the preview cache keeps the videos. To move models, copy the entire folder, select its new location and verify the files.
 

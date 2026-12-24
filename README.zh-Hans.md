@@ -4,11 +4,11 @@
 
 **在 Mac 上把一段话变成视频。** 写下画面，或把完整剧本拆成多个分镜。生成后可以下载整片，也可以挑出单独的镜头。运行组件和模型装好后，生成过程在本机完成，可离线使用，无 Token 费用。
 
-**[下载 macOS 安装包 · v1.4.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg.sha256) · [发行说明](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.0) · [8 条视频样片](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新记录](./CHANGELOG.md) · [反馈问题](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[下载 macOS 安装包 · v1.4.1](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg.sha256) · [发行说明](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.1) · [8 条视频样片](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新记录](./CHANGELOG.md) · [反馈问题](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v1.4.0** · 分镜创作支持 10 万字剧本，可按章节编排、合并整片或单独下载一章。模型实验室新增 11 款可选风格。 [分镜创作](#分镜创作) · [模型实验室](#风格与模型实验室)
+> **v1.4.1** · 暂停任务不再阻止升级。正在生成时，可选「暂停并升级」。重启后重做中断片段，保留队列顺序和原有暂停状态。
 
-> 升级前请等队列清空。v1.0.7 起，在「关于 → 检查更新」选择「一键升级」，优先从 Gitee 下载，失败后切换至 GitHub。更早版本请按 ⌘Q 退出并替换应用。升级保留模型、配置、任务和作品。
+> **从旧版升级**　可在「关于 → 检查更新」一键升级。若旧版因暂停任务拦截升级，请等正在运行的任务、上传和模型安装结束，按 ⌘Q 退出，用上方 DMG 替换原应用。无需取消队列，模型、配置、任务和作品保留。
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
@@ -45,7 +45,7 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
 ## 第一次生成视频
 
-1. 下载 [H3 Studio v1.4.0](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.0) 的 DMG，打开后把 **H3 Studio** 拖进「应用程序」。镜像内附《快速开始》和《H3 Studio 使用手册》。
+1. 下载 [H3 Studio v1.4.1](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.1) 的 DMG，打开后把 **H3 Studio** 拖进「应用程序」。镜像内附《快速开始》和《H3 Studio 使用手册》。
 2. 首次启动默认「国内镜像优先」，点「下载并安装」。Python 优先访问南京大学镜像，其他组件使用 GH-Proxy 公共加速服务，失败时自动切换。需要直接访问上游时可选「仅 GitHub 原站」。
 3. 打开「模型管理」，选择「标准」和「优先本地 · 国内镜像优先」。展开「来源与目录」，选好目录后点击「开始安装」。应用会校验已有文件，只补齐缺失部分。TaoMate 优先使用魔搭，其他权重优先使用 HF Mirror。
 4. 先试跑一条短片。点「生成测试视频」，或进入「文生视频」，选择 **768 × 448、3 秒**，输入下方提示词并提交。新建默认横屏为 1344 × 768，提示词写明 9:16 会选用 768 × 1344。手动选好的尺寸优先。
@@ -56,11 +56,11 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 <details>
 <summary><strong>如何校验安装包？macOS 提示无法验证开发者怎么办？</strong></summary>
 
-从同一版本下载 DMG 和对应的 [.sha256 校验文件](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg.sha256)，放到「下载」目录，在终端执行以下命令。
+从同一版本下载 DMG 和对应的 [.sha256 校验文件](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg.sha256)，放到「下载」目录，在终端执行以下命令。
 
 ```bash
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.4.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.4.1-macOS-arm64.dmg.sha256
 ```
 
 文件名后显示 `OK` 表示校验一致。若校验失败，请停止安装并重新从本仓库下载。
@@ -79,7 +79,7 @@ shasum -a 256 -c H3-Studio-1.4.0-macOS-arm64.dmg.sha256
 
 ## 如何在另一台 Mac 上离线安装
 
-1. 在已经装好运行组件的 Mac 上打开 v1.4.0，选择屏幕顶部的 **H3 Studio → 导出离线组件…**。选一个空目录，导出文件夹约 387 MB，里面只有 Python、FFmpeg、ffprobe 和 Draw Things CLI 的原始文件。
+1. 在已经装好运行组件的 Mac 上打开 v1.4.1，选择屏幕顶部的 **H3 Studio → 导出离线组件…**。选一个空目录，导出文件夹约 387 MB，里面只有 Python、FFmpeg、ffprobe 和 Draw Things CLI 的原始文件。
 2. 把安装包、导出的整个文件夹和模型目录分别复制到新 Mac。首次启动时点「离线安装…」，选择刚才导出的文件夹。四个文件都通过 SHA-256 校验才会安装。
 3. 打开「模型管理」，选「纯离线 · 导入已有目录」，指向完整的模型目录，勾选已准备好的功能后开始安装。换脸还需要一并复制配套的 FaceFusion 组件及 wheels。请保留原始目录，模型在原位置读取。
 
@@ -166,6 +166,8 @@ shasum -a 256 -c H3-Studio-1.4.0-macOS-arm64.dmg.sha256
 > **只在可信网络开启共享。** 访客无需登录。希望每人只看到自己的内容时，请先开启用户隔离。身份由 Cookie 区分，换浏览器或清除 Cookie 后会被识别为新访客。昵称不用于认证。不要将共享地址映射到公网。
 
 ## 数据、更新与使用范围
+
+在「关于 → 检查更新」点「一键升级」。优先从 Gitee 下载，失败后切换至 GitHub。从 v1.4.1 起，已暂停的任务无需清空。生成中可选「暂停并升级」，重启后重做中断片段，原有暂停和顺序保留。上传、安装或校验模型时请稍候。
 
 - 默认作品位于 `~/Movies/H3 Studio/作品`。在「系统设置 → 存储空间」点「打开」可定位目录。「更改」作品目录后须保存并重启，任务记录跟随目录切换，原文件留在原处。清理预览缓存会保留成片。关闭窗口后服务继续运行，按 ⌘Q 完全退出。
 - 升级前请保留模型和作品目录。归档会保留文件，删除任务会同时删除对应的本地输出。

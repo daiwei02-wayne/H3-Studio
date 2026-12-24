@@ -4,11 +4,11 @@
 
 **Mac で動画を生成。プロンプトを入力するか、台本をショットに分割し、プレビュー、結合、ダウンロードができます。セットアップ後はオフラインで動作し、トークン料金はかかりません。**
 
-**[Mac 版をダウンロード · v1.4.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg.sha256) · [リリース情報](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.0) · [サンプル動画 8 本](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新履歴](./CHANGELOG.md) · [フィードバック](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Mac 版をダウンロード · v1.4.1](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg.sha256) · [リリース情報](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.1) · [サンプル動画 8 本](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新履歴](./CHANGELOG.md) · [フィードバック](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v1.4.0** · 10 万文字の脚本を章ごとに編集し、全編または章別に保存できます。モデルラボで 11 種のスタイルを追加できます。
+> **v1.4.1** · 「概要 → 更新を確認」で「今すぐ更新」を選びます。Gitee を優先し、失敗時は GitHub を使います。v1.4.1 以降では一時停止中でも更新できます。生成中は「一時停止して更新」を選ぶと、中断したクリップを再起動後に作り直します。順序と既存の一時停止は維持されます。アップロードやモデルのインストール・検証は完了までお待ちください。
 
-> キューが空になってから、v1.0.7 以降は「概要 → 更新を確認」で「今すぐ更新」を選択します。Gitee を優先し、失敗時は GitHub に切り替えます。以前の版は ⌘Q で終了し、アプリを入れ替えます。モデル、設定、タスク、作品は保持されます。
+> 旧版で一時停止中のタスクにより更新できない場合は、実行中の処理や転送、インストールが終わったら ⌘Q で終了し、新しい DMG からアプリを置き換えてください。タスクやデータの削除は不要です。
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
@@ -33,7 +33,7 @@ M5 Max、ユニファイドメモリ 128 GB の Mac で動作確認。標準版�
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.4.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.4.1-macOS-arm64.dmg.sha256
 ```
 
 ## 実行コンポーネントの準備

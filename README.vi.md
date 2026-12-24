@@ -4,11 +4,11 @@
 
 **Tạo video ngay trên máy Mac. Nhập prompt hoặc chia kịch bản thành từng cảnh, sau đó xem trước, ghép và tải video. Sau khi cài đặt, bạn có thể tạo video ngoại tuyến mà không mất phí token.**
 
-**[Tải cho Mac · v1.4.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg.sha256) · [Bản phát hành](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.0) · [8 video mẫu](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Nhật ký thay đổi](./CHANGELOG.md) · [Phản hồi](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Tải cho Mac · v1.4.1](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg.sha256) · [Bản phát hành](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.1) · [8 video mẫu](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Nhật ký thay đổi](./CHANGELOG.md) · [Phản hồi](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v1.4.0** · Chia kịch bản dài tới 100.000 ký tự thành chương. Tải cả phim hoặc từng chương. Phòng thử nghiệm có thêm 11 phong cách tùy chọn.
+> **v1.4.1** · Chọn Giới thiệu → Kiểm tra cập nhật → Cập nhật ngay. Ưu tiên tải từ Gitee, sau đó là GitHub. Từ v1.4.1 có thể giữ các tác vụ đã tạm dừng. Khi đang tạo video, chọn Tạm dừng và cập nhật. Đoạn bị gián đoạn sẽ được tạo lại sau khi khởi động lại. Thứ tự và các trạng thái tạm dừng được giữ nguyên. Hãy chờ tải tệp lên, cài đặt hoặc xác minh mô hình hoàn tất.
 
-> Chờ hàng đợi trống. Từ v1.0.7, mở Giới thiệu → Kiểm tra cập nhật rồi chọn Cập nhật ngay. Ứng dụng thử tải từ Gitee trước, sau đó đến GitHub. Với bản cũ hơn, thoát bằng ⌘Q rồi thay ứng dụng. Mô hình, cài đặt, tác vụ và video được giữ lại.
+> Nếu phiên bản cũ chặn cập nhật vì tác vụ tạm dừng, hãy chờ các thao tác đang chạy kết thúc, thoát bằng ⌘Q và thay ứng dụng bằng bản trong DMG mới. Không cần hủy tác vụ hay xóa dữ liệu.
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
@@ -33,7 +33,7 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.4.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.4.1-macOS-arm64.dmg.sha256
 ```
 
 ## Chuẩn bị các thành phần chạy

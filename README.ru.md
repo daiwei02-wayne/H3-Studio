@@ -4,11 +4,11 @@
 
 **Создавайте видео на Mac. Введите промпт или разбейте сценарий на сцены, просмотрите, объедините и скачайте ролики. После установки генерация работает офлайн без платы за токены.**
 
-**[Скачать для Mac · v1.4.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg.sha256) · [О выпуске](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.0) · [8 примеров видео](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Изменения](./CHANGELOG.md) · [Обратная связь](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Скачать для Mac · v1.4.1](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg.sha256) · [О выпуске](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.1) · [8 примеров видео](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Изменения](./CHANGELOG.md) · [Обратная связь](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v1.4.0** · Разделите сценарий до 100 000 символов на главы. Скачайте весь фильм или одну главу. В лаборатории доступно 11 дополнительных стилей.
+> **v1.4.1** · Выберите «О программе → Проверить обновления → Обновить сейчас». Сначала используется Gitee, затем GitHub. Начиная с v1.4.1 задания на паузе можно оставить в очереди. Во время генерации выберите «Приостановить и обновить». Прерванный клип будет создан заново после запуска. Порядок и прежние паузы сохранятся. Дождитесь отправки файлов, установки и проверки моделей.
 
-> Дождитесь завершения очереди. С версии v1.0.7 откройте «О программе → Проверить обновления» и нажмите «Обновить сейчас». Сначала используется Gitee, при сбое — GitHub. В более ранних версиях выйдите через ⌘Q и замените приложение. Модели, настройки, задачи и видео сохраняются.
+> Если старая версия блокирует обновление из-за заданий на паузе, дождитесь завершения активных операций, выйдите через ⌘Q и замените приложение из нового DMG. Отменять задания или удалять данные не нужно.
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
@@ -33,7 +33,7 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.4.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.4.1-macOS-arm64.dmg.sha256
 ```
 
 ## Подготовка компонентов

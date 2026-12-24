@@ -4,11 +4,11 @@
 
 **在 Mac 上製作影片。輸入提示詞或將腳本拆解成分鏡，再預覽、合併與下載。安裝完成後即可離線生成，無需支付 Token 費用。**
 
-**[下載 macOS 安裝檔 · v1.4.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.0/H3-Studio-1.4.0-macOS-arm64.dmg.sha256) · [版本說明](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.0) · [8 部範例影片](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新記錄](./CHANGELOG.md) · [問題回報](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[下載 macOS 安裝檔 · v1.4.1](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg.sha256) · [版本說明](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.1) · [8 部範例影片](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新記錄](./CHANGELOG.md) · [問題回報](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v1.4.0** · 分鏡創作支援 10 萬字劇本，可管理章節、合併整片或單獨下載一章。模型實驗室新增 11 款可選風格。
+> **v1.4.1** · 在「關於 → 檢查更新」選「立即升級」。優先從 Gitee 下載，失敗後改用 GitHub。從 v1.4.1 起，暫停的任務可保留在佇列。生成時可選「暫停並升級」，重啟後重做中斷片段，原有暫停和順序保留。請等上傳、模型安裝或驗證完成。
 
-> 等佇列清空。v1.0.7 起，在「關於 → 檢查更新」選「立即升級」，優先從 Gitee 下載，失敗後改用 GitHub。更早版本請按 ⌘Q 結束並替換應用程式。升級保留模型、設定、任務和作品。
+> 舊版若因暫停的任務無法升級，請等執行、上傳及安裝結束，按 ⌘Q 結束，再用新版 DMG 替換應用程式。無需取消任務或刪除資料。
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
@@ -33,7 +33,7 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.4.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-1.4.1-macOS-arm64.dmg.sha256
 ```
 
 ## 準備執行元件

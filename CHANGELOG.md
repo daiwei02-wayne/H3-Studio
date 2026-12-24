@@ -1,5 +1,15 @@
 # H3 Studio · Release history / 更新记录
 
+## [v1.4.1 · Update with paused jobs / 保留暂停状态升级](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.1)
+
+- Keep paused jobs in the queue during an update. Global, group and individual pauses are preserved independently.
+- During generation, choose **Pause and update**. Only the confirmed job is interrupted, after the installer passes verification. The interrupted clip restarts after launch, with completed shots and queue order preserved.
+- Uploads, model installation and verification now have separate status messages. Wait for the indicated operation to finish, then retry.
+
+- 修复已暂停任务阻止一键升级的问题。全部暂停、分镜组暂停和单个任务暂停会分别保留。
+- 正在生成时可选「暂停并升级」。安装包校验通过后才暂停指定任务，重启后按原顺序继续，仅重做中断片段。
+- 文件上传、模型安装与校验等操作会显示具体提示。请等待相应操作完成后重试。
+
 ## [v1.4.0 · Long scripts and Model Lab / 长剧本分镜与模型实验室](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.0)
 
 - Storyboard accepts scripts up to 100,000 characters. Organize chapters, restart timing in each chapter and split long shots automatically. The 24-shot cap is gone. Save the full cut, individual chapters or numbered clips.
