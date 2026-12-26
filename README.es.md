@@ -4,15 +4,15 @@
 
 **Crea vídeos en tu Mac. Escribe un prompt o divide un guion en planos, revísalos, únelos y descárgalos. Tras la instalación puedes generar sin conexión y sin pagar por tokens.**
 
-**[Descargar para Mac · v2.0.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.0.0/H3-Studio-2.0.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.0.0/H3-Studio-2.0.0-macOS-arm64.dmg.sha256) · [Versión](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.0.0) · [8 vídeos de muestra](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Cambios](./CHANGELOG.md) · [Comentarios](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Descargar para Mac · v2.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.0/H3-Studio-2.1.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.0/H3-Studio-2.1.0-macOS-arm64.dmg.sha256) · [Versión](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.1.0) · [8 vídeos de muestra](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Cambios](./CHANGELOG.md) · [Comentarios](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v2.0.0** · Elige un guion, vincula personajes y escenarios y prueba un plano antes de generar el episodio. El Mac controla por separado las funciones para invitados y el aislamiento.
+> **v2.1.0** · Analiza vídeos por planos en tu Mac, edita las indicaciones e instala modelos según los necesites. Los invitados pueden leer los guiones compartidos por otras personas.
 
 > Si una versión anterior impide actualizar por las tareas en pausa, espera a que terminen las operaciones activas, cierra con ⌘Q y sustituye la app con el nuevo DMG. No hace falta cancelar tareas ni borrar datos.
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
-Probado en un Mac M5 Max con 128 GB de memoria unificada. Reserva 120 GB para la instalación estándar o 180 GB para la completa, más espacio para los vídeos. El DMG no incluye modelos.
+Probado en un Mac M5 Max con 128 GB de memoria unificada. Reserva 120 GB para la configuración básica o 180 GB para los modelos habituales, más espacio para tus vídeos. Los modelos se descargan aparte.
 
 > Aplicación gratuita. El código fuente de la aplicación es privado. Descarga el archivo DMG para instalarla.
 
@@ -33,20 +33,22 @@ Probado en un Mac M5 Max con 128 GB de memoria unificada. Reserva 120 GB para la
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-2.0.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-2.1.0-macOS-arm64.dmg.sha256
 ```
 
 ## Preparando componentes de ejecución
 
-Arrastra la aplicación a «Aplicaciones». Al iniciar por primera vez, selecciona «Priorizar espejo nacional» y haz clic en «Descargar e instalar», unos 387 MB. Si falla la conexión o es muy lenta, se cambiará el origen, se puede reanudar tras pausar. También puedes usar solo el sitio original de GitHub.
+Arrastra la app a Aplicaciones e instala los componentes de ejecución (unos 387 MB). De forma predeterminada, la interfaz en chino da prioridad a servidores espejo en China y los demás idiomas utilizan GitHub.
 
 Al instalar sin conexión, en el Mac instalado haz clic en «H3 Studio → Exportar componentes sin conexión…». Copia la carpeta exportada a un nuevo Mac y, en la página de inicio, haz clic en «Instalación sin conexión…» para seleccionarla. La aplicación verifica las sumas de comprobación SHA-256 de los cuatro archivos. Los modelos deben prepararse por separado.
 
 ## Instalación e importación sin conexión
 
-En «Gestión de modelos» selecciona estándar, completo o personalizado. El modelo estándar es de unos 66,6 GB, se recomienda reservar 120 GB. Para la instalación completa se recomienda reservar 180 GB.
+Primero descarga o importa MiniMax H3 (unos 66,6 GB). Puedes añadir otros modelos al enviar una tarea.
 
-Por defecto, primero se validan los recursos locales y luego se completa con el espejo. TaoMate prioriza la descarga desde ModelScope. Sin conexión, selecciona «Solo sin conexión · Importar directorio existente» y apunta al directorio completo de modelos. El intercambio facial también requiere conservar source.zip y wheels. Conserva los archivos originales.
+Instala juntos los modelos de vídeo, referencia, cambio de rostro y análisis, o descárgalos e impórtalos por separado. Los LoRA de estilo son opcionales.
+
+Importa la carpeta local para usar los archivos verificados sin moverlos. Quitar elimina el enlace. Solo se borran archivos descargados por la app.
 
 ## Estilos y laboratorio de modelos
 
@@ -54,7 +56,7 @@ Instala las LoRA que necesites entre las 8 de Modelos → Modelos de estilo. Tex
 
 El laboratorio está desactivado por defecto. Solo desde la aplicación de escritorio puedes activarlo en Ajustes e instalar cualquiera de los 11 modelos experimentales en Modelos → Estilos. Mientras esté activo, los invitados de la red local también podrán elegir los instalados. Al desactivarlo se bloquean los usos nuevos y se conservan archivos, tareas y vídeos.
 
-En Modelos, despliega Origen y carpetas para cambiar la ubicación. Los estilos tienen su propia fuente de descarga. Sin conexión, guarda los pesos originales en la carpeta de modelos, en loras/batch-01/ para estilos normales o loras/lab/ para experimentales.
+Todos los modelos comparten carpeta y fuente. El chino prioriza servidores en China y los demás idiomas los originales. Cambiar la carpeta no mueve archivos.
 
 ## Generar el primer video
 
@@ -66,11 +68,23 @@ La duración automática es una estimación. La duración fija se convierte a un
 
 Borrar elimina solo la descripción. Restablecer la conserva, recupera el modo Detallado de 50 pasos, el estilo original y los demás valores predeterminados, y usa la descripción para estimar la duración y elegir el formato.
 
+## Análisis de planos
+
+Prepara MiniMax H3 y descarga o importa Qwen3.8-27B MLX en Modelos. Elige 4 bits (16,1 GB) u 8 bits (29,5 GB). La primera instalación del entorno de análisis requiere internet.
+
+Elige un MP4 o MOV de hasta 2 GB del disco o la biblioteca, selecciona la profundidad y añádelo a la cola. El modo rápido ofrece una vista previa y el profundo revisa la acción y la cámara.
+
+Abre el resultado desde la cola y revisa las indicaciones con los fotogramas clave. Divide, une o vuelve a analizar planos. Exporta Markdown, guarda el guion o impórtalo al editor. Al borrar la tarea se eliminan la copia de entrada y los fotogramas clave.
+
 ## Guiones
 
 En Guiones, crea un guion o importa un archivo TXT o Markdown en UTF-8. Filtra por tipo o busca por título o contenido. El límite es de 100 000 caracteres. Pulsa Guardar guion al terminar.
 
 Los vídeos de texto y retrato admiten 6000 caracteres. Los guiones gráficos y las series admiten textos largos. En series se crea un proyecto nuevo. Solo Guiones puede modificar o borrar originales y las copias son independientes. Los primeros ejemplos de texto a vídeo también ajustan resolución, duración y pasos.
+
+Sin aislamiento, los invitados pueden leer todos los guiones y solo editar o eliminar los suyos. El Mac puede gestionar todos los guiones sin cambiar su autoría. Con el aislamiento activado, cada persona solo puede ver y gestionar sus propios guiones.
+
+Al desactivar la biblioteca, los invitados tampoco podrán importar ni guardar guiones en ella.
 
 ## Series y recursos vinculados
 
@@ -109,7 +123,7 @@ Ya no hay un límite de 24 tomas ni una duración total fija. Cada envío admite
 
 ## Referencia de personajes y cambio de rostro
 
-Usa material autorizado conforme a las licencias. Añade entre 1 y 9 fotos de una misma persona. Se usan 50 pasos para más detalle o 20 para previsualizar. La corrección requiere el componente de intercambio de rostros y guarda una copia aparte.
+Usa material autorizado y de 1 a 9 fotos de la misma persona. La corrección facial conserva el original y se activa si está disponible. Se desactiva en ajustes avanzados.
 
 Sube un vídeo o elígelo en la biblioteca. La zona del rostro es de 512 × 512 y la mejora está desactivada por defecto. Si hay varias personas, elige el fotograma y la posición del rostro. Los rostros pequeños, las obstrucciones y los giros rápidos pueden afectar al resultado.
 
@@ -123,7 +137,7 @@ La Biblioteca permite previsualizar, descargar, buscar, renombrar, marcar como f
 
 En la app, abre Ajustes → Compartir. Configura Aislar usuarios antes de activar Compartir en LAN. Pulsa Copiar dirección. Los navegadores de la misma subred pueden enviar tareas y ver o descargar los vídeos permitidos. Solo la app de escritorio permite administrar el sistema.
 
-Elige las páginas y envíos en Funciones para invitados. Las nuevas páginas normales se activan por defecto. Solo el anfitrión administra el sistema.
+Elige las páginas y envíos en Funciones para invitados. Las nuevas páginas normales se activan por defecto. Solo el anfitrión administra el sistema. Los invitados siempre pueden abrir Acerca de. Solo la aplicación para Mac puede buscar e instalar actualizaciones.
 
 > **Aislar usuarios** · Al activar, el anfitrión y cada invitado solo ven sus tareas, vídeos, series, recursos y guiones. Al desactivar, todos pueden verlos. El uso compartido y el aislamiento están desactivados inicialmente. Borrar cookies o cambiar de navegador crea una nueva identidad.
 
@@ -133,7 +147,7 @@ Los miembros de la misma subred no necesitan iniciar sesión. Actívalo solo en 
 
 Si la descarga del modelo se interrumpe, vuelve a «Gestión de modelos» para continuar, la aplicación cambiará automáticamente la fuente. Si la verificación falla, comprueba el espacio, la red y el directorio seleccionado. La instalación de componentes admite la importación offline desde un directorio que contenga python.tar.gz, ffmpeg, ffprobe y draw-things-cli.
 
-Si el modelo no está disponible, verifica el disco externo, la ruta del archivo y el espacio de almacenamiento. Haz clic en «Aplicar y reparar» para restablecer el entorno de ejecución. Si las herramientas locales están dañadas, sustitúyelas con la misma versión de la aplicación. La configuración del sistema permite exportar un JSON de diagnóstico sin prompts, cuentas ni rutas de archivos.
+Importa la carpeta local para usar los archivos verificados sin moverlos. Quitar elimina el enlace. Solo se borran archivos descargados por la app.
 
 ## Migrar, actualizar y desinstalar
 

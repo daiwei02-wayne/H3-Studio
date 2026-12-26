@@ -1,5 +1,17 @@
 # H3 Studio · Release history / 更新记录
 
+## [v2.1.0 · Shot analysis, model management and shared scripts / 视频拆解、模型管理与脚本共享](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.1.0)
+
+- Turn an MP4 or MOV into an editable shot list on your Mac. Review prompts against keyframes, split or merge shots, export Markdown, or send a copy to Scripts, Storyboard or Series.
+- Deep analysis samples fast action more closely and checks camera motion and props across shots. Review the estimates against the original. Analysis shares the generation queue and releases the vision model when the job ends.
+- Install commonly used models together or prepare just what you need without leaving a draft. Import existing folders in place. Removing a reference keeps the original files.
+- With isolation off, guests can read all scripts and only edit or delete their own. The Mac can manage all shared scripts. With isolation on, each user only sees their own. Disabling Scripts also blocks guest imports and saves.
+
+- 新增本地视频拆解。导入 MP4 或 MOV，对照关键帧编辑提示词、切分或合并镜头，导出 Markdown，也可以存入脚本库或送到分镜、剧集创作。
+- 深度模式对快速动作加密采样，复核运镜和跨镜头道具。分析结果请对照原片确认。拆解与生成共用任务队列，任务结束后释放视觉模型。
+- 可一键安装常用模型，或在创作时按需准备，保留草稿。已有模型直接导入目录，移除引用会保留原文件。
+- 未隔离时，访客可查看全部脚本，只能修改或删除自己的原稿，Mac 端可管理全部共享脚本。隔离后各自只能看到自己的脚本。关闭脚本库入口会同步禁止访客导入和存入。
+
 ## [v2.0.0 · Series, assets and scripts / 剧集创作、素材库与脚本库](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.0.0)
 
 - Plan a series, bind characters and scenes to shots, test a single shot and transfer the project to another Mac.

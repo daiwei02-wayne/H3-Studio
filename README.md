@@ -4,15 +4,15 @@
 
 **Create videos locally on your Mac.** Write a prompt or split a script into shots. Preview the full cut, download numbered clips or regenerate just one shot. Once the runtime and models are installed, generation works offline with no token fees.
 
-**[Download for Mac · v2.0.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.0.0/H3-Studio-2.0.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.0.0/H3-Studio-2.0.0-macOS-arm64.dmg.sha256) · [Release notes](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.0.0) · [8 sample videos](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Changelog](./CHANGELOG.md) · [Feedback](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Download for Mac · v2.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.0/H3-Studio-2.1.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.0/H3-Studio-2.1.0-macOS-arm64.dmg.sha256) · [Release notes](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.1.0) · [8 sample videos](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Changelog](./CHANGELOG.md) · [Feedback](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v2.0.0** · Pick a script, link your cast and locations, then test one shot before rendering a series. Set guest features and user isolation independently on the Mac.
+> **v2.1.0** · Turn a local video into editable shot prompts, prepare models on demand and share scripts with read-only guest access to other authors’ work.
 
 > **Upgrading from an older version**　Open About → Check for updates. If paused jobs block the update, wait for active jobs, uploads and installs to finish. Quit with ⌘Q and replace the app with the copy in the DMG above. Keep your models, settings, jobs and videos.
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
-Tested on an M5 Max with 128 GB of unified memory. Allow 120 GB for Standard or 180 GB for Full, plus space for videos. The DMG excludes models.
+Tested on an M5 Max with 128 GB of unified memory. Allow 120 GB for the base setup or 180 GB for the common models, plus space for your work. Models are separate downloads.
 
 > Free to use. This repository distributes the app, guides and examples. Application source code is private. Download the DMG. The generated source archives contain only documentation and images.
 
@@ -33,22 +33,24 @@ Tested on an M5 Max with 128 GB of unified memory. Allow 120 GB for Standard or 
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-2.0.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-2.1.0-macOS-arm64.dmg.sha256
 ```
 
 Save both downloads in the same folder. Expect an OK result before opening the DMG. The app is ad hoc signed and has not been notarized by Apple. Review [Apple’s instructions](https://support.apple.com/en-us/102445) if macOS cannot verify the developer. Stop if the file is damaged or reported as malicious.
 
 ## Set up the runtime
 
-Drag H3 Studio to Applications. Choose “China mirrors first” and click “Download and install” to get about 387 MB. Slow or failed downloads switch sources automatically and can resume. Choose “GitHub only” to use the original releases.
+Drag the app to Applications. Download and install the runtime (about 387 MB). Chinese uses mirrors in China by default. Other languages use GitHub directly.
 
 For offline setup, choose H3 Studio → Export offline components… on a Mac with a working installation. Copy the folder to your other Mac, choose “Install offline…” and select that folder. The app verifies all four SHA-256 hashes. Copy the models separately.
 
 ## Install or import models
 
-Open Models and choose Standard, Full or Custom. Standard downloads about 66.6 GB of models. Allow 120 GB of free space for Standard or 180 GB for Full.
+First, download or import MiniMax H3 (about 66.6 GB). You can add other models when you submit a job.
 
-H3 Studio checks local files before using mirrors and tries ModelScope first for TaoMate. To work offline, choose “Offline · Import a folder” and select a complete model folder. Face swap also requires the matching FaceFusion archive and Python wheels. Keep the original files in place.
+Select Install standard models to get video, reference, face swap and video analysis models together. You can also download or import each model separately. Install style LoRAs as needed.
+
+Use Import local to select a folder. Verified files stay in place. Remove unlinks them. Only files downloaded by this app can be deleted.
 
 ## Styles and Model Lab
 
@@ -56,7 +58,7 @@ Install any of the 8 optional LoRAs under Models → Style models. Text to video
 
 Model Lab is off by default. Only the desktop app can enable it in Settings and install any of the 11 experimental models under Models → Style models. While enabled, LAN guests can select installed styles too. Turning it off blocks new uses and keeps files, jobs and videos. Review each model’s description and license before use. Some models are intended for adults.
 
-Expand Source & folders in Models to change the install location. Style models have a separate download source. For offline imports, put original weights under loras/batch-01/ for regular styles or loras/lab/ for experimental styles in the models folder.
+Models share a download folder and source. Chinese prefers mirrors in China. Other languages prefer original servers. Changing folders leaves existing files in place.
 
 ## Generate your first video
 
@@ -68,11 +70,23 @@ Auto estimates the duration. At 24 fps, a 5-second selection can produce 5.17 s 
 
 Clear removes only the description. Reset keeps it, restores the Fine preset (50 steps), Original style and other defaults, and uses the description to estimate duration and select the aspect ratio.
 
+## Shot analysis
+
+Set up MiniMax H3, then download or import Qwen3.8-27B MLX in Models. Choose either 4 bit (16.1 GB) or 8 bit (29.5 GB). First-time setup of the analysis runtime requires internet access.
+
+Choose an MP4 or MOV up to 2 GB from disk or the library, select a depth and queue it. Quick mode gives a preview. Deep mode reviews action and camera motion.
+
+Open the result from the queue and check prompts against keyframes. Split, merge or reanalyze shots, then export Markdown, save to Scripts or import into an editor. Deleting the job removes its input copy and keyframes.
+
 ## Scripts
 
 Open Workspace → Scripts to create a script or import a UTF-8 TXT or Markdown file. Filter by type or search titles and text. Each script can contain up to 100,000 characters. Click Save script when finished.
 
 Text and portrait videos accept up to 6,000 characters. Storyboards and series can import longer scripts. A series import starts a new project draft. Only Scripts can change or delete originals. Imported copies stay independent. The first row of text-to-video examples also sets resolution, duration and steps.
+
+With isolation off, guests can read everyone's scripts and edit or delete their own. The Mac can manage all scripts without changing who owns them. With isolation on, everyone can only see and manage their own scripts.
+
+Turning off the script library also blocks guests from importing or saving scripts there.
 
 ## Series and asset binding
 
@@ -111,7 +125,7 @@ There is no longer a 24-shot cap or a fixed total duration. Each submission can 
 
 ## Character Reference and Video Face Swap
 
-Use authorized material within the component licenses. Add 1–9 photos of the same person. The default is 50 steps for detail. Choose 20 for a preview. Face correction requires the face swap component and saves a separate copy.
+Use authorized material only. Add 1–9 photos of one person. Face correction runs by default when available and keeps the original. Turn it off in Advanced settings.
 
 Upload a video or select one from the library. Face swaps use a 512 × 512 region with enhancement off by default. For multiple people, choose a reference frame and face position. Small faces, obstructions and quick turns can affect results.
 
@@ -129,7 +143,7 @@ Use Library to search, preview and download available videos. On the Mac, you ca
 2. Click **Copy Address** and open the address on a phone or computer on the same subnet. After changing networks, use the refresh icon beside the address and copy the new link.
 3. Guests can submit jobs, check progress and download videos they can see. Only the desktop app can manage the queue, settings and library. Turning off sharing disconnects guests while queued jobs continue.
 
-Select guest pages and submissions under Guest features. New regular pages are enabled by default. Only the host can manage the system.
+Select guest pages and submissions under Guest features. New regular pages are enabled by default. Only the host can manage the system. Guests can always open About. Only the Mac app can check for and install updates.
 
 > **User isolation** · When on, the host and each guest see only their own jobs, videos, series, assets and scripts. Turn off to share them. Sharing and isolation are off by default. Clearing cookies or switching browsers creates a new identity.
 
@@ -139,7 +153,7 @@ Use a trusted local network. Visitors do not need an account. Keep the port off 
 
 If model download is interrupted, return to Models to resume, the app will automatically switch sources. If verification fails, check space, network, and the selected directory. Component installation supports offline import from a directory containing python.tar.gz, ffmpeg, ffprobe, and draw-things-cli.
 
-When a model is unavailable, check external drives, file paths, and storage space. Click Apply & repair to re-establish the runtime environment. If local tools are corrupted, replace them with the same version of the application. System settings allow exporting a diagnostic JSON excluding prompts, accounts, and file paths.
+Use Import local to select a folder. Verified files stay in place. Remove unlinks them. Only files downloaded by this app can be deleted.
 
 ## Migrate, Upgrade, and Uninstall
 

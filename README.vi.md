@@ -4,15 +4,15 @@
 
 **Tạo video ngay trên máy Mac. Nhập prompt hoặc chia kịch bản thành từng cảnh, sau đó xem trước, ghép và tải video. Sau khi cài đặt, bạn có thể tạo video ngoại tuyến mà không mất phí token.**
 
-**[Tải cho Mac · v2.0.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.0.0/H3-Studio-2.0.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.0.0/H3-Studio-2.0.0-macOS-arm64.dmg.sha256) · [Bản phát hành](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.0.0) · [8 video mẫu](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Nhật ký thay đổi](./CHANGELOG.md) · [Phản hồi](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Tải cho Mac · v2.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.0/H3-Studio-2.1.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.0/H3-Studio-2.1.0-macOS-arm64.dmg.sha256) · [Bản phát hành](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.1.0) · [8 video mẫu](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Nhật ký thay đổi](./CHANGELOG.md) · [Phản hồi](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v2.0.0** · Chọn kịch bản, liên kết nhân vật và bối cảnh rồi thử một cảnh trước khi tạo cả tập. Trên máy Mac, bạn có thể thiết lập riêng tính năng cho khách và cách ly người dùng.
+> **v2.1.0** · Phân tích từng cảnh video trên Mac, sửa câu lệnh và cài mô hình khi cần. Khách có thể đọc kịch bản do người khác chia sẻ.
 
 > Nếu phiên bản cũ chặn cập nhật vì tác vụ tạm dừng, hãy chờ các thao tác đang chạy kết thúc, thoát bằng ⌘Q và thay ứng dụng bằng bản trong DMG mới. Không cần hủy tác vụ hay xóa dữ liệu.
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
-Đã thử trên M5 Max với 128 GB bộ nhớ hợp nhất. Nên dành 120 GB cho bản tiêu chuẩn hoặc 180 GB cho bản đầy đủ và thêm dung lượng cho video. Tệp DMG không bao gồm mô hình.
+Đã thử trên Mac M5 Max với bộ nhớ hợp nhất 128 GB. Nên dành 120 GB cho cấu hình cơ bản hoặc 180 GB cho các mô hình thường dùng, cùng dung lượng lưu video. Tải riêng các mô hình.
 
 > Ứng dụng miễn phí và mã nguồn được giữ riêng tư. Hãy tải tệp DMG để cài đặt.
 
@@ -33,20 +33,22 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-2.0.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-2.1.0-macOS-arm64.dmg.sha256
 ```
 
 ## Chuẩn bị các thành phần chạy
 
-Kéo ứng dụng vào «Ứng dụng». Lần khởi động đầu tiên chọn «Ưu tiên hình ảnh mirror trong nước» và nhấp «Tải xuống và cài đặt», khoảng 387 MB. Nếu kết nối thất bại hoặc quá chậm sẽ đổi nguồn, có thể tiếp tục sau khi tạm dừng. Cũng có thể chỉ sử dụng trang gốc GitHub.
+Kéo ứng dụng vào thư mục Ứng dụng và cài các thành phần chạy (khoảng 387 MB). Mặc định giao diện tiếng Trung ưu tiên máy chủ phản chiếu tại Trung Quốc, còn các ngôn ngữ khác dùng GitHub.
 
 Khi cài đặt ngoại tuyến, trên máy Mac đã cài đặt, nhấn «H3 Studio → Xuất thành phần ngoại tuyến…». Sao chép thư mục đã xuất vào máy Mac mới, trên trang khởi động đầu tiên nhấn «Cài đặt ngoại tuyến…» và chọn nó. Ứng dụng sẽ kiểm tra SHA-256 của bốn tệp. Mô hình cần chuẩn bị riêng.
 
 ## Cài đặt và nhập ngoại tuyến
 
-Trong «Quản lý mô hình» chọn tiêu chuẩn, đầy đủ hoặc tùy chỉnh. Mô hình tiêu chuẩn khoảng 66,6 GB, khuyến nghị dành trước 120 GB. Cài đặt đầy đủ khuyến nghị dành trước 180 GB.
+Đầu tiên, tải xuống hoặc nhập MiniMax H3 (khoảng 66,6 GB). Bạn có thể thêm các mô hình khác khi gửi tác vụ.
 
-Mặc định sẽ xác minh tài nguyên cục bộ trước, sau đó dùng hình ảnh mirror để bổ sung. TaoMate ưu tiên tải từ Mojia. Khi ngắt mạng, chọn «Thuần ngoại tuyến · Nhập thư mục có sẵn», trỏ đến thư mục mô hình đầy đủ. Đổi khuôn mặt cũng cần giữ lại source.zip và wheels đi kèm. Vui lòng giữ nguyên các tệp gốc.
+Cài cùng lúc các mô hình video, tham chiếu, đổi mặt và phân tích hoặc tải và nhập từng mô hình. LoRA phong cách là tùy chọn.
+
+Chọn thư mục khi nhập. Tệp được kiểm tra và giữ nguyên tại chỗ. Chỉ có thể xóa tệp do ứng dụng tải.
 
 ## Phong cách và phòng thử nghiệm mô hình
 
@@ -54,7 +56,7 @@ Cài từng LoRA trong 8 tùy chọn ở mục Mô hình phong cách. Tạo vide
 
 Phòng thử nghiệm mặc định tắt. Chỉ ứng dụng máy tính mới có thể bật trong Cài đặt và cài tùy chọn 11 mô hình thử nghiệm trong mục phong cách. Khi bật, khách mạng LAN cũng có thể chọn các mô hình đã cài. Khi tắt, không thể chọn cho tác vụ mới nhưng tệp, tác vụ và video vẫn được giữ lại.
 
-Trong phần Mô hình, mở Nguồn và thư mục để đổi nơi cài đặt. Mô hình phong cách có nguồn tải riêng. Khi nhập ngoại tuyến, đặt trọng số gốc trong thư mục mô hình, dùng loras/batch-01/ cho phong cách thường hoặc loras/lab/ cho phong cách thử nghiệm.
+Các mô hình dùng chung thư mục và nguồn tải. Tiếng Trung ưu tiên máy chủ Trung Quốc. Ngôn ngữ khác ưu tiên nguồn gốc. Đổi thư mục không di chuyển tệp.
 
 ## Tạo video đầu tiên
 
@@ -66,11 +68,23 @@ Thời lượng tự động là ước tính. Thời lượng cố định đư
 
 Xóa sạch chỉ xóa mô tả. Đặt lại giữ nguyên mô tả, khôi phục chế độ Chi tiết 50 bước, phong cách gốc và các giá trị mặc định khác, rồi ước tính thời lượng và chọn tỷ lệ khung hình theo mô tả.
 
+## Phân tích cảnh
+
+Chuẩn bị MiniMax H3 rồi tải hoặc nhập Qwen3.8-27B MLX trong phần quản lý mô hình. Chọn bản 4 bit (16,1 GB) hoặc 8 bit (29,5 GB). Lần đầu cài môi trường phân tích cần có mạng.
+
+Chọn MP4 hoặc MOV tối đa 2 GB trên máy hoặc trong thư viện, chọn mức phân tích và thêm vào hàng đợi. Chế độ nhanh dùng để xem trước, chế độ sâu kiểm tra lại hành động và chuyển động máy quay.
+
+Mở kết quả từ hàng đợi và đối chiếu câu lệnh với khung hình chính. Chia, ghép hoặc phân tích lại từng cảnh, rồi xuất Markdown, lưu vào thư viện kịch bản hoặc nhập vào trình soạn thảo. Xóa tác vụ cũng xóa bản sao đầu vào và các khung hình chính.
+
 ## Kho kịch bản
 
 Mở Kho kịch bản để tạo kịch bản hoặc nhập tệp TXT, Markdown mã hóa UTF-8. Lọc theo loại, tìm trong tên hoặc nội dung. Giới hạn 100.000 ký tự. Nhấn Lưu kịch bản khi hoàn tất.
 
 Video từ văn bản và chân dung nhận tối đa 6.000 ký tự. Phân cảnh và phim bộ hỗ trợ văn bản dài. Phim bộ tạo dự án mới. Chỉ Kho kịch bản có thể sửa hoặc xóa bản gốc. Bản sao đã nhập được giữ riêng. Hàng ví dụ đầu tiên của video từ văn bản cũng điền độ phân giải, thời lượng và số bước.
+
+Khi tắt chế độ cách ly, khách có thể đọc kịch bản của mọi người nhưng chỉ được sửa và xóa kịch bản của mình. Máy Mac có thể quản lý tất cả kịch bản mà không thay đổi tác giả. Khi bật cách ly, mỗi người chỉ có thể xem và quản lý kịch bản của mình.
+
+Khi tắt thư viện, khách cũng không thể nhập kịch bản từ thư viện hoặc lưu vào đó.
 
 ## Làm phim bộ và liên kết tư liệu
 
@@ -109,7 +123,7 @@ Không còn giới hạn 24 cảnh hay tổng thời lượng cố định. Mỗ
 
 ## Tham chiếu nhân vật và Face swap
 
-Dùng tư liệu được phép theo giấy phép thành phần. Thêm 1–9 ảnh của cùng một người. Mặc định là 50 bước để giữ chi tiết. Chọn 20 bước để xem thử. Hiệu chỉnh khuôn mặt cần thành phần thay mặt và lưu bản sao riêng.
+Dùng 1–9 ảnh cùng người đã được cấp phép. Tự sửa mặt khi có mô-đun và giữ bản gốc. Có thể tắt trong cài đặt nâng cao.
 
 Tải video lên hoặc chọn từ thư viện. Vùng xử lý khuôn mặt mặc định là 512 × 512 và tính năng phục hồi mặc định tắt. Nếu có nhiều người, chọn khung hình tham chiếu và vị trí khuôn mặt. Khuôn mặt nhỏ, bị che hoặc quay nhanh có thể ảnh hưởng đến kết quả.
 
@@ -123,7 +137,7 @@ Thư viện hỗ trợ xem trước, tải xuống, tìm kiếm, đổi tên, y�
 
 Trong ứng dụng, mở Cài đặt → Chia sẻ. Đặt Cách ly người dùng trước khi bật Chia sẻ qua LAN rồi nhấn Sao chép địa chỉ. Trình duyệt trong cùng mạng con có thể gửi tác vụ, xem và tải video được phép. Chỉ ứng dụng trên Mac có quyền quản lý.
 
-Chọn trang và quyền gửi trong Tính năng cho khách. Các trang thông thường mới được bật mặc định. Chỉ máy chủ quản trị hệ thống.
+Chọn trang và quyền gửi trong Tính năng cho khách. Các trang thông thường mới được bật mặc định. Chỉ máy chủ quản trị hệ thống. Khách luôn mở được trang Giới thiệu. Chỉ ứng dụng trên máy Mac mới có thể kiểm tra và cài đặt bản cập nhật.
 
 > **Cách ly người dùng** · Khi bật, máy chủ và từng khách chỉ thấy tác vụ, video, phim bộ, tư liệu và kịch bản của mình. Khi tắt, mọi người có thể xem của nhau. Chia sẻ và cách ly mặc định tắt. Xóa cookie hoặc đổi trình duyệt sẽ tạo danh tính mới.
 
@@ -133,7 +147,7 @@ Thành viên cùng phân đoạn mạng không cần đăng nhập. Chỉ bật 
 
 Nếu tải mô hình bị gián đoạn, quay lại "Quản lý mô hình" để tiếp tục, ứng dụng sẽ tự động đổi nguồn. Nếu xác minh thất bại, hãy kiểm tra dung lượng, mạng và thư mục đã chọn. Cài đặt thành phần hỗ trợ nhập ngoại tuyến từ thư mục chứa python.tar.gz, ffmpeg, ffprobe và draw-things-cli.
 
-Khi mô hình không khả dụng, kiểm tra ổ đĩa ngoài, đường dẫn file và dung lượng lưu trữ. Nhấn "Ứng dụng và Sửa chữa" để thiết lập lại môi trường chạy. Nếu công cụ cục bộ bị hỏng, hãy thay thế bằng ứng dụng cùng phiên bản. Cài đặt hệ thống có thể xuất JSON chẩn đoán không chứa prompt, tài khoản và đường dẫn file.
+Chọn thư mục khi nhập. Tệp được kiểm tra và giữ nguyên tại chỗ. Chỉ có thể xóa tệp do ứng dụng tải.
 
 ## Di chuyển, nâng cấp và gỡ cài đặt
 

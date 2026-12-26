@@ -4,15 +4,15 @@
 
 **Crie vídeos no Mac. Escreva um prompt ou divida o roteiro em cenas, confira o resultado, junte os clipes e baixe o vídeo. Após a instalação, a geração funciona offline e sem cobrança por tokens.**
 
-**[Baixar para Mac · v2.0.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.0.0/H3-Studio-2.0.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.0.0/H3-Studio-2.0.0-macOS-arm64.dmg.sha256) · [Notas da versão](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.0.0) · [8 vídeos de exemplo](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Alterações](./CHANGELOG.md) · [Comentários](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Baixar para Mac · v2.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.0/H3-Studio-2.1.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.0/H3-Studio-2.1.0-macOS-arm64.dmg.sha256) · [Notas da versão](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.1.0) · [8 vídeos de exemplo](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Alterações](./CHANGELOG.md) · [Comentários](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v2.0.0** · Escolha um roteiro, associe personagens e cenários e teste um plano antes de gerar o episódio. No Mac, ajuste separadamente as funções dos visitantes e o isolamento.
+> **v2.1.0** · Analise vídeos por plano no Mac, edite os prompts e instale modelos sob demanda. Visitantes podem ler os roteiros compartilhados por outras pessoas.
 
 > Se uma versão anterior impedir a atualização por causa de tarefas pausadas, aguarde o fim das operações ativas, saia com ⌘Q e substitua o aplicativo com o novo DMG. Não é preciso cancelar tarefas nem apagar dados.
 
 Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
-Testado no M5 Max com 128 GB de memória unificada. Reserve 120 GB para a instalação padrão ou 180 GB para a completa, além de espaço para vídeos. O DMG não inclui os modelos.
+Testado no Mac M5 Max com 128 GB de memória unificada. Reserve 120 GB para a instalação básica ou 180 GB para os modelos mais usados, além de espaço para os vídeos. Os modelos são baixados separadamente.
 
 > O aplicativo é gratuito e o código-fonte é privado. Baixe o DMG para instalar.
 
@@ -33,20 +33,22 @@ Testado no M5 Max com 128 GB de memória unificada. Reserve 120 GB para a instal
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-2.0.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-2.1.0-macOS-arm64.dmg.sha256
 ```
 
 ## Preparando componentes de execução
 
-Arraste o aplicativo para "Aplicativos". Na primeira inicialização, selecione "Priorizar espelho nacional" e clique em "Baixar e instalar", cerca de 387 MB. Se a conexão falhar ou for muito lenta, o espelho será trocado, a transferência pode ser retomada após a pausa. Também é possível usar apenas o site original do GitHub.
+Arraste o app para Aplicativos e instale os componentes de execução (cerca de 387 MB). Por padrão, a interface em chinês dá preferência aos espelhos na China e os demais idiomas usam o GitHub.
 
 Durante a instalação offline, clique em "H3 Studio → Exportar componentes offline..." no Mac instalado. Copie a pasta exportada para o novo Mac e, na página de inicialização, clique em "Instalação offline..." para selecioná-la. O aplicativo verifica o SHA-256 dos quatro arquivos. Os modelos devem ser preparados separadamente.
 
 ## Instalação e importação offline
 
-No "Gerenciamento de modelos", selecione o padrão, completo ou personalizado. O modelo padrão tem cerca de 66,6 GB, recomenda-se reservar 120 GB. Para instalação completa, recomenda-se reservar 180 GB.
+Primeiro, baixe ou importe o MiniMax H3 (cerca de 66,6 GB). Adicione os demais modelos ao enviar uma tarefa.
 
-Por padrão, os recursos locais são validados primeiro e o espelho é usado para completar. O TaoMate prioriza o download do Mogu. Sem conexão, selecione "Apenas offline · Importar diretório existente" e aponte para o diretório completo do modelo. A troca de rosto também requer a preservação do source.zip e wheels associados. Mantenha os arquivos originais.
+Instale de uma vez os modelos de vídeo, referência, troca de rosto e análise ou baixe e importe um de cada vez. LoRAs de estilo são opcionais.
+
+Importe a pasta local para usar os arquivos após verificação. Remover desfaz o vínculo. Só arquivos baixados pelo app podem ser excluídos.
 
 ## Estilos e laboratório de modelos
 
@@ -54,7 +56,7 @@ Instale as LoRAs desejadas entre as 8 em Modelos → Modelos de estilo. Texto pa
 
 O laboratório vem desativado. Somente o aplicativo de desktop permite ativá-lo nas configurações e instalar os 11 modelos experimentais sob demanda em Modelos → Estilos. Enquanto estiver ativo, os visitantes da rede local também podem usar os modelos instalados. Ao desativar, novos usos ficam bloqueados e os arquivos, tarefas e vídeos são mantidos.
 
-Em Modelos, abra Origem e pastas para mudar o local de instalação. Os estilos têm sua própria fonte de download. Para importar offline, salve os pesos originais na pasta de modelos, em loras/batch-01/ para estilos comuns ou loras/lab/ para experimentais.
+Pasta e fonte são comuns. O chinês prioriza espelhos na China e os demais idiomas os sites originais. Mudar a pasta não move arquivos.
 
 ## Gerar o primeiro vídeo
 
@@ -66,11 +68,23 @@ A duração automática é uma estimativa. A duração fixa é convertida para o
 
 Limpar apaga apenas a descrição. Redefinir mantém o texto, restaura o modo Refinado de 50 etapas, o estilo original e os demais padrões, e usa a descrição para estimar a duração e escolher a proporção.
 
+## Análise de cenas
+
+Configure o MiniMax H3 e baixe ou importe o Qwen3.8-27B MLX em Modelos. Escolha 4 bits (16,1 GB) ou 8 bits (29,5 GB). A primeira instalação do ambiente de análise requer internet.
+
+Escolha um MP4 ou MOV de até 2 GB do disco ou da biblioteca, selecione a profundidade e envie à fila. O modo rápido dá uma prévia e o detalhado revisa a ação e os movimentos da câmera.
+
+Abra o resultado na fila e confira os prompts nos quadros-chave. Divida, junte ou reanalise planos. Exporte em Markdown, salve o roteiro ou importe no editor. Excluir a tarefa remove a cópia de entrada e os quadros-chave.
+
 ## Roteiros
 
 Em Roteiros, crie um roteiro ou importe um arquivo TXT ou Markdown em UTF-8. Filtre por tipo ou pesquise por título e texto. O limite é de 100.000 caracteres. Clique em Salvar roteiro ao terminar.
 
 Vídeos de texto e retrato aceitam 6.000 caracteres. Storyboards e séries aceitam textos longos. Séries iniciam um novo projeto. Só Roteiros altera ou exclui originais. As cópias são independentes. Os primeiros exemplos de texto para vídeo também definem resolução, duração e passos.
+
+Sem isolamento, visitantes podem ler todos os roteiros e editar ou excluir apenas os próprios. O Mac pode gerenciar todos os roteiros sem mudar a autoria. Com o isolamento ativado, cada pessoa só pode ver e gerenciar os próprios roteiros.
+
+Ao desativar a biblioteca, os visitantes também não poderão importar nem salvar roteiros nela.
 
 ## Séries e recursos vinculados
 
@@ -109,7 +123,7 @@ Não há mais limite de 24 cenas nem duração total fixa. Cada envio aceita 32 
 
 ## Referência de personagem e troca de rosto
 
-Use material autorizado conforme as licenças. Adicione de 1 a 9 fotos da mesma pessoa. O padrão é 50 passos para mais detalhes. Use 20 para prévia. A correção exige o componente de troca de rosto e salva uma cópia separada.
+Use de 1 a 9 fotos autorizadas da mesma pessoa. A correção facial é automática quando disponível e preserva o original. Desative nos ajustes avançados.
 
 Envie um vídeo ou escolha um da biblioteca. A região do rosto usa 512 × 512 e a restauração vem desativada. Se houver várias pessoas, escolha o quadro e a posição do rosto. Rostos pequenos, obstruções e giros rápidos podem afetar o resultado.
 
@@ -123,7 +137,7 @@ A Biblioteca permite visualização, download, pesquisa, renomeação, favoritos
 
 No app, abra Configurações → Compartilhamento. Configure Isolar usuários antes de ativar Compartilhar na LAN. Clique em Copiar endereço. Navegadores da mesma sub-rede podem enviar tarefas, ver e baixar vídeos permitidos. Só o app para Mac oferece controles de administração.
 
-Escolha páginas e envios em Recursos para visitantes. Novas páginas comuns vêm ativadas. Somente o anfitrião administra o sistema.
+Escolha páginas e envios em Recursos para visitantes. Novas páginas comuns vêm ativadas. Somente o anfitrião administra o sistema. Os visitantes sempre podem abrir a página Sobre. Só o aplicativo para Mac pode verificar e instalar atualizações.
 
 > **Isolamento de usuários** · Quando ativado, o anfitrião e cada visitante veem apenas suas próprias tarefas, vídeos, séries, recursos e roteiros. Desative para compartilhar. Compartilhamento e isolamento começam desativados. Limpar cookies ou trocar de navegador cria uma nova identidade.
 
@@ -133,7 +147,7 @@ Membros da mesma sub-rede não precisam fazer login. Ative apenas em redes confi
 
 Se o download do modelo for interrompido, retorne a "Gerenciamento de Modelos" para continuar, o aplicativo alternará automaticamente a fonte. Se a verificação falhar, verifique o espaço, a rede e o diretório selecionado. A instalação de componentes suporta importação offline de um diretório contendo python.tar.gz, ffmpeg, ffprobe e draw-things-cli.
 
-Se o modelo não estiver disponível, verifique discos externos, caminhos de arquivo e espaço de armazenamento. Clique em "Aplicativo e Correção" para reconstruir o ambiente de execução. Se as ferramentas locais estiverem danificadas, substitua pelo mesmo aplicativo. As configurações do sistema permitem exportar um JSON de diagnóstico sem prompts, contas e caminhos de arquivos.
+Importe a pasta local para usar os arquivos após verificação. Remover desfaz o vínculo. Só arquivos baixados pelo app podem ser excluídos.
 
 ## Migrar, atualizar e desinstalar
 
