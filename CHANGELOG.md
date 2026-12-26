@@ -1,5 +1,15 @@
 # H3 Studio · Release history / 更新记录
 
+## [v2.0.0 · Series, assets and scripts / 剧集创作、素材库与脚本库](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.0.0)
+
+- Plan a series, bind characters and scenes to shots, test a single shot and transfer the project to another Mac.
+- Save originals in Scripts. Each editor works on a copy. Text to video now separates clearing a prompt from resetting settings and includes examples with generation parameters.
+- Choose guest features on the Mac. With user isolation enabled, the host and each visitor see only their own jobs, videos, projects, assets and scripts. Check isolation before sharing an existing library.
+
+- 新增剧集创作和素材库，支持分镜绑定角色与场景、单镜试镜、项目导入与导出。
+- 脚本库集中管理原稿，创作页导入独立副本。文生视频可一键套用示例参数，清空描述与重置设置互不影响。
+- Mac 可配置访客入口并拦截对应提交。开启用户隔离后，主机与访客各自只能看到自己的任务、作品、项目、素材和脚本。已有共享用户请先检查隔离设置。
+
 ## [v1.4.1 · Update with paused jobs / 保留暂停状态升级](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.1)
 
 - Keep paused jobs in the queue during an update. Global, group and individual pauses are preserved independently.

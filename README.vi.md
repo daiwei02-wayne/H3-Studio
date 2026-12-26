@@ -4,9 +4,9 @@
 
 **Tạo video ngay trên máy Mac. Nhập prompt hoặc chia kịch bản thành từng cảnh, sau đó xem trước, ghép và tải video. Sau khi cài đặt, bạn có thể tạo video ngoại tuyến mà không mất phí token.**
 
-**[Tải cho Mac · v1.4.1](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg.sha256) · [Bản phát hành](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.1) · [8 video mẫu](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Nhật ký thay đổi](./CHANGELOG.md) · [Phản hồi](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Tải cho Mac · v2.0.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.0.0/H3-Studio-2.0.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.0.0/H3-Studio-2.0.0-macOS-arm64.dmg.sha256) · [Bản phát hành](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.0.0) · [8 video mẫu](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Nhật ký thay đổi](./CHANGELOG.md) · [Phản hồi](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v1.4.1** · Chọn Giới thiệu → Kiểm tra cập nhật → Cập nhật ngay. Ưu tiên tải từ Gitee, sau đó là GitHub. Từ v1.4.1 có thể giữ các tác vụ đã tạm dừng. Khi đang tạo video, chọn Tạm dừng và cập nhật. Đoạn bị gián đoạn sẽ được tạo lại sau khi khởi động lại. Thứ tự và các trạng thái tạm dừng được giữ nguyên. Hãy chờ tải tệp lên, cài đặt hoặc xác minh mô hình hoàn tất.
+> **v2.0.0** · Chọn kịch bản, liên kết nhân vật và bối cảnh rồi thử một cảnh trước khi tạo cả tập. Trên máy Mac, bạn có thể thiết lập riêng tính năng cho khách và cách ly người dùng.
 
 > Nếu phiên bản cũ chặn cập nhật vì tác vụ tạm dừng, hãy chờ các thao tác đang chạy kết thúc, thoát bằng ⌘Q và thay ứng dụng bằng bản trong DMG mới. Không cần hủy tác vụ hay xóa dữ liệu.
 
@@ -33,7 +33,7 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.4.1-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-2.0.0-macOS-arm64.dmg.sha256
 ```
 
 ## Chuẩn bị các thành phần chạy
@@ -62,7 +62,27 @@ Trong phần tạo video từ văn bản, chọn “Cáo đỏ trên tuyết” 
 
 Có thể viết gợi ý theo thứ tự chủ thể, bối cảnh, hành động, cảnh quay, âm thanh. Ví dụ: mặt hồ buổi sáng, một con cò trắng bay sát mặt nước. Máy quay bám theo ổn định, xa xa có tiếng chim và nước chảy nhẹ.
 
-Thời lượng tự động là ước tính. Thời lượng cố định được quy đổi sang số khung hình cho phép của mô hình theo 24 fps, 5 giây có thể nhận được 5,17 giây. Một đoạn dài nhất khoảng 15,08 giây. Lệnh nhập chỉ nhận biết tham số tạo, không thực thi lệnh.
+Thời lượng tự động là ước tính. Thời lượng cố định được quy đổi sang số khung hình cho phép của mô hình theo 24 fps, 5 giây có thể nhận được 5,17 giây. Một đoạn dài nhất khoảng 15,08 giây.
+
+Xóa sạch chỉ xóa mô tả. Đặt lại giữ nguyên mô tả, khôi phục chế độ Chi tiết 50 bước, phong cách gốc và các giá trị mặc định khác, rồi ước tính thời lượng và chọn tỷ lệ khung hình theo mô tả.
+
+## Kho kịch bản
+
+Mở Kho kịch bản để tạo kịch bản hoặc nhập tệp TXT, Markdown mã hóa UTF-8. Lọc theo loại, tìm trong tên hoặc nội dung. Giới hạn 100.000 ký tự. Nhấn Lưu kịch bản khi hoàn tất.
+
+Video từ văn bản và chân dung nhận tối đa 6.000 ký tự. Phân cảnh và phim bộ hỗ trợ văn bản dài. Phim bộ tạo dự án mới. Chỉ Kho kịch bản có thể sửa hoặc xóa bản gốc. Bản sao đã nhập được giữ riêng. Hàng ví dụ đầu tiên của video từ văn bản cũng điền độ phân giải, thời lượng và số bước.
+
+## Làm phim bộ và liên kết tư liệu
+
+Trong thư viện, tạo nhân vật An và thêm ảnh chân dung rõ nét chỉ có An. Tạo dự án phim bộ và nhập ba dòng sau.
+
+```text
+【镜头1】3秒
+人物 = @An
+An quay lại bên cửa sổ.
+```
+
+Phân tích kịch bản, kiểm tra liên kết và thử một cảnh trước khi gửi cả nhóm. Xuất dự án để chuyển kịch bản, tư liệu đã liên kết và video hiện có sang máy Mac khác.
 
 ## Kịch bản cảnh
 
@@ -103,7 +123,9 @@ Thư viện hỗ trợ xem trước, tải xuống, tìm kiếm, đổi tên, y�
 
 Trong ứng dụng, mở Cài đặt → Chia sẻ. Đặt Cách ly người dùng trước khi bật Chia sẻ qua LAN rồi nhấn Sao chép địa chỉ. Trình duyệt trong cùng mạng con có thể gửi tác vụ, xem và tải video được phép. Chỉ ứng dụng trên Mac có quyền quản lý.
 
-> **Mặc định, chia sẻ qua mạng LAN và cách ly người dùng đều tắt. Khi chỉ bật chia sẻ, khách có thể xem tất cả tác vụ, câu lệnh và video trước đây. Để mỗi người chỉ thấy nội dung của mình, hãy bật cách ly trước. Trình duyệt được nhận diện qua cookie. Đổi trình duyệt hoặc xóa cookie sẽ tạo danh tính mới.**
+Chọn trang và quyền gửi trong Tính năng cho khách. Các trang thông thường mới được bật mặc định. Chỉ máy chủ quản trị hệ thống.
+
+> **Cách ly người dùng** · Khi bật, máy chủ và từng khách chỉ thấy tác vụ, video, phim bộ, tư liệu và kịch bản của mình. Khi tắt, mọi người có thể xem của nhau. Chia sẻ và cách ly mặc định tắt. Xóa cookie hoặc đổi trình duyệt sẽ tạo danh tính mới.
 
 Thành viên cùng phân đoạn mạng không cần đăng nhập. Chỉ bật trên mạng đáng tin cậy, không ánh xạ ra internet công cộng. Sau khi đổi mạng, chọn "Kiểm tra lại địa chỉ". Nếu thiết bị khác không kết nối được, hãy kiểm tra quyền mạng của máy chủ, thiết bị có cùng phân đoạn mạng con không và cài đặt cách ly khách truy cập của router.
 

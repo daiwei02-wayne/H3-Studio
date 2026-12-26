@@ -4,9 +4,9 @@
 
 **在 Mac 上製作影片。輸入提示詞或將腳本拆解成分鏡，再預覽、合併與下載。安裝完成後即可離線生成，無需支付 Token 費用。**
 
-**[下載 macOS 安裝檔 · v1.4.1](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg.sha256) · [版本說明](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.1) · [8 部範例影片](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新記錄](./CHANGELOG.md) · [問題回報](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[下載 macOS 安裝檔 · v2.0.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.0.0/H3-Studio-2.0.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.0.0/H3-Studio-2.0.0-macOS-arm64.dmg.sha256) · [版本說明](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.0.0) · [8 部範例影片](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新記錄](./CHANGELOG.md) · [問題回報](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v1.4.1** · 在「關於 → 檢查更新」選「立即升級」。優先從 Gitee 下載，失敗後改用 GitHub。從 v1.4.1 起，暫停的任務可保留在佇列。生成時可選「暫停並升級」，重啟後重做中斷片段，原有暫停和順序保留。請等上傳、模型安裝或驗證完成。
+> **v2.0.0** · 從腳本庫選稿，為劇集綁定角色和場景，先試一個鏡頭再產生整集。Mac 可分別設定訪客功能和使用者隔離。
 
 > 舊版若因暫停的任務無法升級，請等執行、上傳及安裝結束，按 ⌘Q 結束，再用新版 DMG 替換應用程式。無需取消任務或刪除資料。
 
@@ -33,7 +33,7 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.4.1-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-2.0.0-macOS-arm64.dmg.sha256
 ```
 
 ## 準備執行元件
@@ -62,7 +62,27 @@ shasum -a 256 -c H3-Studio-1.4.1-macOS-arm64.dmg.sha256
 
 提示詞可以按主體、場景、動作、鏡頭、聲音的順序寫。例如，清晨湖面，一隻白鷺貼著水面飛過。相機平穩跟拍，遠處有輕微鳥鳴和流水聲。
 
-自動時長是估算。固定時長按 24 fps 換算到模型允許的幀數，5 秒可能得到 5.17 秒。單段最長約 15.08 秒。匯入指令僅識別生成參數，不執行指令。
+自動時長是估算。固定時長按 24 fps 換算到模型允許的幀數，5 秒可能得到 5.17 秒。單段最長約 15.08 秒。
+
+「清空」只清除畫面描述。「重設」保留描述，恢復 50 步精細、原版風格和其他預設值，依描述估算時長並選擇畫幅。
+
+## 腳本庫
+
+開啟「工作區 → 腳本庫」，新增腳本或匯入 UTF-8 編碼的 TXT、Markdown 檔案。可依類型篩選，搜尋名稱與內文。每篇最多 10 萬字，編輯完成後按「儲存腳本」。
+
+文生影片與人物生影片最多匯入 6000 字。分鏡與劇集可匯入長腳本，劇集會新增專案草稿。只有腳本庫可修改或刪除原稿，已匯入的副本獨立保留。文生影片首排範例還會填入解析度、時長與步數。
+
+## 劇集創作與素材綁定
+
+在「素材庫」新增名為「主角」的角色，上傳清晰的單人參考照。在「劇集創作」新增專案，輸入以下三行。
+
+```text
+【镜头1】3秒
+人物 = @主角
+主角在窗邊回頭。
+```
+
+點「解析劇本」，核對素材綁定，用「試鏡」先產生一個鏡頭。確認後再提交整組。匯出專案可保留劇本、綁定素材和已有影片，在另一台 Mac 上匯入繼續創作。
 
 ## 分鏡創作
 
@@ -103,7 +123,9 @@ shasum -a 256 -c H3-Studio-1.4.1-macOS-arm64.dmg.sha256
 
 在桌面版開啟「系統設定 → 共享設定」。先設定使用者隔離，再開啟「區域網路共享」並點「複製位址」。同網段的瀏覽器可提交任務，查看及下載有權存取的作品。僅桌面版有管理權限。
 
-> **區域網路共享和使用者隔離預設關閉。只開啟共享時，訪客可以查看全部歷史任務、提示詞和作品。如要讓訪客只能查看自己的內容，請先開啟使用者隔離。身分透過 Cookie 識別，更換瀏覽器或清除 Cookie 會產生新身分。**
+在「共享端可見功能」中勾選訪客可開啟和提交的功能。新增的一般入口預設開啟，系統管理僅限主機。
+
+> **使用者隔離** · 開啟後，主機和每位訪客只能看到自己的任務、作品、劇集、素材和腳本。關閉後可互相查看。 共享和隔離預設關閉。清除 Cookie 或更換瀏覽器會產生新身分。
 
 同網段成員無需登入。僅在可信網路開啟，不要映射到公網。更換網路後選擇「重新檢測位址」。若其他設備無法連接，請檢查主機網路權限、設備是否處於同一子網以及路由器的訪客隔離設定。
 

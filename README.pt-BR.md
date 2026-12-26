@@ -4,9 +4,9 @@
 
 **Crie vídeos no Mac. Escreva um prompt ou divida o roteiro em cenas, confira o resultado, junte os clipes e baixe o vídeo. Após a instalação, a geração funciona offline e sem cobrança por tokens.**
 
-**[Baixar para Mac · v1.4.1](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg.sha256) · [Notas da versão](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.1) · [8 vídeos de exemplo](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Alterações](./CHANGELOG.md) · [Comentários](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Baixar para Mac · v2.0.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.0.0/H3-Studio-2.0.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.0.0/H3-Studio-2.0.0-macOS-arm64.dmg.sha256) · [Notas da versão](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.0.0) · [8 vídeos de exemplo](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Alterações](./CHANGELOG.md) · [Comentários](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v1.4.1** · Selecione Sobre → Verificar atualizações → Atualizar agora. O download usa o Gitee e, se falhar, o GitHub. A partir da v1.4.1, mantenha as tarefas pausadas na fila. Durante a geração, escolha Pausar e atualizar. O clipe interrompido será refeito após reiniciar. A ordem e as pausas serão mantidas. Aguarde o envio de arquivos e a instalação ou verificação dos modelos.
+> **v2.0.0** · Escolha um roteiro, associe personagens e cenários e teste um plano antes de gerar o episódio. No Mac, ajuste separadamente as funções dos visitantes e o isolamento.
 
 > Se uma versão anterior impedir a atualização por causa de tarefas pausadas, aguarde o fim das operações ativas, saia com ⌘Q e substitua o aplicativo com o novo DMG. Não é preciso cancelar tarefas nem apagar dados.
 
@@ -33,7 +33,7 @@ Testado no M5 Max com 128 GB de memória unificada. Reserve 120 GB para a instal
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.4.1-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-2.0.0-macOS-arm64.dmg.sha256
 ```
 
 ## Preparando componentes de execução
@@ -62,7 +62,27 @@ Em Texto para vídeo, escolha “Raposa-vermelha na neve” e gere o vídeo. O p
 
 O prompt pode ser escrito na ordem: sujeito, cenário, ação, câmera, som. Por exemplo: lago ao amanhecer, uma garça-branca voando rente à água. Câmera estável acompanhando, com leves cantos de pássaros e som de água ao fundo.
 
-A duração automática é uma estimativa. A duração fixa é convertida para o número de quadros permitido pelo modelo a 24 fps, 5 segundos podem resultar em 5,17 segundos. A duração máxima de um único segmento é de aproximadamente 15,08 segundos. Os comandos de importação reconhecem apenas os parâmetros de geração, não executam comandos.
+A duração automática é uma estimativa. A duração fixa é convertida para o número de quadros permitido pelo modelo a 24 fps, 5 segundos podem resultar em 5,17 segundos. A duração máxima de um único segmento é de aproximadamente 15,08 segundos.
+
+Limpar apaga apenas a descrição. Redefinir mantém o texto, restaura o modo Refinado de 50 etapas, o estilo original e os demais padrões, e usa a descrição para estimar a duração e escolher a proporção.
+
+## Roteiros
+
+Em Roteiros, crie um roteiro ou importe um arquivo TXT ou Markdown em UTF-8. Filtre por tipo ou pesquise por título e texto. O limite é de 100.000 caracteres. Clique em Salvar roteiro ao terminar.
+
+Vídeos de texto e retrato aceitam 6.000 caracteres. Storyboards e séries aceitam textos longos. Séries iniciam um novo projeto. Só Roteiros altera ou exclui originais. As cópias são independentes. Os primeiros exemplos de texto para vídeo também definem resolução, duração e passos.
+
+## Séries e recursos vinculados
+
+Na biblioteca, crie uma personagem chamada Ana e adicione uma foto nítida só dela. Crie um projeto de série e digite estas três linhas.
+
+```text
+【镜头1】3秒
+人物 = @Ana
+Ana se vira junto à janela.
+```
+
+Analise o roteiro, confira os vínculos e teste um plano antes de enviar a sequência. Exporte o projeto para levar o roteiro, os recursos e os vídeos existentes a outro Mac.
 
 ## Storyboard
 
@@ -103,7 +123,9 @@ A Biblioteca permite visualização, download, pesquisa, renomeação, favoritos
 
 No app, abra Configurações → Compartilhamento. Configure Isolar usuários antes de ativar Compartilhar na LAN. Clique em Copiar endereço. Navegadores da mesma sub-rede podem enviar tarefas, ver e baixar vídeos permitidos. Só o app para Mac oferece controles de administração.
 
-> **O compartilhamento em rede local e o isolamento de usuários vêm desativados. Ao compartilhar sem isolamento, os visitantes podem ver todas as tarefas, prompts e obras anteriores. Para que cada visitante veja apenas o próprio conteúdo, ative o isolamento primeiro. Um cookie identifica o navegador. Trocar de navegador ou apagar os cookies cria uma nova identidade.**
+Escolha páginas e envios em Recursos para visitantes. Novas páginas comuns vêm ativadas. Somente o anfitrião administra o sistema.
+
+> **Isolamento de usuários** · Quando ativado, o anfitrião e cada visitante veem apenas suas próprias tarefas, vídeos, séries, recursos e roteiros. Desative para compartilhar. Compartilhamento e isolamento começam desativados. Limpar cookies ou trocar de navegador cria uma nova identidade.
 
 Membros da mesma sub-rede não precisam fazer login. Ative apenas em redes confiáveis, não mapeie para a internet pública. Após trocar de rede, selecione "Reverificar endereço". Se outros dispositivos não conseguirem conectar, verifique as permissões de rede do host, se os dispositivos estão na mesma sub-rede e as configurações de isolamento de convidados do roteador.
 

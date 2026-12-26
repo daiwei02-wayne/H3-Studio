@@ -4,9 +4,9 @@
 
 **Crea vídeos en tu Mac. Escribe un prompt o divide un guion en planos, revísalos, únelos y descárgalos. Tras la instalación puedes generar sin conexión y sin pagar por tokens.**
 
-**[Descargar para Mac · v1.4.1](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg.sha256) · [Versión](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.1) · [8 vídeos de muestra](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Cambios](./CHANGELOG.md) · [Comentarios](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Descargar para Mac · v2.0.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.0.0/H3-Studio-2.0.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.0.0/H3-Studio-2.0.0-macOS-arm64.dmg.sha256) · [Versión](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.0.0) · [8 vídeos de muestra](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Cambios](./CHANGELOG.md) · [Comentarios](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v1.4.1** · Elige Acerca de → Buscar actualizaciones → Actualizar ahora. Se usa Gitee y, si falla, GitHub. Desde v1.4.1 puedes conservar las tareas en pausa. Si estás generando, elige Pausar y actualizar. Tras la actualización se repite el clip interrumpido y se conservan el orden y las pausas. Espera a que finalicen las cargas y la instalación o verificación de modelos.
+> **v2.0.0** · Elige un guion, vincula personajes y escenarios y prueba un plano antes de generar el episodio. El Mac controla por separado las funciones para invitados y el aislamiento.
 
 > Si una versión anterior impide actualizar por las tareas en pausa, espera a que terminen las operaciones activas, cierra con ⌘Q y sustituye la app con el nuevo DMG. No hace falta cancelar tareas ni borrar datos.
 
@@ -33,7 +33,7 @@ Probado en un Mac M5 Max con 128 GB de memoria unificada. Reserva 120 GB para la
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.4.1-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-2.0.0-macOS-arm64.dmg.sha256
 ```
 
 ## Preparando componentes de ejecución
@@ -62,7 +62,27 @@ En Texto a vídeo, elige «Zorro rojo en la nieve» y genera el vídeo. Se usan 
 
 El prompt puede escribirse en el orden: sujeto, escena, acción, plano, sonido. Por ejemplo: amanecer en un lago, una garza blanca vuela rasando la superficie. La cámara sigue suavemente, con leves cantos de aves y sonido de agua al fondo.
 
-La duración automática es una estimación. La duración fija se convierte a un número de fotogramas permitidos por el modelo a 24 fps, 5 s pueden resultar en 5,17 s. La duración máxima por segmento es de unos 15,08 s. Los comandos importados solo reconocen los parámetros de generación, no ejecutan comandos.
+La duración automática es una estimación. La duración fija se convierte a un número de fotogramas permitidos por el modelo a 24 fps, 5 s pueden resultar en 5,17 s. La duración máxima por segmento es de unos 15,08 s.
+
+Borrar elimina solo la descripción. Restablecer la conserva, recupera el modo Detallado de 50 pasos, el estilo original y los demás valores predeterminados, y usa la descripción para estimar la duración y elegir el formato.
+
+## Guiones
+
+En Guiones, crea un guion o importa un archivo TXT o Markdown en UTF-8. Filtra por tipo o busca por título o contenido. El límite es de 100 000 caracteres. Pulsa Guardar guion al terminar.
+
+Los vídeos de texto y retrato admiten 6000 caracteres. Los guiones gráficos y las series admiten textos largos. En series se crea un proyecto nuevo. Solo Guiones puede modificar o borrar originales y las copias son independientes. Los primeros ejemplos de texto a vídeo también ajustan resolución, duración y pasos.
+
+## Series y recursos vinculados
+
+Crea un personaje llamado Ana en Recursos y añade un retrato nítido en solitario. Abre un proyecto de serie y escribe estas tres líneas.
+
+```text
+【镜头1】3秒
+人物 = @Ana
+Ana se gira junto a la ventana.
+```
+
+Analiza el guion, revisa los recursos y prueba un plano antes de enviar toda la serie. Exporta el proyecto para llevar el guion, los recursos vinculados y los vídeos a otro Mac.
 
 ## Guion gráfico
 
@@ -103,7 +123,9 @@ La Biblioteca permite previsualizar, descargar, buscar, renombrar, marcar como f
 
 En la app, abre Ajustes → Compartir. Configura Aislar usuarios antes de activar Compartir en LAN. Pulsa Copiar dirección. Los navegadores de la misma subred pueden enviar tareas y ver o descargar los vídeos permitidos. Solo la app de escritorio permite administrar el sistema.
 
-> **El uso compartido en LAN y el aislamiento de usuarios están desactivados de forma predeterminada. Compartir sin aislamiento permite ver todas las tareas, instrucciones y obras anteriores. Para que cada visitante vea solo su contenido, activa primero el aislamiento. Una cookie identifica el navegador. Cambiar de navegador o borrar las cookies crea una identidad nueva.**
+Elige las páginas y envíos en Funciones para invitados. Las nuevas páginas normales se activan por defecto. Solo el anfitrión administra el sistema.
+
+> **Aislar usuarios** · Al activar, el anfitrión y cada invitado solo ven sus tareas, vídeos, series, recursos y guiones. Al desactivar, todos pueden verlos. El uso compartido y el aislamiento están desactivados inicialmente. Borrar cookies o cambiar de navegador crea una nueva identidad.
 
 Los miembros de la misma subred no necesitan iniciar sesión. Actívalo solo en redes de confianza, no lo expongas a Internet público. Tras cambiar de red, selecciona «Volver a detectar dirección». Si otros dispositivos no pueden conectarse, verifica los permisos de red del host, si los dispositivos están en la misma subred y la configuración de aislamiento de invitados del router.
 

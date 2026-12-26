@@ -4,9 +4,9 @@
 
 **Create videos locally on your Mac.** Write a prompt or split a script into shots. Preview the full cut, download numbered clips or regenerate just one shot. Once the runtime and models are installed, generation works offline with no token fees.
 
-**[Download for Mac · v1.4.1](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v1.4.1/H3-Studio-1.4.1-macOS-arm64.dmg.sha256) · [Release notes](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v1.4.1) · [8 sample videos](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Changelog](./CHANGELOG.md) · [Feedback](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Download for Mac · v2.0.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.0.0/H3-Studio-2.0.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.0.0/H3-Studio-2.0.0-macOS-arm64.dmg.sha256) · [Release notes](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.0.0) · [8 sample videos](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Changelog](./CHANGELOG.md) · [Feedback](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v1.4.1** · Keep paused jobs in the queue when updating. Choose Pause and update to restart an interrupted clip after upgrading. Queue order and existing pauses are preserved.
+> **v2.0.0** · Pick a script, link your cast and locations, then test one shot before rendering a series. Set guest features and user isolation independently on the Mac.
 
 > **Upgrading from an older version**　Open About → Check for updates. If paused jobs block the update, wait for active jobs, uploads and installs to finish. Quit with ⌘Q and replace the app with the copy in the DMG above. Keep your models, settings, jobs and videos.
 
@@ -33,7 +33,7 @@ Tested on an M5 Max with 128 GB of unified memory. Allow 120 GB for Standard or 
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-1.4.1-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-2.0.0-macOS-arm64.dmg.sha256
 ```
 
 Save both downloads in the same folder. Expect an OK result before opening the DMG. The app is ad hoc signed and has not been notarized by Apple. Review [Apple’s instructions](https://support.apple.com/en-us/102445) if macOS cannot verify the developer. Stop if the file is damaged or reported as malicious.
@@ -64,7 +64,27 @@ In Text to video, pick “Fox in snow” and submit. New videos use 1344 × 768,
 
 Describe your subject, the scene, movement, camera and sound. For example, an egret skims a lake at dawn. The camera follows smoothly as birds sing and water ripples in the distance.
 
-Auto estimates the duration. At 24 fps, a 5-second selection can produce 5.17 s after rounding to a supported frame count. The maximum is about 15.08 s per shot. Command import only reads parameters. It never runs commands.
+Auto estimates the duration. At 24 fps, a 5-second selection can produce 5.17 s after rounding to a supported frame count. The maximum is about 15.08 s per shot.
+
+Clear removes only the description. Reset keeps it, restores the Fine preset (50 steps), Original style and other defaults, and uses the description to estimate duration and select the aspect ratio.
+
+## Scripts
+
+Open Workspace → Scripts to create a script or import a UTF-8 TXT or Markdown file. Filter by type or search titles and text. Each script can contain up to 100,000 characters. Click Save script when finished.
+
+Text and portrait videos accept up to 6,000 characters. Storyboards and series can import longer scripts. A series import starts a new project draft. Only Scripts can change or delete originals. Imported copies stay independent. The first row of text-to-video examples also sets resolution, duration and steps.
+
+## Series and asset binding
+
+In Assets, create a character named Lead and add a clear solo portrait. Start a project in Series and enter these three lines.
+
+```text
+【镜头1】3秒
+人物 = @Lead
+Lead turns by the window.
+```
+
+Parse the script, check the bindings and test one shot before submitting the full sequence. Export the project to take the script, linked assets and existing clips to another Mac.
 
 ## Storyboard
 
@@ -109,7 +129,9 @@ Use Library to search, preview and download available videos. On the Mac, you ca
 2. Click **Copy Address** and open the address on a phone or computer on the same subnet. After changing networks, use the refresh icon beside the address and copy the new link.
 3. Guests can submit jobs, check progress and download videos they can see. Only the desktop app can manage the queue, settings and library. Turning off sharing disconnects guests while queued jobs continue.
 
-> **Both switches default to off.** Sharing without isolation gives every visitor access to everyone’s past jobs, prompts and videos, including work created while sharing was off. With isolation on, each browser sees only its submissions. A cookie identifies the browser. Clearing cookies or switching browsers creates a new identity. The desktop app retains access to all jobs.
+Select guest pages and submissions under Guest features. New regular pages are enabled by default. Only the host can manage the system.
+
+> **User isolation** · When on, the host and each guest see only their own jobs, videos, series, assets and scripts. Turn off to share them. Sharing and isolation are off by default. Clearing cookies or switching browsers creates a new identity.
 
 Use a trusted local network. Visitors do not need an account. Keep the port off the public internet. If a device cannot connect, check local network permissions and the router’s guest isolation settings.
 
