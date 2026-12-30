@@ -1,5 +1,15 @@
 # H3 Studio · Release history / 更新记录
 
+## [v2.1.1 · macOS · Model setup and updates / 按功能安装模型与独立更新](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.1.1)
+
+- Use video analysis with Qwen3.8-27B MLX or face swap with FaceFusion without downloading the MiniMax H3 video model. Character videos still require MiniMax H3 and Ref2VA.
+- The shared homepage opens an available feature, or About if all enabled features need models. Jobs wait for missing models. You can prepare missing components without leaving an open draft.
+- Mac checks signed Apple Silicon updates on both release sites independently of Windows. Earlier Mac versions can still use Check for Updates.
+
+- 只用视频拆解时可单独准备 Qwen3.8-27B MLX，视频换脸可单独安装 FaceFusion。这两项功能无需先下载 MiniMax H3。人物生视频仍需 MiniMax H3 和 Ref2VA。
+- 共享首页自动打开已开放且可用的页面。若所有开放功能都缺少模型，访客会看到「关于」。排队任务缺少模型时会等待，编辑过程中可以保留草稿并准备所需组件。
+- Mac 分别检查两站的 Apple Silicon 签名更新，独立于 Windows 版本。旧版 Mac 仍可从「关于」检查更新。
+
 ## [v2.1.0 · Shot analysis, model management and shared scripts / 视频拆解、模型管理与脚本共享](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.1.0)
 
 - Turn an MP4 or MOV into an editable shot list on your Mac. Review prompts against keyframes, split or merge shots, export Markdown, or send a copy to Scripts, Storyboard or Series.

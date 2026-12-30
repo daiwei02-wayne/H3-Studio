@@ -10,9 +10,9 @@ Online installer · In Model Management, download the components before generati
 
 **Create videos locally on your Mac.** Write a prompt or split a script into shots. Preview the full cut, download numbered clips or regenerate just one shot. Once the runtime and models are installed, generation works offline with no token fees.
 
-**[Download for Mac · v2.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.0/H3-Studio-2.1.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.0/H3-Studio-2.1.0-macOS-arm64.dmg.sha256) · [Release notes](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.1.0) · [8 sample videos](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Changelog](./CHANGELOG.md) · [Feedback](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Download for Mac · v2.1.1](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.1/H3-Studio-2.1.1-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.1/H3-Studio-2.1.1-macOS-arm64.dmg.sha256) · [Release notes](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.1.1) · [8 sample videos](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Changelog](./CHANGELOG.md) · [Feedback](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v2.1.0** · Turn a local video into editable shot prompts, prepare models on demand and share scripts with read-only guest access to other authors’ work.
+> **v2.1.1** · Install video analysis or face swap independently. Mac updates now use a dedicated signed channel.
 
 > **Upgrading from an older version**　Open About → Check for updates. If paused jobs block the update, wait for active jobs, uploads and installs to finish. Quit with ⌘Q and replace the app with the copy in the DMG above. Keep your models, settings, jobs and videos.
 
@@ -39,7 +39,7 @@ Tested on an M5 Max with 128 GB of unified memory. Allow 120 GB for the base set
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-2.1.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-2.1.1-macOS-arm64.dmg.sha256
 ```
 
 Save both downloads in the same folder. Expect an OK result before opening the DMG. The app is ad hoc signed and has not been notarized by Apple. Review [Apple’s instructions](https://support.apple.com/en-us/102445) if macOS cannot verify the developer. Stop if the file is damaged or reported as malicious.
@@ -52,7 +52,7 @@ For offline setup, choose H3 Studio → Export offline components… on a Mac wi
 
 ## Install or import models
 
-First, download or import MiniMax H3 (about 66.6 GB). You can add other models when you submit a job.
+Text-to-video and storyboard rendering require MiniMax H3 (about 66.6 GB). Character videos also require Ref2VA. Face swap and video analysis can be installed independently.
 
 Select Install standard models to get video, reference, face swap and video analysis models together. You can also download or import each model separately. Install style LoRAs as needed.
 
@@ -78,7 +78,7 @@ Clear removes only the description. Reset keeps it, restores the Fine preset (50
 
 ## Shot analysis
 
-Set up MiniMax H3, then download or import Qwen3.8-27B MLX in Models. Choose either 4 bit (16.1 GB) or 8 bit (29.5 GB). First-time setup of the analysis runtime requires internet access.
+Download or import Qwen3.8-27B MLX in Models. Choose either 4 bit (16.1 GB) or 8 bit (29.5 GB). First-time setup of the analysis runtime requires internet access.
 
 Choose an MP4 or MOV up to 2 GB from disk or the library, select a depth and queue it. Quick mode gives a preview. Deep mode reviews action and camera motion.
 

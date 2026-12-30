@@ -10,9 +10,9 @@
 
 **Mac で動画を生成。プロンプトを入力するか、台本をショットに分割し、プレビュー、結合、ダウンロードができます。セットアップ後はオフラインで動作し、トークン料金はかかりません。**
 
-**[Mac 版をダウンロード · v2.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.0/H3-Studio-2.1.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.0/H3-Studio-2.1.0-macOS-arm64.dmg.sha256) · [リリース情報](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.1.0) · [サンプル動画 8 本](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新履歴](./CHANGELOG.md) · [フィードバック](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Mac 版をダウンロード · v2.1.1](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.1/H3-Studio-2.1.1-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.1/H3-Studio-2.1.1-macOS-arm64.dmg.sha256) · [リリース情報](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.1.1) · [サンプル動画 8 本](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新履歴](./CHANGELOG.md) · [フィードバック](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v2.1.0** · 動画をローカルでショットごとに解析し、プロンプトを編集できます。モデルは必要に応じて導入でき、ゲストは他の人の共有台本を閲覧できます。
+> **v2.1.1** · 動画解析と顔交換を個別にインストールできます。Mac のアップデートは専用の署名付きチャンネルで確認します。
 
 > 旧版で一時停止中のタスクにより更新できない場合は、実行中の処理や転送、インストールが終わったら ⌘Q で終了し、新しい DMG からアプリを置き換えてください。タスクやデータの削除は不要です。
 
@@ -39,7 +39,7 @@ M5 Max、ユニファイドメモリ 128 GB の Mac でテスト済みです。�
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-2.1.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-2.1.1-macOS-arm64.dmg.sha256
 ```
 
 ## 実行コンポーネントの準備
@@ -50,7 +50,7 @@ shasum -a 256 -c H3-Studio-2.1.0-macOS-arm64.dmg.sha256
 
 ## インストールとオフラインインポート
 
-最初に MiniMax H3（約 66.6 GB）をダウンロードまたはインポートしてください。他のモデルは送信時に追加できます。
+テキストと絵コンテからの動画生成には MiniMax H3（約 66.6 GB）、人物動画にはさらに Ref2VA が必要です。顔交換と動画解析は個別にインストールできます。
 
 主要モデルの一括インストールでは動画生成、人物参照、顔交換、動画解析に必要なモデルを準備します。個別のダウンロードやインポートもできます。スタイル LoRA は任意です。
 
@@ -76,7 +76,7 @@ shasum -a 256 -c H3-Studio-2.1.0-macOS-arm64.dmg.sha256
 
 ## ショット分析
 
-MiniMax H3 を用意し、モデル管理で Qwen3.8-27B MLX をダウンロードまたはインポートします。4 bit（約 16.1 GB）か 8 bit（約 29.5 GB）のいずれかを選びます。解析環境の初回インストールにはネット接続が必要です。
+モデル管理で Qwen3.8-27B MLX をダウンロードまたはインポートします。4 bit（約 16.1 GB）か 8 bit（約 29.5 GB）のいずれかを選びます。解析環境の初回インストールにはネット接続が必要です。
 
 端末またはライブラリの MP4、MOV（最大 2 GB）を選び、解析の深さを設定してキューに追加します。高速モードはプレビュー用で、詳細モードでは動きとカメラワークを再確認します。
 

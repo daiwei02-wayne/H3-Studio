@@ -10,9 +10,9 @@
 
 **在 Mac 上製作影片。輸入提示詞或將腳本拆解成分鏡，再預覽、合併與下載。安裝完成後即可離線生成，無需支付 Token 費用。**
 
-**[下載 macOS 安裝檔 · v2.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.0/H3-Studio-2.1.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.0/H3-Studio-2.1.0-macOS-arm64.dmg.sha256) · [版本說明](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.1.0) · [8 部範例影片](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新記錄](./CHANGELOG.md) · [問題回報](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[下載 macOS 安裝檔 · v2.1.1](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.1/H3-Studio-2.1.1-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.1/H3-Studio-2.1.1-macOS-arm64.dmg.sha256) · [版本說明](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.1.1) · [8 部範例影片](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新記錄](./CHANGELOG.md) · [問題回報](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v2.1.0** · 將本機影片逐鏡拆解為可編輯的提示詞。可一鍵安裝常用模型，訪客可唯讀查看他人的共享腳本。
+> **v2.1.1** · 影片拆解和換臉可單獨安裝。Mac 透過獨立的簽章通道檢查更新。
 
 > 舊版若因暫停的任務無法升級，請等執行、上傳及安裝結束，按 ⌘Q 結束，再用新版 DMG 替換應用程式。無需取消任務或刪除資料。
 
@@ -39,7 +39,7 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-2.1.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-2.1.1-macOS-arm64.dmg.sha256
 ```
 
 ## 準備執行元件
@@ -50,7 +50,7 @@ shasum -a 256 -c H3-Studio-2.1.0-macOS-arm64.dmg.sha256
 
 ## 安裝與離線匯入
 
-首次使用請先下載或匯入 MiniMax H3（約 66.6 GB）。其他模型可在提交時按需準備。
+文生影片和分鏡生成需要 MiniMax H3（約 66.6 GB），人物生影片還需 Ref2VA。換臉和影片拆解可單獨安裝。
 
 點「一鍵安裝常用模型」可補齊影片生成、人物參考、換臉和影片拆解模型。也可逐項下載或匯入，風格 LoRA 按需安裝。
 
@@ -76,7 +76,7 @@ shasum -a 256 -c H3-Studio-2.1.0-macOS-arm64.dmg.sha256
 
 ## 影片拆解
 
-先準備 MiniMax H3，再到「模型管理」下載或匯入 Qwen3.8-27B MLX。4 bit 約 16.1 GB，8 bit 約 29.5 GB，任選一個。首次安裝拆解環境需要連網。
+在「模型管理」下載或匯入 Qwen3.8-27B MLX。4 bit 約 16.1 GB，8 bit 約 29.5 GB，任選一個。首次安裝拆解環境需要連網。
 
 選擇本機或作品庫中的 MP4、MOV 影片（最大 2 GB），設定拆解深度後加入任務清單。快速模式適合預覽，深度模式會複核動作和運鏡。
 

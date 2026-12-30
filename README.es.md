@@ -10,9 +10,9 @@ Instalador en línea · Descarga los componentes en la gestión de modelos para 
 
 **Crea vídeos en tu Mac. Escribe un prompt o divide un guion en planos, revísalos, únelos y descárgalos. Tras la instalación puedes generar sin conexión y sin pagar por tokens.**
 
-**[Descargar para Mac · v2.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.0/H3-Studio-2.1.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.0/H3-Studio-2.1.0-macOS-arm64.dmg.sha256) · [Versión](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.1.0) · [8 vídeos de muestra](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Cambios](./CHANGELOG.md) · [Comentarios](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Descargar para Mac · v2.1.1](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.1/H3-Studio-2.1.1-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.1/H3-Studio-2.1.1-macOS-arm64.dmg.sha256) · [Versión](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.1.1) · [8 vídeos de muestra](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Cambios](./CHANGELOG.md) · [Comentarios](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v2.1.0** · Analiza vídeos por planos en tu Mac, edita las indicaciones e instala modelos según los necesites. Los invitados pueden leer los guiones compartidos por otras personas.
+> **v2.1.1** · Instala el análisis de vídeo o el intercambio de caras por separado. Las actualizaciones de Mac tienen su propio canal firmado.
 
 > Si una versión anterior impide actualizar por las tareas en pausa, espera a que terminen las operaciones activas, cierra con ⌘Q y sustituye la app con el nuevo DMG. No hace falta cancelar tareas ni borrar datos.
 
@@ -39,7 +39,7 @@ Probado en un Mac M5 Max con 128 GB de memoria unificada. Reserva 120 GB para la
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-2.1.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-2.1.1-macOS-arm64.dmg.sha256
 ```
 
 ## Preparando componentes de ejecución
@@ -50,7 +50,7 @@ Al instalar sin conexión, en el Mac instalado haz clic en «H3 Studio → Expor
 
 ## Instalación e importación sin conexión
 
-Primero descarga o importa MiniMax H3 (unos 66,6 GB). Puedes añadir otros modelos al enviar una tarea.
+Para generar vídeos de texto o guiones gráficos necesitas MiniMax H3 (unos 66,6 GB). Los vídeos de personajes requieren también Ref2VA. El intercambio de caras y el análisis de vídeo se instalan por separado.
 
 Instala juntos los modelos de vídeo, referencia, cambio de rostro y análisis, o descárgalos e impórtalos por separado. Los LoRA de estilo son opcionales.
 
@@ -76,7 +76,7 @@ Borrar elimina solo la descripción. Restablecer la conserva, recupera el modo D
 
 ## Análisis de planos
 
-Prepara MiniMax H3 y descarga o importa Qwen3.8-27B MLX en Modelos. Elige 4 bits (16,1 GB) u 8 bits (29,5 GB). La primera instalación del entorno de análisis requiere internet.
+Descarga o importa Qwen3.8-27B MLX en Modelos. Elige 4 bits (16,1 GB) u 8 bits (29,5 GB). La primera instalación del entorno de análisis requiere internet.
 
 Elige un MP4 o MOV de hasta 2 GB del disco o la biblioteca, selecciona la profundidad y añádelo a la cola. El modo rápido ofrece una vista previa y el profundo revisa la acción y la cámara.
 

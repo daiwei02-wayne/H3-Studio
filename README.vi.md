@@ -10,9 +10,9 @@ Trình cài đặt trực tuyến · Tải các thành phần trong phần quả
 
 **Tạo video ngay trên máy Mac. Nhập prompt hoặc chia kịch bản thành từng cảnh, sau đó xem trước, ghép và tải video. Sau khi cài đặt, bạn có thể tạo video ngoại tuyến mà không mất phí token.**
 
-**[Tải cho Mac · v2.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.0/H3-Studio-2.1.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.0/H3-Studio-2.1.0-macOS-arm64.dmg.sha256) · [Bản phát hành](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.1.0) · [8 video mẫu](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Nhật ký thay đổi](./CHANGELOG.md) · [Phản hồi](https://github.com/daiwei02-wayne/H3-Studio/issues)
+**[Tải cho Mac · v2.1.1](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.1/H3-Studio-2.1.1-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.1/H3-Studio-2.1.1-macOS-arm64.dmg.sha256) · [Bản phát hành](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.1.1) · [8 video mẫu](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Nhật ký thay đổi](./CHANGELOG.md) · [Phản hồi](https://github.com/daiwei02-wayne/H3-Studio/issues)
 
-> **v2.1.0** · Phân tích từng cảnh video trên Mac, sửa câu lệnh và cài mô hình khi cần. Khách có thể đọc kịch bản do người khác chia sẻ.
+> **v2.1.1** · Có thể cài riêng tính năng phân tích video và đổi mặt. Máy Mac kiểm tra cập nhật qua kênh riêng có chữ ký số.
 
 > Nếu phiên bản cũ chặn cập nhật vì tác vụ tạm dừng, hãy chờ các thao tác đang chạy kết thúc, thoát bằng ⌘Q và thay ứng dụng bằng bản trong DMG mới. Không cần hủy tác vụ hay xóa dữ liệu.
 
@@ -39,7 +39,7 @@ Apple Silicon · macOS 27+ · MiniMax H3 8-bit S · TaoMate
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c H3-Studio-2.1.0-macOS-arm64.dmg.sha256
+shasum -a 256 -c H3-Studio-2.1.1-macOS-arm64.dmg.sha256
 ```
 
 ## Chuẩn bị các thành phần chạy
@@ -50,7 +50,7 @@ Khi cài đặt ngoại tuyến, trên máy Mac đã cài đặt, nhấn «H3 St
 
 ## Cài đặt và nhập ngoại tuyến
 
-Đầu tiên, tải xuống hoặc nhập MiniMax H3 (khoảng 66,6 GB). Bạn có thể thêm các mô hình khác khi gửi tác vụ.
+Tạo video từ văn bản hoặc phân cảnh cần MiniMax H3 (khoảng 66,6 GB). Video nhân vật cần thêm Ref2VA. Có thể cài riêng tính năng đổi mặt và phân tích video.
 
 Cài cùng lúc các mô hình video, tham chiếu, đổi mặt và phân tích hoặc tải và nhập từng mô hình. LoRA phong cách là tùy chọn.
 
@@ -76,7 +76,7 @@ Xóa sạch chỉ xóa mô tả. Đặt lại giữ nguyên mô tả, khôi ph�
 
 ## Phân tích cảnh
 
-Chuẩn bị MiniMax H3 rồi tải hoặc nhập Qwen3.8-27B MLX trong phần quản lý mô hình. Chọn bản 4 bit (16,1 GB) hoặc 8 bit (29,5 GB). Lần đầu cài môi trường phân tích cần có mạng.
+Tải hoặc nhập Qwen3.8-27B MLX trong phần quản lý mô hình. Chọn bản 4 bit (16,1 GB) hoặc 8 bit (29,5 GB). Lần đầu cài môi trường phân tích cần có mạng.
 
 Chọn MP4 hoặc MOV tối đa 2 GB trên máy hoặc trong thư viện, chọn mức phân tích và thêm vào hàng đợi. Chế độ nhanh dùng để xem trước, chế độ sâu kiểm tra lại hành động và chuyển động máy quay.
 
