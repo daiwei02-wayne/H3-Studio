@@ -2,6 +2,8 @@
 
 [English](./README.md) · [简体中文](./README.zh-Hans.md) · [繁體中文](./README.zh-Hant.md) · **日本語** · [Español](./README.es.md) · [Português (Brasil)](./README.pt-BR.md) · [Русский](./README.ru.md) · [Tiếng Việt](./README.vi.md)
 
+> **対応状況** · 現在の公開版は macOS 2.1.0 です。Windows x64 0.1.1 はローカルテスト中、macOS 2.1.1 はビルドと検証の準備中です。更新はプラットフォームごとに確認します。
+
 **Mac で動画を生成。プロンプトを入力するか、台本をショットに分割し、プレビュー、結合、ダウンロードができます。セットアップ後はオフラインで動作し、トークン料金はかかりません。**
 
 **[Mac 版をダウンロード · v2.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.0/H3-Studio-2.1.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.0/H3-Studio-2.1.0-macOS-arm64.dmg.sha256) · [リリース情報](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.1.0) · [サンプル動画 8 本](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [更新履歴](./CHANGELOG.md) · [フィードバック](https://github.com/daiwei02-wayne/H3-Studio/issues)

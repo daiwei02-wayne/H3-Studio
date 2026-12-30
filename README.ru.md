@@ -2,6 +2,8 @@
 
 [English](./README.md) · [简体中文](./README.zh-Hans.md) · [繁體中文](./README.zh-Hant.md) · [日本語](./README.ja.md) · [Español](./README.es.md) · [Português (Brasil)](./README.pt-BR.md) · **Русский** · [Tiếng Việt](./README.vi.md)
 
+> **Версии** · Для скачивания доступна macOS 2.1.0. Windows x64 0.1.1 проходит локальное тестирование. Сборка и проверка macOS 2.1.1 ещё впереди. Каждая платформа проверяет обновления отдельно.
+
 **Создавайте видео на Mac. Введите промпт или разбейте сценарий на сцены, просмотрите, объедините и скачайте ролики. После установки генерация работает офлайн без платы за токены.**
 
 **[Скачать для Mac · v2.1.0](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.0/H3-Studio-2.1.0-macOS-arm64.dmg)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/v2.1.0/H3-Studio-2.1.0-macOS-arm64.dmg.sha256) · [О выпуске](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/v2.1.0) · [8 примеров видео](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/demo-videos) · [Изменения](./CHANGELOG.md) · [Обратная связь](https://github.com/daiwei02-wayne/H3-Studio/issues)
