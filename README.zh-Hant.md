@@ -2,7 +2,11 @@
 
 [English](./README.md) · [简体中文](./README.zh-Hans.md) · **繁體中文** · [日本語](./README.ja.md) · [Español](./README.es.md) · [Português (Brasil)](./README.pt-BR.md) · [Русский](./README.ru.md) · [Tiếng Việt](./README.vi.md)
 
-> **平台進度** · 目前公開下載為 macOS 2.1.0。Windows x64 0.1.1 正在本機測試，支援選擇安裝磁碟、生成時防止睡眠、佇列成功後自動關機及連續分鏡重用模型。macOS 2.1.1 待建置驗證。兩個平台分別檢查更新。
+<!-- windows-start -->
+**[Windows x64 · 0.1.1 · EXE](https://github.com/daiwei02-wayne/H3-Studio/releases/download/windows-v0.1.1/H3-Studio-0.1.1-Windows-x64.exe)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/windows-v0.1.1/H3-Studio-0.1.1-Windows-x64.exe.sha256) · [Windows 0.1.1](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/windows-v0.1.1)
+
+線上安裝程式 · 請先在模型管理下載所需元件，完成後支援離線生成。
+<!-- windows-end -->
 
 **在 Mac 上製作影片。輸入提示詞或將腳本拆解成分鏡，再預覽、合併與下載。安裝完成後即可離線生成，無需支付 Token 費用。**
 

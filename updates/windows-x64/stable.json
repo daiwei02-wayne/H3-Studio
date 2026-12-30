@@ -1,0 +1,7 @@
+{
+  "platform": "windows-x64",
+  "channel": "stable",
+  "version": "0.1.1",
+  "sha256": "bc6b16eacc0815e15815bca4c9d198c2932f00ba8f88fa5b1fbd8bacf9d12eea",
+  "signature": "B594HUcBJTltKDCYiu6Imurd1XNgsCDo8VJxTk9400qYtnEd5sp6Vku8SdDvEDRq0ScRHYAob/e6bzhDYharDA=="
+}

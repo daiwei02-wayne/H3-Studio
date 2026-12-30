@@ -2,7 +2,11 @@
 
 **English** · [简体中文](./README.zh-Hans.md) · [繁體中文](./README.zh-Hant.md) · [日本語](./README.ja.md) · [Español](./README.es.md) · [Português (Brasil)](./README.pt-BR.md) · [Русский](./README.ru.md) · [Tiếng Việt](./README.vi.md)
 
-> **Platform availability** · macOS 2.1.0 is the current public download. Windows x64 0.1.1 is in local testing. It adds a selectable install location, optional shutdown after successful jobs and model reuse across shots. macOS 2.1.1 is pending build and verification. Each platform checks its own updates.
+<!-- windows-start -->
+**[Windows x64 · 0.1.1 · EXE](https://github.com/daiwei02-wayne/H3-Studio/releases/download/windows-v0.1.1/H3-Studio-0.1.1-Windows-x64.exe)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/windows-v0.1.1/H3-Studio-0.1.1-Windows-x64.exe.sha256) · [Windows 0.1.1](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/windows-v0.1.1)
+
+Online installer · In Model Management, download the components before generating offline.
+<!-- windows-end -->
 
 **Create videos locally on your Mac.** Write a prompt or split a script into shots. Preview the full cut, download numbered clips or regenerate just one shot. Once the runtime and models are installed, generation works offline with no token fees.
 

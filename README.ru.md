@@ -2,7 +2,11 @@
 
 [English](./README.md) · [简体中文](./README.zh-Hans.md) · [繁體中文](./README.zh-Hant.md) · [日本語](./README.ja.md) · [Español](./README.es.md) · [Português (Brasil)](./README.pt-BR.md) · **Русский** · [Tiếng Việt](./README.vi.md)
 
-> **Версии** · Для скачивания доступна macOS 2.1.0. Windows x64 0.1.1 проходит локальное тестирование. Сборка и проверка macOS 2.1.1 ещё впереди. Каждая платформа проверяет обновления отдельно.
+<!-- windows-start -->
+**[Windows x64 · 0.1.1 · EXE](https://github.com/daiwei02-wayne/H3-Studio/releases/download/windows-v0.1.1/H3-Studio-0.1.1-Windows-x64.exe)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/windows-v0.1.1/H3-Studio-0.1.1-Windows-x64.exe.sha256) · [Windows 0.1.1](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/windows-v0.1.1)
+
+Онлайн-установщик · Загрузите компоненты в разделе управления моделями для работы офлайн.
+<!-- windows-end -->
 
 **Создавайте видео на Mac. Введите промпт или разбейте сценарий на сцены, просмотрите, объедините и скачайте ролики. После установки генерация работает офлайн без платы за токены.**
 

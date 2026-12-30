@@ -2,7 +2,11 @@
 
 [English](./README.md) · **简体中文** · [繁體中文](./README.zh-Hant.md) · [日本語](./README.ja.md) · [Español](./README.es.md) · [Português (Brasil)](./README.pt-BR.md) · [Русский](./README.ru.md) · [Tiếng Việt](./README.vi.md)
 
-> **平台进度** · 当前公开下载为 macOS 2.1.0。Windows x64 0.1.1 正在本地测试，支持选择安装盘、生成时防睡眠、队列成功后可选关机和连续分镜复用模型。macOS 2.1.1 待构建验收。两个平台独立检查更新。
+<!-- windows-start -->
+**[Windows x64 · 0.1.1 · EXE](https://github.com/daiwei02-wayne/H3-Studio/releases/download/windows-v0.1.1/H3-Studio-0.1.1-Windows-x64.exe)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/windows-v0.1.1/H3-Studio-0.1.1-Windows-x64.exe.sha256) · [Windows 0.1.1](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/windows-v0.1.1)
+
+在线安装包 · 请先在模型管理下载所需组件，准备完成后支持离线生成。
+<!-- windows-end -->
 
 **在 Mac 上把一段话变成视频。** 写下画面，或把完整剧本拆成多个分镜。生成后可以下载整片，也可以挑出单独的镜头。运行组件和模型装好后，生成过程在本机完成，可离线使用，无 Token 费用。
 

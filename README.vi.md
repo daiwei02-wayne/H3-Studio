@@ -2,7 +2,11 @@
 
 [English](./README.md) · [简体中文](./README.zh-Hans.md) · [繁體中文](./README.zh-Hant.md) · [日本語](./README.ja.md) · [Español](./README.es.md) · [Português (Brasil)](./README.pt-BR.md) · [Русский](./README.ru.md) · **Tiếng Việt**
 
-> **Tình trạng phát hành** · Bản công khai hiện tại là macOS 2.1.0. Windows x64 0.1.1 đang được thử nghiệm cục bộ. macOS 2.1.1 đang chờ biên dịch và kiểm tra. Mỗi nền tảng kiểm tra bản cập nhật riêng.
+<!-- windows-start -->
+**[Windows x64 · 0.1.1 · EXE](https://github.com/daiwei02-wayne/H3-Studio/releases/download/windows-v0.1.1/H3-Studio-0.1.1-Windows-x64.exe)** · [SHA-256](https://github.com/daiwei02-wayne/H3-Studio/releases/download/windows-v0.1.1/H3-Studio-0.1.1-Windows-x64.exe.sha256) · [Windows 0.1.1](https://github.com/daiwei02-wayne/H3-Studio/releases/tag/windows-v0.1.1)
+
+Trình cài đặt trực tuyến · Tải các thành phần trong phần quản lý mô hình để tạo video ngoại tuyến.
+<!-- windows-end -->
 
 **Tạo video ngay trên máy Mac. Nhập prompt hoặc chia kịch bản thành từng cảnh, sau đó xem trước, ghép và tải video. Sau khi cài đặt, bạn có thể tạo video ngoại tuyến mà không mất phí token.**
 
